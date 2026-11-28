@@ -436,3 +436,113 @@ $$E = \frac{2{,}5 \times 10^{-3} \times 9 \times 10^5}{15 \times 10^{-4}} = \fra
 $$= 15 \times 10^5 = 1{,}5 \times 10^6 = 1\,500\,000$$
 
 - **À retenir :** écrire $2{,}5 = 25 \times 10^{-1}$ à part, puis multiplier par la puissance de 10 qui était déjà là.
+
+### Exercice 11 : remontons le temps avec les puissances de 10
+
+**Source :** Yvan Monka, puissances
+**Date :** 2026-11-28
+**Brouillon :** [scan](brouillons/2026-11-28-remontons-le-temps.pdf), [scan corrigé, avec l'ordre chronologique](brouillons/2026-11-28-remontons-le-temps-correction.pdf), [scan, écriture entière](brouillons/2026-11-28-remontons-le-temps-ecriture-entiere.pdf), [scan, ordre chronologique corrigé](brouillons/2026-11-28-remontons-le-temps-ordre.pdf)
+
+#### Énoncé
+
+1) Donner l'écriture entière et l'écriture scientifique des années données ci-dessous.
+2) Découper et coller les images associées aux évènements en les rangeant dans l'ordre chronologique.
+
+| Évènement | Il y a |
+|---|---|
+| La disparition des dinosaures | 65 millions d'années |
+| La naissance de l'univers (Big Bang) | 15 milliards d'années |
+| Le règne du pharaon égyptien Ramsès II | 3300 ans |
+| La dernière élection présidentielle | … ans |
+| La domestication du feu | six cent mille ans |
+| L'apparition de l'homme de Cro-Magnon | 30 000 ans |
+| La naissance de la Terre | 4,5 milliards d'années |
+| Le premier pas de l'homme sur la Lune | une quarantaine d'années |
+| La découverte de l'Amérique par Christophe Colomb | 500 ans |
+| La naissance du Soleil | 5 milliards d'années |
+
+#### Résolution
+
+Dinosaures : $65 \times 10^6 = 6{,}5 \times 10^7$
+
+Big Bang : $15 \times 10^9 = 1{,}5 \times 10^{10}$
+
+Ramsès II : $3{,}3 \times 10^3$
+
+Dernière élection : $4 \times 10^0$
+
+Domestication du feu : $600 \times 10^4 = 6 \times 10^6$
+
+Cro-Magnon : $30 \times 10^4 = 3 \times 10^5$
+
+Naissance de la Terre : $4{,}5 \times 10^9$
+
+Homme sur la Lune : $4 \times 10^1$ (exposant 1 ajouté sur le scan corrigé)
+
+Découverte de l'Amérique : $5 \times 10^2$
+
+Naissance du Soleil : $5 \times 10^9$
+
+Le haut de la page reprend la correction de l'exercice 10 vert E, déjà transcrite. Un premier mot barré devant « Dinosaures » n'est pas transcrit.
+
+Écriture entière (troisième scan) :
+
+Dinosaures : $6{,}5 \times 10^7 = 65\,000\,000$
+
+Big Bang : $1{,}5 \times 10^{10} = 15\,000\,000\,000$
+
+Ramsès II : $3{,}3 \times 10^3 = 3\,300$
+
+Dernière élection : $4$
+
+Domestication du feu : $6 \times 10^5 = 600\,000$
+
+Cro-Magnon : $3 \times 10^4 = 30\,000$
+
+Naissance de la Terre : $4{,}5 \times 10^9 = 4\,500\,000\,000$
+
+Homme sur la Lune : $40$
+
+Découverte de l'Amérique : $500$
+
+Naissance du Soleil : $5 \times 10^9 = 5\,000\,000\,000$
+
+Question 2 : sur le scan corrigé, un numéro entouré est ajouté à droite de chaque ligne :
+
+| Évènement | Numéro |
+|---|---|
+| Big Bang | 1 |
+| Naissance du Soleil | 2 |
+| Dinosaures | 3 |
+| Naissance de la Terre | 3 |
+| Domestication du feu | 4 |
+| Cro-Magnon | 5 |
+| Ramsès II | 6 |
+| Découverte de l'Amérique | 7 |
+| Homme sur la Lune | 8 |
+| Dernière élection | 9 |
+
+#### Résultat
+
+Écriture entière : dinosaures $65\,000\,000$ ; Big Bang $15\,000\,000\,000$ ; Ramsès II $3\,300$ ; dernière élection $4$ ; feu $600\,000$ ; Cro-Magnon $30\,000$ ; Terre $4\,500\,000\,000$ ; Lune $40$ ; Amérique $500$ ; Soleil $5\,000\,000\,000$
+
+Ordre chronologique : 1 Big Bang ; 2 Soleil ; 3 Terre ; 4 dinosaures ; 5 feu ; 6 Cro-Magnon ; 7 Ramsès II ; 8 Amérique ; 9 Lune ; 10 dernière élection
+
+Écriture scientifique : Dinosaures : $6{,}5 \times 10^7$ ; Big Bang : $1{,}5 \times 10^{10}$ ; Ramsès II : $3{,}3 \times 10^3$ ; dernière élection : $4 \times 10^0$ ; feu : $6 \times 10^5$ ; Cro-Magnon : $3 \times 10^4$ ; Terre : $4{,}5 \times 10^9$ ; Lune : $4 \times 10^1$ ; Amérique : $5 \times 10^2$ ; Soleil : $5 \times 10^9$
+
+#### Erreur et correction
+
+**Domestication du feu et Cro-Magnon**
+
+- **Erreur :** première écriture. J'avais écrit six cent mille $= 600 \times 10^4$ et $30\,000 = 30 \times 10^4$ : l'exposant ne correspondait pas au nombre de zéros, et la notation scientifique qui suivait était fausse aussi ($6 \times 10^6$ et $3 \times 10^5$).
+- **Correction :** exposants réécrits sur le brouillon :
+
+$$600 \times 10^3 = 6 \times 10^5 \qquad 30 \times 10^3 = 3 \times 10^4$$
+
+- **À retenir :** mille $= 10^3$.
+
+**Ordre chronologique**
+
+- **Erreur :** j'avais donné le numéro 3 à la fois aux dinosaures et à la naissance de la Terre, donc 9 numéros pour 10 évènements.
+- **Correction :** numéros noircis sur le brouillon et réécrits à côté : dinosaures 4, puis feu 5, Cro-Magnon 6, Ramsès II 7, Amérique 8, Lune 9, dernière élection 10.
+- **À retenir :** pour classer, comparer d'abord les exposants ($6{,}5 \times 10^7$ est plus petit que $4{,}5 \times 10^9$), et vérifier qu'il y a autant de numéros que d'évènements.
