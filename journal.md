@@ -4,9 +4,9 @@ Une entrée par jour de travail, la plus récente en haut.
 
 ## 2026-11-29
 
-**Puissances.** Exercice d'Yvan Monka « Quelques dimensions avec les puissances de 10 » : écriture scientifique et écriture décimale en mètre de dix mesures, puis classement dans l'ordre croissant (Puissances, [exercice 12](maths/algebre/03-puissances/exercices.md)).
+**Puissances.** Exercice d'Yvan Monka « Quelques dimensions avec les puissances de 10 » : écriture scientifique et écriture décimale en mètre de dix mesures, puis classement dans l'ordre croissant (Puissances, [exercice 12](maths/algebre/03-puissances/exercices.md)). Puis exercice d'Yvan Monka « Astronomie avec les puissances de 10 » : écriture scientifique de dix distances au Soleil, puis classement du plus près au plus éloigné (Puissances, [exercice 13](maths/algebre/03-puissances/exercices.md)).
 
-**Erreurs.** Trois erreurs, corrigées : conversion d'unité (deux fois), recopie de l'énoncé.
+**Erreurs.** Exercice 12 : trois erreurs, corrigées : conversion d'unité (deux fois), recopie de l'énoncé. Exercice 13 : trois erreurs, corrigées : écriture d'un nombre avec deux virgules, produit de puissances de 10 (deux fois), avec un classement faux en conséquence.
 
 ## 2026-11-28
 

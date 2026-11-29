@@ -675,3 +675,105 @@ Les numéros de la question 2 sont entourés à droite de chaque mesure. Pour l'
 $$\frac{2}{100} \text{ème de mm} = 2 \times 10^{-2} \text{ mm} = 2 \times 10^{-5} \text{ m}$$
 
 - **À retenir :** relire l'énoncé avant de recopier une valeur.
+
+### Exercice 13 : astronomie avec les puissances de 10
+
+**Source :** Yvan Monka, puissances
+**Date :** 2026-11-29
+**Brouillon :** [scan, Terre, Vénus, Sirius](brouillons/2026-11-29-astronomie-1.pdf), [scan, suite et classement (3 pages)](brouillons/2026-11-29-astronomie-2.pdf), [scan, correction d'Aldébaran, du centre de la galaxie et du classement (4 pages)](brouillons/2026-11-29-astronomie-3.pdf)
+
+#### Énoncé
+
+1) Donner l'écriture scientifique des distances séparant notre soleil aux astres donnés ci-dessous.
+2) Découper et coller les étiquettes associées aux astres en les rangeant du plus près au plus éloigné de notre soleil.
+
+| Astre | Distance au Soleil |
+|---|---|
+| La Terre | 149 597 870 kilomètres |
+| Vénus | 108,2 millions de kilomètres |
+| L'étoile Sirius | 81 364,6 milliards de kilomètres |
+| La galaxie d'Andromède | 21 milliards de milliards de kilomètres |
+| L'étoile Aldébaran | 0,643 million de milliards de kilomètres |
+| Saturne | 1 milliard 427 millions de kilomètres |
+| Mars | 227,9 millions de kilomètres |
+| La grande Ourse | 17 640 milliards de milliards de kilomètres |
+| Les limites supposées de l'univers | 0,126 million de milliards de milliards de kilomètres |
+| Le centre de notre galaxie | 265 millions de milliards de kilomètres |
+
+#### Résolution
+
+La Terre :
+
+$$149\,597\,870 \text{ km} = 149{,}597{,}870 \times 10^6 \text{ km} = 1{,}49597870 \times 10^8 \text{ km}$$
+
+Vénus :
+
+$$108{,}2 \text{ millions de km} = 108{,}2 \times 10^6 \text{ km} = 1{,}082 \times 10^8 \text{ km}$$
+
+Sirius :
+
+$$81\,364{,}6 \text{ milliards de km} = 81\,364{,}6 \times 10^9 \text{ km} = 8{,}136\,46 \times 10^{13} \text{ km}$$
+
+Sur le brouillon, la deuxième écriture de la Terre porte deux virgules (« 149,597,870 »), transcrites telles quelles, et un signe « × » est écrit deux fois devant $10^8$. Le haut de la page reprend la fin de l'exercice 12.
+
+Second scan (la page 1 reprend la première feuille ; les pages 2 et 3 sont deux prises de la même feuille, la page 3 est transcrite). Sur la page 1, la deuxième virgule de la Terre est noircie et un chiffre est réécrit en 870.
+
+Andromède :
+
+$$21 \times 10^9 \times 10^9 \text{ km} = 21 \times 10^{18} \text{ km} = 2{,}1 \times 10^{19}$$
+
+Aldébaran :
+
+$$0{,}643 \times 10^6 \times 10^9 \text{ km} = 0{,}643 \times 10^{17} \text{ km} = 6{,}43 \times 10^{16} \text{ km}$$
+
+Saturne :
+
+$$1{,}427 \times 10^9 \text{ km}$$
+
+Mars :
+
+$$227{,}9 \times 10^6 \text{ km} = 2{,}279 \times 10^8 \text{ km}$$
+
+Grande Ourse :
+
+$$17\,640 \times 10^9 \times 10^9 \text{ km} = 17\,640 \times 10^{18} \text{ km} = 1{,}7640 \times 10^{22} \text{ km}$$
+
+Limites de l'univers :
+
+$$0{,}126 \times 10^6 \times 10^9 \times 10^9 = 1{,}26 \times 10^{23} \text{ km}$$
+
+Centre de la galaxie :
+
+$$265 \times 10^6 \times 10^9 \text{ km} = 265 \times 10^7 \text{ km} = 2{,}65 \times 10^{?} \text{ km}$$
+
+Pour Saturne, une première écriture barrée n'est pas transcrite. Pour Mars, une puissance de 10 raturée avant $10^8$ n'est pas transcrite. Pour le centre de la galaxie, le dernier exposant est noirci et illisible sur le scan ; l'exposant $7$ est réécrit par-dessus un autre chiffre.
+
+Question 2, numéros entourés : Vénus 1 ; Terre 2 ; Mars 3 ; Saturne 4 ; centre de la galaxie 5 (numéro coupé au bord du scan) ; Sirius 6 ; Aldébaran 7 ; Andromède 8 ; grande Ourse 9 ; limites de l'univers 10.
+
+#### Résultat
+
+| Rang | Astre | Écriture scientifique |
+|---|---|---|
+| 1 | Vénus | $1{,}082 \times 10^8 \text{ km}$ |
+| 2 | Terre | $1{,}495\,978\,70 \times 10^8 \text{ km}$ |
+| 3 | Mars | $2{,}279 \times 10^8 \text{ km}$ |
+| 4 | Saturne | $1{,}427 \times 10^9 \text{ km}$ |
+| 5 | Sirius | $8{,}136\,46 \times 10^{13} \text{ km}$ |
+| 6 | Aldébaran | $6{,}43 \times 10^{14} \text{ km}$ |
+| 7 | Centre de la galaxie | $2{,}65 \times 10^{17} \text{ km}$ |
+| 8 | Andromède | $2{,}1 \times 10^{19} \text{ km}$ |
+| 9 | Grande Ourse | $1{,}7640 \times 10^{22} \text{ km}$ |
+| 10 | Limites de l'univers | $1{,}26 \times 10^{23} \text{ km}$ |
+
+#### Erreur et correction
+
+**Terre**
+
+- **Erreur :** deuxième écriture avec deux virgules (« 149,597,870 »).
+- **Correction :** deuxième virgule noircie sur le brouillon : $149{,}597\,870 \times 10^6 \text{ km}$.
+
+**Aldébaran et centre de la galaxie**
+
+- **Erreur :** produit de deux puissances de 10. J'avais écrit $10^6 \times 10^9 = 10^{17}$ (Aldébaran) et $10^6 \times 10^9 = 10^7$ (centre de la galaxie), d'où des écritures scientifiques fausses et un classement faux (centre de la galaxie en 5, Sirius en 6, Aldébaran en 7).
+- **Correction :** exposants réécrits sur le brouillon : $0{,}643 \times 10^{15} \text{ km} = 6{,}43 \times 10^{14} \text{ km}$ et $265 \times 10^{15} \text{ km} = 2{,}65 \times 10^{17} \text{ km}$ ; numéros du classement noircis et réécrits (Sirius 5, Aldébaran 6, centre de la galaxie 7).
+- **À retenir :** $10^a \times 10^b = 10^{a+b}$.
