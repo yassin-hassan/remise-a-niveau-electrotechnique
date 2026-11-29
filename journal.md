@@ -4,9 +4,9 @@ Une entrée par jour de travail, la plus récente en haut.
 
 ## 2026-11-28
 
-**Puissances.** Exercice d'Yvan Monka de calculs avec des puissances de 10 : exercice terminé, quatre lignes, dix-sept calculs (Puissances, [exercice 10](maths/algebre/03-puissances/exercices.md)).
+**Puissances.** Exercice d'Yvan Monka de calculs avec des puissances de 10 : exercice terminé, quatre lignes, dix-sept calculs (Puissances, [exercice 10](maths/algebre/03-puissances/exercices.md)). Le soir, exercice d'Yvan Monka « Remontons le temps avec les puissances de 10 » : écriture entière et notation scientifique de dix durées, puis classement dans l'ordre chronologique (Puissances, [exercice 11](maths/algebre/03-puissances/exercices.md)).
 
-**Erreurs.** Cinq erreurs, corrigées : passage à l'écriture décimale (deux fois), passage à la notation scientifique, changement d'écriture du nombre devant la puissance, erreur de calcul.
+**Erreurs.** Exercice 10 : cinq erreurs, corrigées : passage à l'écriture décimale (deux fois), passage à la notation scientifique, changement d'écriture du nombre devant la puissance, erreur de calcul. Exercice 11 : trois erreurs, corrigées : écriture avec une puissance de 10 (deux fois), classement chronologique.
 
 **À travailler.** Je dois m'entraîner davantage sur ce type d'exercice : manipulation des exposants, notation scientifique et écriture décimale.
 
