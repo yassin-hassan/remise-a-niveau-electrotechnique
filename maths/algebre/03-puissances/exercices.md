@@ -546,3 +546,86 @@ $$600 \times 10^3 = 6 \times 10^5 \qquad 30 \times 10^3 = 3 \times 10^4$$
 - **Erreur :** j'avais donné le numéro 3 à la fois aux dinosaures et à la naissance de la Terre, donc 9 numéros pour 10 évènements.
 - **Correction :** numéros noircis sur le brouillon et réécrits à côté : dinosaures 4, puis feu 5, Cro-Magnon 6, Ramsès II 7, Amérique 8, Lune 9, dernière élection 10.
 - **À retenir :** pour classer, comparer d'abord les exposants ($6{,}5 \times 10^7$ est plus petit que $4{,}5 \times 10^9$), et vérifier qu'il y a autant de numéros que d'évènements.
+
+### Exercice 12 : quelques dimensions avec les puissances de 10
+
+**Source :** Yvan Monka, puissances
+**Date :** 2026-11-29
+**Brouillon :** [scan, mesures 1 à 3](brouillons/2026-11-29-dimensions-1.pdf), [scan, correction et mesures suivantes](brouillons/2026-11-29-dimensions-2.pdf), [scan, correction de la table et de la cellule](brouillons/2026-11-29-dimensions-3.pdf)
+
+#### Énoncé
+
+1) Donner l'écriture décimale et l'écriture scientifique des mesures données ci-dessous (en mètre).
+2) Découper et coller les étiquettes associées aux mesures en les rangeant dans l'ordre croissant.
+
+| Objet | Mesure |
+|---|---|
+| L'épaisseur d'une feuille de papier | 1/10 000ème de mètre |
+| Le diamètre d'une pièce de 1 € | 23 millimètres |
+| Le diamètre d'un virus | 0,005 millimètre |
+| L'épaisseur d'une vitre | 0,005 mètre |
+| La hauteur d'une table | 70 centimètres |
+| Le diamètre d'une cellule | 2/100ème de millimètre |
+| Le diamètre d'un atome | 0,000 000 2 millimètre |
+| La taille d'une puce | un demi millimètre |
+| L'épaisseur d'un ongle | un quart de millimètre |
+| La taille d'une main | 18 centimètres |
+
+#### Résolution
+
+Épaisseur d'une feuille de papier :
+
+$$\frac{1}{10\,000} \text{ème de mètre} = 10^{-4} \text{ m} = 1 \times 10^{-4} \text{ m}$$
+
+Diamètre d'une pièce de 1 € :
+
+$$23 \text{ mm} = 2{,}3 \times 10^1 \text{ mm} = 2{,}3 \times 10^{-2} \text{ cm}$$
+
+Diamètre d'un virus :
+
+$$0{,}005 \text{ mm} = 5 \times 10^{-3} \text{ mm} = 5 \times 10^{-4} \text{ cm}$$
+
+Second scan, ajouts :
+
+Pièce de 1 € : $= 2{,}3 \times 10^{-2} \text{ m}$ (ligne ajoutée sous la ligne en cm)
+
+Virus : $= 5 \times 10^{-6} \text{ m}$
+
+Hauteur d'une table :
+
+$$70 \text{ cm} = 7 \times 10 \text{ cm} = 7 \times 10^{-2} \text{ m}$$
+
+Diamètre d'une cellule :
+
+$$\frac{2}{1\,000} \text{ème de mm} = 2 \times 10^{-3} \text{ mm} = 2 \times 10^{-6} \text{ m}$$
+
+Diamètre d'un atome :
+
+$$0{,}000\,000\,2 \text{ mm} = 2 \times 10^{-7} \text{ mm} = 2 \times 10^{-10} \text{ m}$$
+
+Taille d'une puce :
+
+$$\frac{1}{2} \text{ mm} = 5 \times 10^{-1} \text{ mm} = 5 \times 10^{-4} \text{ m}$$
+
+Un signe barré après $10^{-4}$ m (papier), une marque dans $0{,}000\,000\,2$ et une fraction raturée devant $2 \times 10^{-7}$ (atome) ne sont pas transcrits. L'épaisseur d'une vitre, l'épaisseur d'un ongle, la taille d'une main, les écritures décimales en mètre et la question 2 ne sont pas encore faites.
+
+#### Erreur et correction
+
+**Pièce de 1 €**
+
+- **Erreur :** passage en cm. J'avais écrit $23 \text{ mm} = 2{,}3 \times 10^{-2} \text{ cm}$ : l'exposant ne correspondait pas à l'unité.
+- **Correction :** exposant noirci sur le second scan, remplacé par $0$ : $23 \text{ mm} = 2{,}3 \times 10^0 \text{ cm}$.
+
+**Hauteur d'une table**
+
+- **Erreur :** passage en mètre. J'avais écrit $7 \times 10 \text{ cm} = 7 \times 10^{-2} \text{ m}$ : l'exposant ne correspondait pas à 70 cm.
+- **Correction :** exposant réécrit sur le brouillon : $7 \times 10 \text{ cm} = 7 \times 10^{-1} \text{ m}$.
+
+**Diamètre d'une cellule**
+
+- **Erreur :** recopie de l'énoncé. J'avais écrit $\frac{2}{1\,000}$ème de mm au lieu de $\frac{2}{100}$ème de mm, donc les deux conversions suivantes partaient d'une valeur fausse.
+- **Correction :** dénominateur et exposants réécrits sur le brouillon :
+
+$$\frac{2}{100} \text{ème de mm} = 2 \times 10^{-2} \text{ mm} = 2 \times 10^{-5} \text{ m}$$
+
+- **À retenir :** relire l'énoncé avant de recopier une valeur.
