@@ -551,7 +551,7 @@ $$600 \times 10^3 = 6 \times 10^5 \qquad 30 \times 10^3 = 3 \times 10^4$$
 
 **Source :** Yvan Monka, puissances
 **Date :** 2026-11-29
-**Brouillon :** [scan, mesures 1 à 3](brouillons/2026-11-29-dimensions-1.pdf), [scan, correction et mesures suivantes](brouillons/2026-11-29-dimensions-2.pdf), [scan, correction de la table et de la cellule](brouillons/2026-11-29-dimensions-3.pdf)
+**Brouillon :** [scan, mesures 1 à 3](brouillons/2026-11-29-dimensions-1.pdf), [scan, correction et mesures suivantes](brouillons/2026-11-29-dimensions-2.pdf), [scan, correction de la table et de la cellule](brouillons/2026-11-29-dimensions-3.pdf), [scan, vitre, ongle et main](brouillons/2026-11-29-dimensions-4.pdf), [scan, écriture décimale et ordre croissant (2 pages)](brouillons/2026-11-29-dimensions-5.pdf)
 
 #### Énoncé
 
@@ -607,7 +607,53 @@ Taille d'une puce :
 
 $$\frac{1}{2} \text{ mm} = 5 \times 10^{-1} \text{ mm} = 5 \times 10^{-4} \text{ m}$$
 
-Un signe barré après $10^{-4}$ m (papier), une marque dans $0{,}000\,000\,2$ et une fraction raturée devant $2 \times 10^{-7}$ (atome) ne sont pas transcrits. L'épaisseur d'une vitre, l'épaisseur d'un ongle, la taille d'une main, les écritures décimales en mètre et la question 2 ne sont pas encore faites.
+Un signe barré après $10^{-4}$ m (papier), une marque dans $0{,}000\,000\,2$ et une fraction raturée devant $2 \times 10^{-7}$ (atome) ne sont pas transcrits. Quatrième scan :
+
+« Diamètre » d'une vitre (l'énoncé dit « épaisseur ») :
+
+$$0{,}005 \text{ m} = 5 \times 10^{-3} \text{ m}$$
+
+Épaisseur d'un ongle :
+
+$$\frac{1}{4} \text{ mm} = 0{,}25 \text{ mm} = 2{,}5 \times 10^{-1} \text{ mm} = 2{,}5 \times 10^{-4} \text{ m}$$
+
+Taille d'une main :
+
+$$18 \text{ cm} = 1{,}8 \times 10^1 \text{ cm} = 1{,}8 \times 10^{-1} \text{ m}$$
+
+Un zéro noirci dans $0{,}005$ (vitre) n'est pas transcrit.
+
+Cinquième scan, écriture décimale en mètre ajoutée sous chaque mesure :
+
+| Mesure | Écriture décimale | Numéro (question 2) |
+|---|---|---|
+| Feuille de papier | $0{,}0001 \text{ m}$ | 4 |
+| Pièce de 1 € | $0{,}023$ | 8 |
+| Virus | $0{,}000005$ | 2 |
+| Table | $0{,}7$ | 10 |
+| Cellule | $0{,}00002 \text{ m}$ | 3 |
+| Atome | $0{,}0000000002 \text{ m}$ | 1 |
+| Puce | $0{,}0005$ | 6 |
+| Vitre | $0{,}005$ | 7 |
+| Ongle | $0{,}00025$ | 5 |
+| Main | $0{,}18 \text{ m}$ | 9 |
+
+Les numéros de la question 2 sont entourés à droite de chaque mesure. Pour l'atome, une première écriture décimale raturée n'est pas transcrite ; pour la puce, le numéro est réécrit par-dessus un autre ; pour l'ongle, un chiffre noirci dans $0{,}00025$ n'est pas transcrit.
+
+#### Résultat
+
+| Rang | Mesure | Écriture scientifique | Écriture décimale |
+|---|---|---|---|
+| 1 | Atome | $2 \times 10^{-10} \text{ m}$ | $0{,}000\,000\,000\,2 \text{ m}$ |
+| 2 | Virus | $5 \times 10^{-6} \text{ m}$ | $0{,}000\,005 \text{ m}$ |
+| 3 | Cellule | $2 \times 10^{-5} \text{ m}$ | $0{,}000\,02 \text{ m}$ |
+| 4 | Feuille de papier | $1 \times 10^{-4} \text{ m}$ | $0{,}000\,1 \text{ m}$ |
+| 5 | Ongle | $2{,}5 \times 10^{-4} \text{ m}$ | $0{,}000\,25 \text{ m}$ |
+| 6 | Puce | $5 \times 10^{-4} \text{ m}$ | $0{,}000\,5 \text{ m}$ |
+| 7 | Vitre | $5 \times 10^{-3} \text{ m}$ | $0{,}005 \text{ m}$ |
+| 8 | Pièce de 1 € | $2{,}3 \times 10^{-2} \text{ m}$ | $0{,}023 \text{ m}$ |
+| 9 | Main | $1{,}8 \times 10^{-1} \text{ m}$ | $0{,}18 \text{ m}$ |
+| 10 | Table | $7 \times 10^{-1} \text{ m}$ | $0{,}7 \text{ m}$ |
 
 #### Erreur et correction
 

@@ -2,6 +2,12 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-11-29
+
+**Puissances.** Exercice d'Yvan Monka « Quelques dimensions avec les puissances de 10 » : écriture scientifique et écriture décimale en mètre de dix mesures, puis classement dans l'ordre croissant (Puissances, [exercice 12](maths/algebre/03-puissances/exercices.md)).
+
+**Erreurs.** Trois erreurs, corrigées : conversion d'unité (deux fois), recopie de l'énoncé.
+
 ## 2026-11-28
 
 **Puissances.** Exercice d'Yvan Monka de calculs avec des puissances de 10 : exercice terminé, quatre lignes, dix-sept calculs (Puissances, [exercice 10](maths/algebre/03-puissances/exercices.md)). Le soir, exercice d'Yvan Monka « Remontons le temps avec les puissances de 10 » : écriture entière et notation scientifique de dix durées, puis classement dans l'ordre chronologique (Puissances, [exercice 11](maths/algebre/03-puissances/exercices.md)).
