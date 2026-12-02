@@ -132,3 +132,171 @@ $$= 260 - 169$$
 $$= 91$$
 
 - **À retenir :** quand un facteur multiplie un carré à développer, garder le développement entre parenthèses jusqu'à la distribution du facteur. Relire chaque ligne pour vérifier qu'aucun terme ne disparaît.
+
+### Exercice 3 : calcul mental avec la distributivité
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-02
+**Brouillon :** [scan](brouillons/2026-12-02-calcul-mental-distributivite.pdf)
+
+#### Énoncé
+
+Calculer.
+
+1. $87 \times 101$
+2. $43 \times 999$
+3. $28 \times 105$
+
+#### Résolution
+
+1.
+
+$$87 \times 101 = 87(100 + 1)$$
+
+$$= 87 \times 100 + 87 \times 1$$
+
+$$= 8700 + 87$$
+
+$$= 8787$$
+
+2.
+
+$$43 \times 999 = 43(1000 - 1) = 43 \times 1000 - 43 \times 1$$
+
+$$= 43\,000 - 43$$
+
+$$= 42\,957$$
+
+3.
+
+$$28 \times 105 = 28(100 + 5) = 28 \times 100 + 28 \times 5$$
+
+$$= 2800 + 140 = 2940$$
+
+#### Résultat
+
+1. $87 \times 101 = 8787$
+2. $43 \times 999 = 42\,957$
+3. $28 \times 105 = 2940$
+
+### Exercice 4 : calcul mental avec la distributivité (suite)
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-02
+**Brouillon :** [scan](brouillons/2026-12-02-calcul-mental-distributivite-2.pdf)
+
+#### Énoncé
+
+Calculer.
+
+a) $43 \times 101$
+
+b) $37 \times 99$
+
+c) $46 \times 1005$
+
+#### Résolution
+
+a)
+
+$$43 \times 101 = 43(100 + 1) = 43 \times 100 + 43$$
+
+$$= 4300 + 43 = 4343$$
+
+b)
+
+$$37 \times 99 = 37(100 - 1) = 37 \times 100 - 37$$
+
+$$= 3700 - 37 = 3663$$
+
+c)
+
+$$46 \times 1005 = 46(1000 + 5)$$
+
+$$= 46 \times 1000 + 46 \times 5 = 46\,000 + 230$$
+
+$$= 46\,230$$
+
+#### Résultat
+
+a) $43 \times 101 = 4343$
+
+b) $37 \times 99 = 3663$
+
+c) $46 \times 1005 = 46\,230$
+
+### Exercice 5 : développer
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-02
+**Brouillon :** [scan](brouillons/2026-12-02-developper.pdf)
+
+#### Énoncé
+
+Développer.
+
+a) $2(x - 3)$
+
+b) $-3(x - 4)$
+
+c) $-(2 - x)$
+
+d) $2x(1 - 3x)$
+
+#### Résolution
+
+a) $2(x - 3) = 2x - 6$
+
+b) $-3(x - 4) = -3x + 12$
+
+c) $-(2 - x) = x - 2$
+
+d) $2x(1 - 3x) = 2x - 6x^2$
+
+#### Résultat
+
+a) $2x - 6$
+
+b) $-3x + 12$
+
+c) $x - 2$
+
+d) $2x - 6x^2$
+
+### Exercice 6 : factoriser
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-02
+**Brouillon :** [scan](brouillons/2026-12-02-factoriser.pdf)
+
+#### Énoncé
+
+Factoriser les expressions :
+
+a) $3x + 3y$
+
+b) $2x - 5x$
+
+c) $4x + 8y$
+
+d) $15a - 5b$
+
+#### Résolution
+
+a) $3x + 3y = 3(x + y)$
+
+b) $2x - 5x = x(2 - 5) = -3x$
+
+c) $4x + 8y = 4(x + 2y)$
+
+d) $15a - 5b = 5(3a - b)$
+
+#### Résultat
+
+a) $3(x + y)$
+
+b) $x(2 - 5) = -3x$
+
+c) $4(x + 2y)$
+
+d) $5(3a - b)$
