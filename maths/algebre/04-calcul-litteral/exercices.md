@@ -38,3 +38,97 @@ $$4(4 + 12) = 16 + 48 = 64$$
 
 1. L'aire de la figure est $x^2 + 12x = x(x + 12)$.
 2. Pour $x = 3$, l'aire vaut $45$. Pour $x = 4$, l'aire vaut $64$.
+
+### Exercice 2 : aire d'un rectangle privé de quatre carrés
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-02
+**Brouillon :** [question 1](brouillons/2026-12-02-aire-rectangle-quatre-carres.pdf), [question 2](brouillons/2026-12-02-aire-rectangle-quatre-carres-graphique.pdf), [correction](brouillons/2026-12-02-aire-rectangle-quatre-carres-graphique-correction.pdf)
+
+#### Énoncé
+
+On enlève quatre carrés superposables aux quatre coins d'un rectangle de 20 cm de longueur et 13 cm de largeur. On s'intéresse à l'aire de la figure restante (en blanc).
+
+1. En prenant comme variable le côté d'un carré, exprime l'aire de la figure restante.
+2. Construire la représentation graphique de l'aire de la partie restante en fonction de la longueur du côté des carrés.
+
+#### Résolution
+
+1. Aire du rectangle :
+
+$$A = 20 \times 13 = 260$$
+
+Côté d'un carré $= x$, donc aire d'un carré $= x^2$. On en a 4 :
+
+$$4 \times x^2 = 4x^2$$
+
+Aire de la figure restante :
+
+$$260 - 4x^2 = 2(130 - 2x^2)$$
+
+2. Repère commencé : axe horizontal gradué 0, 1, 3, 6, 7 ; axe vertical gradué jusqu'à 260. Aucun point placé.
+
+$$A(x) = 260 - 4x^2$$
+
+$$A(6{,}5) = 260 - 4 \times (6{,}5)^2$$
+
+$$= 260 - 4 \times \left(6\tfrac{1}{2}\right)^2$$
+
+$$= 260 - 4 \times \left(6 + \frac{1}{2}\right)^2$$
+
+$$= 260 - 4 \times 6^2 + 2 \times 6 \times \frac{1}{2} + \left(\frac{1}{2}\right)^2$$
+
+$$= 260 - 4 \times 6^2 + 6 + \left(\frac{1}{2}\right)^2$$
+
+$$= 260 - 4 \times 36 + + \frac{1}{4}$$
+
+$$= 260 - 144 + \frac{1}{4}$$
+
+$$= 116 + \frac{1}{4} = 116{,}25$$
+
+Graphique non tracé : exercice arrêté après le calcul de $A(6{,}5)$, le principe étant compris.
+
+#### Résultat
+
+1. L'aire de la figure restante est $260 - 4x^2 = 2(130 - 2x^2)$.
+2. $A(6{,}5) = 91$ (après correction, voir ci-dessous). Graphique non tracé.
+
+#### Erreur et correction
+
+Question 2, calcul de $A(6{,}5)$ :
+
+- **Erreur 1 :** ligne $= 260 - 4 \times 6^2 + 2 \times 6 \times \frac{1}{2} + \left(\frac{1}{2}\right)^2$. Parenthèses oubliées après le développement de $\left(6 + \frac{1}{2}\right)^2$ : le facteur $-4$ ne s'applique plus qu'à $6^2$ au lieu de s'appliquer aux trois termes.
+- **Erreur 2 :** ligne $= 260 - 4 \times 36 + + \frac{1}{4}$. Le terme $+6$ de la ligne précédente a disparu.
+- **Correction :** je reprends le développement de $(a+b)^2$ :
+
+$$(a+b)^2 = (a+b) \times (a+b)$$
+
+$$= a(a+b) + b(a+b)$$
+
+$$= a^2 + ab + ba + b^2$$
+
+$$= a^2 + 2ab + b^2$$
+
+Puis le calcul, en gardant les parenthèses :
+
+$$A(x) = 260 - 4x^2$$
+
+$$A(6{,}5) = 260 - 4(6{,}5)^2$$
+
+$$= 260 - 4\left(6 + \frac{1}{2}\right)^2$$
+
+$$= 260 - 4\left(6^2 + \left(2 \times 6 \times \frac{1}{2}\right) + \left(\frac{1}{2}\right)^2\right)$$
+
+$$= 260 - 4\left(36 + 6 + \frac{1}{4}\right)$$
+
+$$= 260 - 4\left(42 + \frac{1}{4}\right)$$
+
+$$= 260 - 4 \times 42 - 4 \times \frac{1}{4}$$
+
+$$= 260 - 168 - 1$$
+
+$$= 260 - 169$$
+
+$$= 91$$
+
+- **À retenir :** quand un facteur multiplie un carré à développer, garder le développement entre parenthèses jusqu'à la distribution du facteur. Relire chaque ligne pour vérifier qu'aucun terme ne disparaît.
