@@ -300,3 +300,405 @@ b) $x(2 - 5) = -3x$
 c) $4(x + 2y)$
 
 d) $5(3a - b)$
+
+### Exercice 7 : réduire
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-reduire.pdf)
+
+#### Énoncé
+
+Réduire.
+
+a) $4x + 3x$
+
+b) $2a + 4 - 3a + 6 - 2a + 8a - 8$
+
+c) $x^2 + 8x - 7 - 8x + 14 - 2x^2 + 3x$
+
+#### Résolution
+
+a) $4x + 3x = x(4 + 3) = 7x$
+
+b) Les termes $2a$ et $-2a$ sont barrés (ils s'annulent).
+
+$$2a + 4 - 3a + 6 - 2a + 8a - 8$$
+
+$$= 2 + 5a$$
+
+c) Les termes $8x$ et $-8x$ sont barrés (ils s'annulent).
+
+$$x^2 + 8x - 7 - 8x + 14 - 2x^2 + 3x$$
+
+$$= -x^2 + 3x + 7$$
+
+#### Résultat
+
+a) $7x$
+
+b) $2 + 5a$
+
+c) $-x^2 + 3x + 7$
+
+### Exercice 8 : réduire (suite)
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-reduire-2.pdf), [correction](brouillons/2026-12-03-developper-reduire.pdf)
+
+#### Énoncé
+
+Réduire.
+
+a) $x + 2 - 3x - 5$
+
+b) $3a + 8 + 9 - a + 6a + 2$
+
+c) $-3y + 5 - 2y + 5$
+
+#### Résolution
+
+a)
+
+$$x + 2 - 3x - 5$$
+
+$$= -2x - 3$$
+
+b)
+
+$$3a + 8 + 9 - a + 6a + 2$$
+
+$$= 8a + 19 = 8(a + 2)$$
+
+c)
+
+$$-3y + 5 - 2y + 5$$
+
+$$= -5y + 10 = 5(2 - y)$$
+
+#### Résultat
+
+a) $-2x - 3$
+
+b) $8a + 19$ (après correction, voir ci-dessous)
+
+c) $-5y + 10 = 5(2 - y)$
+
+#### Erreur et correction
+
+Question b) :
+
+- **Erreur :** ligne $= 8a + 19 = 8(a + 2)$. La factorisation est fausse : $8(a + 2)$ ne redonne pas $8a + 19$.
+- **Correction :** j'ai barré la factorisation et gardé l'expression réduite :
+
+$$3a + 8 + 9 - a + 6a + 2 = 8a + 19$$
+
+- **À retenir :** une factorisation se vérifie en redéveloppant. Si on ne retrouve pas l'expression de départ, elle est fausse.
+
+### Exercice 9 : développer et réduire
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-developper-reduire.pdf)
+
+#### Énoncé
+
+Développer et réduire.
+
+a) $3(x - 5) + 2x$
+
+b) $-4(2 - x) + 3(x - 4)$
+
+#### Résolution
+
+a)
+
+$$3(x - 5) + 2x$$
+
+$$= 3x - 15 + 2x$$
+
+$$= 5x - 15$$
+
+b)
+
+$$-4(2 - x) + 3(x - 4)$$
+
+$$= -8 + 4x + 3x - 12$$
+
+$$= 7x - 20$$
+
+#### Résultat
+
+a) $5x - 15$
+
+b) $7x - 20$
+
+### Exercice 10 : développer et réduire (suite)
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-developper-reduire-2.pdf)
+
+#### Énoncé
+
+Développer et réduire.
+
+a) $2(x - 3) + 4(1 - x)$
+
+b) $-3(1 - 2x) - 2(x + 5)$
+
+#### Résolution
+
+a)
+
+$$2(x - 3) + 4(1 - x)$$
+
+$$= 2x - 6 + 4 - 4x$$
+
+$$= -2x - 2 = -2(x + 1)$$
+
+b)
+
+$$-3(1 - 2x) - 2(x + 5)$$
+
+$$= -3 + 6x - 2x - 10$$
+
+$$= 4x - 13$$
+
+#### Résultat
+
+a) $-2x - 2 = -2(x + 1)$
+
+b) $4x - 13$
+
+### Exercice 11 : prouver une égalité
+
+**Source :** Yvan Monka, calcul littéral
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-prouver-egalite.pdf)
+
+#### Énoncé
+
+Prouver, pour tout $x$, l'égalité :
+
+$$5(x - 3) + 10 = -12 + 7(x + 1) - 2x$$
+
+#### Résolution
+
+Membre de gauche :
+
+$$5(x - 3) + 10 = 5x - 15 + 10 = 5x - 5 = 5(x - 1)$$
+
+Membre de droite :
+
+$$-12 + 7(x + 1) - 2x = -12 + 7x + 7 - 2x$$
+
+$$= 5x - 5 = 5(x - 1)$$
+
+#### Résultat
+
+Les deux membres valent $5x - 5 = 5(x - 1)$.
+
+### Exercice 12 : réduire (avec des carrés)
+
+**Source :** Yvan Monka, calcul littéral, activités et problèmes, puzzle (expressions à réduire choisies pour retomber sur des cases de la grille réponse)
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-reduire-3.pdf)
+
+#### Énoncé
+
+Réduire.
+
+a) $3x^2 + 7x - 8 + 2x^2 + 4x + 5$
+
+b) $4x^2 - 3x + 9 - 6x^2 + 8x + 4$
+
+c) $2x^2 - (3x^2 + 5x - 4) + 2x + 3$
+
+#### Résolution
+
+a)
+
+$$3x^2 + 7x - 8 + 2x^2 + 4x + 5$$
+
+$$= 5x^2 + 11x - 3$$
+
+b)
+
+$$4x^2 - 3x + 9 - 6x^2 + 8x + 4$$
+
+$$= -2x^2 + 5x + 13$$
+
+c)
+
+$$2x^2 - (3x^2 + 5x - 4) + 2x + 3$$
+
+$$= 2x^2 - 3x^2 - 5x + 4 + 2x + 3$$
+
+$$= -x^2 - 3x + 7$$
+
+#### Résultat
+
+a) $5x^2 + 11x - 3$
+
+b) $-2x^2 + 5x + 13$
+
+c) $-x^2 - 3x + 7$
+
+### Exercice 13 : simplifier et réduire
+
+**Source :** Yvan Monka, calcul littéral, activités et problèmes, simplifier et réduire, exercice 1 (expressions I, P et U)
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-simplifier-reduire.pdf), [correction](brouillons/2026-12-03-simplifier-reduire-correction.pdf)
+
+#### Énoncé
+
+Simplifier et réduire les expressions.
+
+$I = x \times 2x + 3 + 5x^2 - 6x$
+
+$P = (3x - 5x^2) - (12x - 7)$
+
+$U = 1 - (2 - 3x) - (-2x - 7)$
+
+#### Résolution
+
+$I$ :
+
+$$x + 2x + 3 + 5x^2 - 6x$$
+
+$$= 5x^2 - 3x + 3$$
+
+$P$ :
+
+$$3x - 5x^2 - (12x - 7)$$
+
+$$= 3x - 5x^2 - 12x + 7$$
+
+$$= -5x^2 - 9x + 7$$
+
+$U$ :
+
+$$1 - (2 - 3x) - (-2x - 7)$$
+
+$$1 - 2 + 3x + 2x + 7$$
+
+$$= 5x + 6$$
+
+#### Résultat
+
+$I = 7x^2 - 6x + 3$ (après correction, voir ci-dessous)
+
+$P = -5x^2 - 9x + 7$
+
+$U = 5x + 6$
+
+#### Erreur et correction
+
+Expression $I$ :
+
+- **Erreur :** première ligne $x + 2x + 3 + 5x^2 - 6x$. Le produit $x \times 2x$ de l'énoncé a été recopié comme une somme $x + 2x$.
+- **Correction :** j'ai rétabli le signe $\times$, barré le résultat faux, puis calculé le produit avant de regrouper :
+
+$$x \times 2x + 3 + 5x^2 - 6x = 2x^2 + 3 + 5x^2 - 6x$$
+
+$$= 7x^2 - 6x + 3$$
+
+- **À retenir :** recopier l'énoncé en vérifiant chaque signe d'opération. $x \times 2x$ donne un terme en $x^2$, pas en $x$.
+
+### Exercice 14 : réduire (puzzle)
+
+**Source :** Yvan Monka, calcul littéral, activités et problèmes, puzzle (face A)
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-puzzle-reduire.pdf)
+
+#### Énoncé
+
+Réduire les expressions.
+
+a) $(-2x)^2 - (-2x) - (+2)$
+
+b) $(3x)^2 - (2 \times 4x + 5)$
+
+c) $-5 \times (9x^2) + 4 \times 3x - (-2)$
+
+#### Résolution
+
+a)
+
+$$(-2x)^2 - (-2x) - (+2)$$
+
+$$= 4x^2 + 2x - 2 = 2(2x^2 + x - 1)$$
+
+b)
+
+$$(3x)^2 - (2 \times 4x + 5)$$
+
+$$= 9x^2 - (8x + 5)$$
+
+$$= 9x^2 - 8x - 5$$
+
+c)
+
+$$-5 \times (9x^2) + 4 \times 3x - (-2)$$
+
+$$= -45x^2 + 12x + 2$$
+
+#### Résultat
+
+a) $4x^2 + 2x - 2 = 2(2x^2 + x - 1)$
+
+b) $9x^2 - 8x - 5$
+
+c) $-45x^2 + 12x + 2$
+
+### Exercice 15 : développer et réduire (puzzle)
+
+**Source :** Yvan Monka, calcul littéral, activités et problèmes, puzzle développer et réduire (face B)
+**Date :** 2026-12-03
+**Brouillon :** [scan](brouillons/2026-12-03-puzzle-developper-reduire.pdf)
+
+#### Énoncé
+
+Développer et réduire les expressions.
+
+a) $-3x(-2x + 6) - x(4x - 2)$
+
+b) $-3x(4x - 8) + 5x(-7 + 2x)$
+
+c) $7x(3x - 2) - 2x(-6 + x)$
+
+#### Résolution
+
+a)
+
+$$-3x(-2x + 6) - x(4x - 2)$$
+
+$$= 6x^2 - 18x - 4x^2 + 2x$$
+
+$$= 2x^2 - 16x = 2(x^2 - 8x)$$
+
+b)
+
+$$-3x(4x - 8) + 5x(-7 + 2x)$$
+
+$$= -12x^2 + 24x - 35x + 10x^2$$
+
+$$= -2x^2 - 11x$$
+
+c)
+
+$$7x(3x - 2) - 2x(-6 + x)$$
+
+$$= 21x^2 - 14x + 12x - 2x^2$$
+
+$$= 19x^2 - 2x$$
+
+#### Résultat
+
+a) $2x^2 - 16x = 2(x^2 - 8x)$
+
+b) $-2x^2 - 11x$
+
+c) $19x^2 - 2x$
