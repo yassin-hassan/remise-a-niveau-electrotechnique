@@ -105,7 +105,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Fractions | Terminé | [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24), [25/11](journal.md#2026-11-25) |
 | Divisibilité et nombres premiers | Terminé | [21/11](journal.md#2026-11-21) |
 | Puissances | Terminé | [26/11](journal.md#2026-11-26), [27/11](journal.md#2026-11-27), [28/11](journal.md#2026-11-28), [29/11](journal.md#2026-11-29) |
-| Calcul littéral | En cours | |
+| Calcul littéral | Terminé | [02/12](journal.md#2026-12-02), [03/12](journal.md#2026-12-03) |
 
 Statuts possibles : À faire, En cours, Terminé.
 

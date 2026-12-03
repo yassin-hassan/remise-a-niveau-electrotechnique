@@ -2,6 +2,20 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-03
+
+**Calcul littéral.** Exercices d'Yvan Monka : réduire des expressions (Calcul littéral, [exercices 7, 8 et 12](maths/algebre/04-calcul-litteral/exercices.md)), développer et réduire ([exercices 9, 10 et 15](maths/algebre/04-calcul-litteral/exercices.md)), prouver une égalité pour tout $x$ ([exercice 11](maths/algebre/04-calcul-litteral/exercices.md)). Puis trois activités de la partie « activités et problèmes » : simplifier et réduire ([exercice 13](maths/algebre/04-calcul-litteral/exercices.md)), puzzle de réduction avec des carrés, des produits et des parenthèses précédées d'un moins ([exercice 14](maths/algebre/04-calcul-litteral/exercices.md)), puzzle développer et réduire avec des facteurs en $x$ ([exercice 15](maths/algebre/04-calcul-litteral/exercices.md)). J'ai vérifié mes résultats en les retrouvant dans les grilles réponses. Fin du chapitre Calcul littéral.
+
+**Erreurs.** Exercice 8 : une factorisation fausse, $8a + 19 = 8(a + 2)$, corrigée. Exercice 13 : un produit $x \times 2x$ recopié comme une somme $x + 2x$, corrigé. Exercice 11 : calculs justes, mais phrase de conclusion manquante.
+
+**À travailler.** Vérifier une factorisation en la redéveloppant. Recopier l'énoncé en contrôlant chaque signe d'opération : c'est ma troisième erreur de recopie depuis le 25/11.
+
+## 2026-12-02
+
+**Calcul littéral.** Début du chapitre Calcul littéral, cours de 4e d'Yvan Monka. Exprimer une aire en fonction de $x$ (Calcul littéral, [exercices 1 et 2](maths/algebre/04-calcul-litteral/exercices.md)). Calcul mental avec la distributivité, par exemple $87 \times 101 = 87(100 + 1)$ ([exercices 3 et 4](maths/algebre/04-calcul-litteral/exercices.md)). Premiers développements et factorisations simples ([exercices 5 et 6](maths/algebre/04-calcul-litteral/exercices.md)).
+
+**Erreurs.** Exercice 2, calcul de $A(6{,}5) = 260 - 4 \times (6{,}5)^2$ : deux erreurs, corrigées. Parenthèses oubliées après le développement de $\left(6 + \frac{1}{2}\right)^2$, puis un terme disparu d'une ligne à l'autre. Pour corriger, j'ai redémontré $(a + b)^2 = a^2 + 2ab + b^2$. Le graphique de l'exercice 2 n'a pas été tracé.
+
 ## 2026-11-29
 
 **Puissances.** Exercice d'Yvan Monka « Quelques dimensions avec les puissances de 10 » : écriture scientifique et écriture décimale en mètre de dix mesures, puis classement dans l'ordre croissant (Puissances, [exercice 12](maths/algebre/03-puissances/exercices.md)). Puis exercice d'Yvan Monka « Astronomie avec les puissances de 10 » : écriture scientifique de dix distances au Soleil, puis classement du plus près au plus éloigné (Puissances, [exercice 13](maths/algebre/03-puissances/exercices.md)). Enfin, exercice d'Yvan Monka « On se rapproche de l'infini ? » (écriture scientifique de grands nombres) : deux nombres faits de tête, exercice arrêté là, le principe étant acquis. Fin du chapitre Puissances.
