@@ -2,6 +2,14 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-04
+
+**Équations.** Début et fin du chapitre Équations, avec les vidéos d'Yvan Monka. Vérifier si un nombre est solution d'une équation (Équations, [exercice 1](maths/algebre/05-equations/exercices.md)). Mettre un problème en équation : un carré et un triangle de même aire ([exercice 2](maths/algebre/05-equations/exercices.md)), les économies de Léo, problème du manuel Myriade 4e repris dans une vidéo de Monka ([exercice 3](maths/algebre/05-equations/exercices.md)). Résoudre des équations du premier degré, de $x - 3 = -2$ jusqu'aux équations avec parenthèses comme $3(x - 2) + 1 = 5(x - 1) + 2x$ ([exercices 4 à 9](maths/algebre/05-equations/exercices.md)). Activité « Les équations selon Al Khwarizmi » : programme de calculs pour trouver une solution de $x^2 + ax = b$, appliqué à trois équations, avec vérification de chaque solution ([exercice 10](maths/algebre/05-equations/exercices.md)). Fin du chapitre Équations.
+
+**Erreurs.** Aucune erreur de calcul. Remarques de rédaction : des lignes qui commencent par « = » quand on passe d'une équation à la suivante (exercices 1, 4, 5, 6, 7, 8 et 9), des parenthèses manquantes autour d'un nombre négatif, comme « $4 \times -3$ » (exercices 1 et 5), une division par $c$ non justifiée (exercice 2), une phrase de réponse au problème absente (exercice 3).
+
+**À travailler.** La rédaction des résolutions : enchaîner les équations sans « = » en début de ligne, mettre des parenthèses autour des nombres négatifs, terminer un problème par une phrase de réponse.
+
 ## 2026-12-03
 
 **Calcul littéral.** Exercices d'Yvan Monka : réduire des expressions (Calcul littéral, [exercices 7, 8 et 12](maths/algebre/04-calcul-litteral/exercices.md)), développer et réduire ([exercices 9, 10 et 15](maths/algebre/04-calcul-litteral/exercices.md)), prouver une égalité pour tout $x$ ([exercice 11](maths/algebre/04-calcul-litteral/exercices.md)). Puis trois activités de la partie « activités et problèmes » : simplifier et réduire ([exercice 13](maths/algebre/04-calcul-litteral/exercices.md)), puzzle de réduction avec des carrés, des produits et des parenthèses précédées d'un moins ([exercice 14](maths/algebre/04-calcul-litteral/exercices.md)), puzzle développer et réduire avec des facteurs en $x$ ([exercice 15](maths/algebre/04-calcul-litteral/exercices.md)). J'ai vérifié mes résultats en les retrouvant dans les grilles réponses. Fin du chapitre Calcul littéral.

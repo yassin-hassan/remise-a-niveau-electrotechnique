@@ -109,7 +109,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Divisibilité et nombres premiers | Terminé | [21/11](journal.md#2026-11-21) |
 | Puissances | Terminé | [26/11](journal.md#2026-11-26), [27/11](journal.md#2026-11-27), [28/11](journal.md#2026-11-28), [29/11](journal.md#2026-11-29) |
 | Calcul littéral | Terminé | [02/12](journal.md#2026-12-02), [03/12](journal.md#2026-12-03) |
-| Équations | En cours | |
+| Équations | Terminé | [04/12](journal.md#2026-12-04) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
