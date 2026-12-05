@@ -115,3 +115,115 @@ $$\frac{48 \times 56}{84} = 32 = x$$
 
 1. Pas de conclusion écrite.
 2. $x = 32$.
+
+### Exercice 4 : prix des pommes
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-05
+**Brouillon :** [scan](brouillons/2026-12-05-prix-des-pommes.pdf)
+
+#### Énoncé
+
+Chez Sergio l'épicier, 2,5 kg de pommes coûtent 4 €. Combien coûtent 1,8 kg ?
+
+#### Résolution
+
+$$\frac{4 \times 1{,}8}{2{,}5} = \frac{7{,}2}{2{,}5} = 2{,}88$$
+
+Division posée :
+
+```
+  72,00 | 25
+- 50    |------
+  ---   | 2,88
+   220
+ - 200
+   ---
+    200
+  - 200
+    ---
+      0
+```
+
+Calcul annexe : $25 \times 8 = 200$.
+
+#### Résultat
+
+1,8 kg coûtent 2,88 €.
+
+### Exercice 5 : le cocktail « Red Lagon »
+
+**Source :** Yvan Monka, proportionnalité (problème extrait du manuel Myriade 4e, Bordas)
+**Date :** 2026-12-05
+**Brouillon :** [scan](brouillons/2026-12-05-cocktail-red-lagon.pdf)
+
+#### Énoncé
+
+Pour son anniversaire, Max veut préparer un cocktail original. Dans un livre, il trouve la recette suivante :
+
+> Recette du cocktail « Red Lagon ». Dans un récipient, verser :
+> - 35 cl de jus d'orange,
+> - 15 cl de jus de pamplemousse,
+> - 25 cl de limonade,
+> - 5 cl de sirop de grenadine.
+>
+> Remuer énergiquement !
+
+Max veut préparer 2 litres de ce cocktail. Quelle quantité de chaque ingrédient doit-il prévoir ?
+
+#### Résolution
+
+| | Recette | Max |
+|---|---|---|
+| Jus d'orange | $35$ | $87{,}5$ |
+| Jus pamp. | $15$ | $37{,}5$ |
+| Limonade | $25$ | $62{,}5$ |
+| Sirop gren. | $5$ | $12{,}5$ |
+| Total | $80$ | $200$ |
+
+#### Résultat
+
+Tableau rempli, sans phrase de réponse.
+
+### Exercice 6 : prix d'un pantalon avant réduction
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-05
+**Brouillon :** [scan original](brouillons/2026-12-05-prix-pantalon.pdf), [scan corrigé](brouillons/2026-12-05-prix-pantalon-correction.pdf)
+
+#### Énoncé
+
+On réduit le prix d'un pantalon de 40 %. Son nouveau prix est de 32,40 €. Calculer le prix avant réduction.
+
+#### Résolution
+
+Soit $x$ le prix original du pantalon.
+
+$$0{,}4x = 32{,}40$$
+
+$$x = 32{,}40 \times \frac{10}{4}$$
+
+$$x = 32{,}40 \times \frac{5}{2}$$
+
+$$x = \frac{5}{2} \times 32 + \frac{5}{2} \times 0{,}4 = \frac{160}{2} + \frac{20}{20}$$
+
+$$= 81\ €$$
+
+#### Résultat
+
+Le prix avant réduction est de 81 €.
+
+#### Erreur et correction
+
+- **Erreur :** ligne 1, mise en équation. J'ai écrit $0{,}4x = 32{,}40$ : $0{,}4x$ représente les 40 % retirés au prix, pas le prix après réduction.
+- **Correction :** après une réduction de 40 %, il reste 60 % du prix, donc le nouveau prix vaut $0{,}6x$.
+
+$$0{,}6x = 32{,}4$$
+
+$$x = 32{,}4 \times \frac{10}{6}$$
+
+$$x = 32 \times \frac{10}{6} + 0{,}4 \times \frac{10}{6}$$
+
+$$x = \frac{320}{6} + \frac{40}{60} = \frac{320 + 4}{6} = \frac{324}{6} = 54$$
+
+- **À retenir :** pour une réduction de $t$ %, le coefficient est $\frac{100 - t}{100}$ ; pour une augmentation de $t$ %, c'est $\frac{100 + t}{100}$. En cas de doute, raisonner sur un prix de 100 €.
