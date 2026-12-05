@@ -4,7 +4,9 @@ Une entrée par jour de travail, la plus récente en haut.
 
 ## 2026-12-05
 
-**Proportionnalité.** Début du chapitre Proportionnalité, cours de 4e d'Yvan Monka.
+**Proportionnalité.** Début du chapitre Proportionnalité, cours de 4e d'Yvan Monka. Dire si deux tableaux sont proportionnels en comparant les produits en croix, avec des multiplications de nombres décimaux comme $39 \times 2{,}4$ (Proportionnalité, [exercice 1](maths/algebre/06-proportionnalite/exercices.md)). Problème de consommation de carburant : présenter des données dans un tableau, puis dire s'il est proportionnel ([exercice 2](maths/algebre/06-proportionnalite/exercices.md)). Prouver que deux fractions sont égales par les produits en croix, puis trouver une fraction égale de dénominateur donné ([exercice 3](maths/algebre/06-proportionnalite/exercices.md)).
+
+**Erreurs.** Aucune erreur de calcul. Remarques de rédaction : pas de phrase de conclusion, seulement une coche et une croix (exercice 1) ; un accord à revoir dans la phrase de justification (exercice 2) ; pas de phrase de conclusion à la question 1, passage d'une ligne à l'autre non expliqué et fraction trouvée non donnée en réponse à la question 2 (exercice 3).
 
 **À travailler.** Je remarque des lacunes dans les calculs où il faut manipuler des virgules, par exemple $8 \times 15{,}65$. Je dois refaire des exercices de ce type.
 
