@@ -98,10 +98,11 @@ maths/algebre/
   06-proportionnalite/
     exercices.md
     brouillons/
+a-revoir.md
 journal.md
 ```
 
-Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles manuscrites, et le fichier `.md` leur transcription. `journal.md` résume chaque jour de travail : notions vues, erreurs marquantes, points à travailler.
+Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles manuscrites, et le fichier `.md` leur transcription. `journal.md` résume chaque jour de travail : notions vues, erreurs marquantes, points à travailler. `a-revoir.md` regroupe les points faibles à reprendre.
 
 ## Progression
 
