@@ -2,6 +2,12 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-05
+
+**Proportionnalité.** Début du chapitre Proportionnalité, cours de 4e d'Yvan Monka.
+
+**À travailler.** Je remarque des lacunes dans les calculs où il faut manipuler des virgules, par exemple $8 \times 15{,}65$. Je dois refaire des exercices de ce type.
+
 ## 2026-12-04
 
 **Équations.** Début et fin du chapitre Équations, avec les vidéos d'Yvan Monka. Vérifier si un nombre est solution d'une équation (Équations, [exercice 1](maths/algebre/05-equations/exercices.md)). Mettre un problème en équation : un carré et un triangle de même aire ([exercice 2](maths/algebre/05-equations/exercices.md)), les économies de Léo, problème du manuel Myriade 4e repris dans une vidéo de Monka ([exercice 3](maths/algebre/05-equations/exercices.md)). Résoudre des équations du premier degré, de $x - 3 = -2$ jusqu'aux équations avec parenthèses comme $3(x - 2) + 1 = 5(x - 1) + 2x$ ([exercices 4 à 9](maths/algebre/05-equations/exercices.md)). Activité « Les équations selon Al Khwarizmi » : programme de calculs pour trouver une solution de $x^2 + ax = b$, appliqué à trois équations, avec vérification de chaque solution ([exercice 10](maths/algebre/05-equations/exercices.md)). Fin du chapitre Équations.
