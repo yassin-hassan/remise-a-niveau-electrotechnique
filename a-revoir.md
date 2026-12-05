@@ -19,3 +19,9 @@ Relevé dans le journal : [27/11](journal.md#2026-11-27), [29/11](journal.md#202
 Opérations sur les nombres décimaux, par exemple $8 \times 15{,}65$.
 
 Relevé dans le journal : [27/11](journal.md#2026-11-27), [05/12](journal.md#2026-12-05).
+
+## Division posée et division euclidienne
+
+Poser une division, et effectuer une division euclidienne (quotient et reste).
+
+Relevé dans le journal : [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23).
