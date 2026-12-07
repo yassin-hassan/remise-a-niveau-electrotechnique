@@ -12,7 +12,7 @@ Relevé dans le journal : [27/11](journal.md#2026-11-27), [28/11](journal.md#202
 
 Apprendre les unités et leurs préfixes, puis s'entraîner à convertir de l'une à l'autre.
 
-Relevé dans le journal : [27/11](journal.md#2026-11-27), [29/11](journal.md#2026-11-29).
+Relevé dans le journal : [27/11](journal.md#2026-11-27), [29/11](journal.md#2026-11-29), [07/12](journal.md#2026-12-07).
 
 ## Calculs avec des virgules
 

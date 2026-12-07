@@ -114,7 +114,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Puissances | Terminé | [26/11](journal.md#2026-11-26), [27/11](journal.md#2026-11-27), [28/11](journal.md#2026-11-28), [29/11](journal.md#2026-11-29) |
 | Calcul littéral | Terminé | [02/12](journal.md#2026-12-02), [03/12](journal.md#2026-12-03) |
 | Équations | Terminé | [04/12](journal.md#2026-12-04) |
-| Proportionnalité | En cours | [05/12](journal.md#2026-12-05) |
+| Proportionnalité | En cours | [05/12](journal.md#2026-12-05), [07/12](journal.md#2026-12-07) |
 
 Statuts possibles : À faire, En cours, Terminé.
 

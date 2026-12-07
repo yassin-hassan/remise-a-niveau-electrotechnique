@@ -227,3 +227,227 @@ $$x = 32 \times \frac{10}{6} + 0{,}4 \times \frac{10}{6}$$
 $$x = \frac{320}{6} + \frac{40}{60} = \frac{320 + 4}{6} = \frac{324}{6} = 54$$
 
 - **À retenir :** pour une réduction de $t$ %, le coefficient est $\frac{100 - t}{100}$ ; pour une augmentation de $t$ %, c'est $\frac{100 + t}{100}$. En cas de doute, raisonner sur un prix de 100 €.
+
+### Exercice 7 : élèves qui pratiquent un sport en club
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-05
+**Brouillon :** [scan original](brouillons/2026-12-05-sport-en-club.pdf), [scan corrigé](brouillons/2026-12-05-sport-en-club-correction.pdf)
+
+#### Énoncé
+
+Dans une école, il y a 560 élèves. Parmi eux, il y a 320 garçons. 35 % des garçons et 30 % des filles pratiquent un sport en club. Calculer le pourcentage d'élèves de l'école qui pratiquent un sport en club.
+
+#### Résolution
+
+35 % de 320 :
+
+$$\frac{35 \times 32 \times 10}{10 \times 10} = \frac{35 \times 32}{10} \qquad \frac{1120}{10} = 112$$
+
+Filles : 240
+
+$$\frac{30}{100} \times 240 = \frac{3}{10} \times 240 = \frac{3 \times 24 \times 10}{10}$$
+
+$$3 \times 24 = 60 + 12 = 72$$
+
+Total pratiquant $= 184$
+
+$$\% \iff \frac{184}{560} \approx 0{,}33$$
+
+#### Résultat
+
+$0{,}33$, sans phrase de réponse.
+
+#### Erreur et correction
+
+- **Erreur :** dernière ligne. Le résultat est donné sous forme décimale, $0{,}33$, alors que l'énoncé demande un pourcentage.
+- **Correction :**
+
+$$\% \iff \frac{184}{560} \approx 0{,}33 = 33\ \%$$
+
+- **À retenir :** vérifier que la réponse est donnée sous la forme demandée par l'énoncé.
+
+### Exercice 8 : TVA, prix TTC et prix HT
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-07
+**Brouillon :** [scan](brouillons/2026-12-07-tva.pdf)
+
+#### Énoncé
+
+1. Prix HT [mot illisible] : 436 €. La TVA est de 19,6 %. Quel est le prix TTC ?
+2. Prix annoncé TTC : 65,78 €. La TVA est de 19,6 %. Quel est le prix HT ?
+
+#### Résolution
+
+1.
+
+$$19{,}6\ \%\ \text{de}\ 436 \implies \frac{19{,}6}{100} \times 436 = 85{,}456$$
+
+$$\text{Prix TTC} = 436 + 85{,}456 = 521{,}456$$
+
+2. Un premier essai, un tableau (TVA, prix TTC, prix HT) avec les valeurs $196$, $100$, $65{,}78$ et $52{,}88$, est entièrement raturé. Résolution conservée :
+
+$$\text{Prix HT} = \frac{65{,}78}{1 + 0{,}196} = 55$$
+
+#### Résultat
+
+1. Prix TTC : $521{,}456$, sans unité ni phrase de réponse.
+2. Prix HT : $55$, sans unité ni phrase de réponse.
+
+### Exercice 9 : taxe sur un paquet de cigarettes
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-07
+**Brouillon :** [scan](brouillons/2026-12-07-taxe-paquet-cigarettes.pdf)
+
+#### Énoncé
+
+Paquet de cigarettes : 6,25 € TTC avec taxe de 5 €. Quel est le taux en % de la taxe ?
+
+#### Résolution
+
+| HT | $100$ | $1{,}25$ |
+|---|---|---|
+| TVA | $400$ | $5$ |
+
+$$\frac{100 \times 5}{1{,}25} = 400$$
+
+Donc le taux de la TVA est de 400 %.
+
+#### Résultat
+
+Le taux de la TVA est de 400 %.
+
+### Exercice 10 : élèves qui font de la compétition
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-07
+**Brouillon :** [scan](brouillons/2026-12-07-concours.pdf)
+
+#### Énoncé
+
+600 élèves : 240 femmes, 360 hommes. 40 % des femmes et 60 % des hommes font de la compétition.
+
+1. Combien de femmes font de la compétition ?
+2. Combien d'hommes font de la compétition ?
+3. Quel pourcentage des élèves fait de la compétition ?
+
+#### Résolution
+
+1.
+
+$$0{,}4 \times 240 = 96$$
+
+2.
+
+$$0{,}6 \times 360 = 216$$
+
+3.
+
+| % | $100$ | $52$ |
+|---|---|---|
+| Total | $600$ | $312$ |
+
+$$\implies 52\ \%$$
+
+#### Résultat
+
+1. $96$ femmes. 2. $216$ hommes. 3. $52$ %. Pas de phrase de réponse.
+
+### Exercice 11 : conversions d'unités
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-07
+**Brouillon :** [scan original](brouillons/2026-12-07-conversions-unites.pdf), [scan corrigé](brouillons/2026-12-07-conversions-unites-correction.pdf)
+
+#### Énoncé
+
+On donne $1\ \text{m}^3 = 1\,000\ \text{L}$ et $1\ \text{min} = 60\ \text{s}$.
+
+1. Convertir $5{,}6\ \text{m}^3/\text{s}$ en L/min.
+2. Convertir $234\ \text{km/h}$ en m/s (vitesse).
+
+#### Résolution
+
+1.
+
+$$\frac{5\,600\ \text{L}}{1\ \text{s}} = \frac{5\,600 \times 60}{60} = 336\,000\ \text{L/min}$$
+
+(Une première ligne avec des unités, au dénominateur et à droite de la fraction, est raturée.)
+
+2.
+
+$$\frac{234\ \text{km}}{1\ \text{h}} = \frac{2\,340\ \text{m}}{1\ \text{h}} = \dots$$
+
+Les lignes suivantes sont raturées. Résolution conservée :
+
+$$= \frac{234\,000\ \text{m}}{1\ \text{h}}$$
+
+$$\frac{234\,000\ \text{m} : 3\,600}{3\,600\ \text{s} : 3\,600} = 65\ \text{m/s}$$
+
+#### Résultat
+
+1. $336\,000$ L/min. 2. $65$ m/s. Pas de phrase de réponse.
+
+#### Erreur et correction
+
+- **Erreur :** question 2, première ligne. J'ai écrit $2\,340$ m pour $234$ km : le nombre de zéros est faux.
+- **Correction :** j'ai rayé la ligne $\frac{2\,340\ \text{m}}{1\ \text{h}}$ et ses suites, et je garde la ligne avec $234\,000$ m.
+
+$$\frac{234\ \text{km}}{1\ \text{h}} = \frac{234\,000\ \text{m}}{1\ \text{h}}$$
+
+$$\frac{234\,000\ \text{m} : 3\,600}{3\,600\ \text{s} : 3\,600} = 65\ \text{m/s}$$
+
+### Exercice 12 : la vitesse du son
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-07
+**Brouillon :** [scan](brouillons/2026-12-07-vitesse-du-son.pdf)
+
+#### Énoncé
+
+La vitesse du son est d'environ 1224 km/h. Lors d'un orage, on entend le son du tonnerre 10 secondes après avoir vu la foudre. À quelle distance se trouvait la foudre ?
+
+#### Résolution
+
+Un mot raturé en haut de la feuille (« 4 h »).
+
+$$\frac{1224\ \text{km}}{1\ \text{h}} = \frac{1224\ \text{km}}{3\,600\ \text{s}} = \frac{1224 : 360}{3\,600 : 360}$$
+
+$$= \frac{3{,}4\ \text{km}}{10\ \text{s}}$$
+
+#### Résultat
+
+$\frac{3{,}4\ \text{km}}{10\ \text{s}}$, sans phrase de réponse.
+
+### Exercice 13 : débit de la Seine
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-07
+**Brouillon :** [scan](brouillons/2026-12-07-debit-seine.pdf)
+
+#### Énoncé
+
+Le débit moyen de la Seine sous le pont de l'Alma est $328\ \text{m}^3/\text{s}$. Combien de litres d'eau sont-ils passés sous ce pont en 3 min ?
+
+#### Résolution
+
+Débit de $328\ \text{m}^3/\text{s}$. En 3 min (avec $1\ \text{min} = 60\ \text{s}$) :
+
+$$\frac{328\ \text{m}^3}{1\ \text{s}} = \frac{328\,000\ \text{L}}{1\ \text{s}} = \frac{328\,000\ \text{L} \times 180}{1\ \text{s} \times 180}$$
+
+$$= \frac{52\,040\,000\ \text{L}}{180\ \text{s}} = 5{,}904 \times 10^7 / 3\ \text{min}$$
+
+(Quelques ratures : un mot au début, un chiffre du premier $328$, un nombre au dénominateur de la deuxième fraction.)
+
+#### Résultat
+
+$5{,}904 \times 10^7$ par 3 min, sans unité ni phrase de réponse.
+
+#### Erreur et correction
+
+- **Erreur :** deuxième ligne de calcul. J'ai écrit $52\,040\,000$ au numérateur au lieu de $59\,040\,000$ : c'est le chiffre $59$ qui est juste, pas $52$.
+- **Correction :**
+
+$$\frac{59\,040\,000\ \text{L}}{180\ \text{s}} = 5{,}904 \times 10^7\ \text{L} / 3\ \text{min}$$
