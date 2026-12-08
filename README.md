@@ -79,7 +79,7 @@ En parallèle : le reste du programme de 2nde chez Monka (calcul littéral, frac
 ## Organisation du dépôt
 
 ```
-maths/algebre/
+maths/4e/
   01-nombres-relatifs/
     exercices.md
     brouillons/
