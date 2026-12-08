@@ -456,7 +456,7 @@ $$\frac{59\,040\,000\ \text{L}}{180\ \text{s}} = 5{,}904 \times 10^7\ \text{L} /
 
 **Source :** Yvan Monka, proportionnalité
 **Date :** 2026-12-08
-**Brouillon :** [scan](brouillons/2026-12-08-conversions-vitesses.pdf), [randonneur, deuxième essai](brouillons/2026-12-08-conversions-vitesses-randonneur.pdf), [scan corrigé](brouillons/2026-12-08-conversions-vitesses-correction.pdf), [rédaction reprise](brouillons/2026-12-08-conversions-vitesses-redaction.pdf), [randonneur refait](brouillons/2026-12-08-conversions-vitesses-randonneur-redaction.pdf), [randonneur, version finale](brouillons/2026-12-08-conversions-vitesses-randonneur-final.pdf), [faucon](brouillons/2026-12-08-conversions-vitesses-faucon.pdf), [escargot](brouillons/2026-12-08-conversions-vitesses-escargot.pdf), [escargot corrigé](brouillons/2026-12-08-conversions-vitesses-escargot-correction.pdf), [Boeing 747](brouillons/2026-12-08-conversions-vitesses-boeing.pdf), [Usain Bolt](brouillons/2026-12-08-conversions-vitesses-usain-bolt.pdf), [Usain Bolt corrigé](brouillons/2026-12-08-conversions-vitesses-usain-bolt-correction.pdf), [espadon](brouillons/2026-12-08-conversions-vitesses-espadon.pdf), [espadon corrigé](brouillons/2026-12-08-conversions-vitesses-espadon-correction.pdf), [boa](brouillons/2026-12-08-conversions-vitesses-boa.pdf), [limace](brouillons/2026-12-08-conversions-vitesses-limace.pdf), [lièvre](brouillons/2026-12-08-conversions-vitesses-lievre.pdf), [lévrier](brouillons/2026-12-08-conversions-vitesses-levrier.pdf), [autruche](brouillons/2026-12-08-conversions-vitesses-autruche.pdf), [record du TGV](brouillons/2026-12-08-conversions-vitesses-tgv.pdf), [tornade](brouillons/2026-12-08-conversions-vitesses-tornade.pdf), [rotations de la Terre](brouillons/2026-12-08-conversions-vitesses-terre.pdf)
+**Brouillon :** [scan](brouillons/2026-12-08-conversions-vitesses.pdf), [randonneur, deuxième essai](brouillons/2026-12-08-conversions-vitesses-randonneur.pdf), [scan corrigé](brouillons/2026-12-08-conversions-vitesses-correction.pdf), [rédaction reprise](brouillons/2026-12-08-conversions-vitesses-redaction.pdf), [randonneur refait](brouillons/2026-12-08-conversions-vitesses-randonneur-redaction.pdf), [randonneur, version finale](brouillons/2026-12-08-conversions-vitesses-randonneur-final.pdf), [faucon](brouillons/2026-12-08-conversions-vitesses-faucon.pdf), [escargot](brouillons/2026-12-08-conversions-vitesses-escargot.pdf), [escargot corrigé](brouillons/2026-12-08-conversions-vitesses-escargot-correction.pdf), [Boeing 747](brouillons/2026-12-08-conversions-vitesses-boeing.pdf), [Usain Bolt](brouillons/2026-12-08-conversions-vitesses-usain-bolt.pdf), [Usain Bolt corrigé](brouillons/2026-12-08-conversions-vitesses-usain-bolt-correction.pdf), [espadon](brouillons/2026-12-08-conversions-vitesses-espadon.pdf), [espadon corrigé](brouillons/2026-12-08-conversions-vitesses-espadon-correction.pdf), [boa](brouillons/2026-12-08-conversions-vitesses-boa.pdf), [limace](brouillons/2026-12-08-conversions-vitesses-limace.pdf), [lièvre](brouillons/2026-12-08-conversions-vitesses-lievre.pdf), [lévrier](brouillons/2026-12-08-conversions-vitesses-levrier.pdf), [autruche](brouillons/2026-12-08-conversions-vitesses-autruche.pdf), [record du TGV](brouillons/2026-12-08-conversions-vitesses-tgv.pdf), [tornade](brouillons/2026-12-08-conversions-vitesses-tornade.pdf), [rotations de la Terre](brouillons/2026-12-08-conversions-vitesses-terre.pdf), [notation scientifique](brouillons/2026-12-08-vitesses-notation-scientifique.pdf), [classement](brouillons/2026-12-08-vitesses-classement.pdf)
 
 #### Énoncé
 
@@ -707,3 +707,54 @@ $$= \frac{\frac{11{,}2}{6}\ \text{km}}{1\ \text{min}} = \frac{\frac{11{,}2}{6} \
 $$\frac{\frac{672}{6}\ \text{km}}{1\ \text{h}} = 112\ \text{km/h}$$
 
 - **À retenir :** pour passer d'une vitesse par seconde à une vitesse par heure, on multiplie le haut et le bas de la fraction par le même nombre pour que le dénominateur fasse $3\,600$ s, soit $1$ h.
+
+#### En plus : les seize vitesses en notation scientifique
+
+Fait de ma propre initiative, ce n'est pas une question de l'énoncé.
+
+| Vitesse | km/h | Notation scientifique |
+|---|---|---|
+| Randonneur | $6$ | $6 \times 10^0$ |
+| Guépard | $108$ | $1{,}08 \times 10^2$ |
+| Faucon | $180$ | $1{,}8 \times 10^2$ |
+| Escargot | $0{,}0072$ | $7{,}2 \times 10^{-3}$ |
+| Boeing 747 | $248{,}4$ | $2{,}484 \times 10^2$ |
+| Usain Bolt | $37{,}6$ | $3{,}76 \times 10^1$ |
+| Espadon | $112$ | $1{,}12 \times 10^2$ |
+| Boa | $0{,}345$ | $3{,}45 \times 10^{-1}$ |
+| Limace | $0{,}002$ | $2 \times 10^{-3}$ |
+| Lièvre | $72$ | $7{,}2 \times 10^1$ |
+| Lévrier | $74{,}2$ | $7{,}42 \times 10^1$ |
+| Autruche | $97{,}2$ | $9{,}72 \times 10^1$ |
+| TGV | $574{,}2$ | $5{,}742 \times 10^2$ |
+| Tornade | $468$ | $4{,}68 \times 10^1$ |
+| Terre, équateur | $1\,670{,}4$ | $1{,}6704 \times 10^3$ |
+| Terre, autour du Soleil | $107\,280$ | $1{,}0728 \times 10^5$ |
+
+Erreur et correction (notation scientifique) :
+
+- **Erreur :** tornade, $468$ km/h écrit $4{,}68 \times 10^1$ : puissance de 10 fausse.
+- **Correction :** $468\ \text{km/h} = 4{,}68 \times 10^2\ \text{km/h}$ (corrigé ensuite sur la feuille, voir le scan du classement).
+
+#### En plus : classement par ordre croissant
+
+Rang noté dans un cercle à côté de chaque vitesse, sur la même feuille que la notation scientifique (quelques rangs raturés puis réécrits).
+
+| Rang | Vitesse | km/h |
+|---|---|---|
+| 1 | Limace | $2 \times 10^{-3}$ |
+| 2 | Escargot | $7{,}2 \times 10^{-3}$ |
+| 3 | Boa | $3{,}45 \times 10^{-1}$ |
+| 4 | Randonneur | $6 \times 10^0$ |
+| 5 | Usain Bolt | $3{,}76 \times 10^1$ |
+| 6 | Lièvre | $7{,}2 \times 10^1$ |
+| 7 | Lévrier | $7{,}42 \times 10^1$ |
+| 8 | Autruche | $9{,}72 \times 10^1$ |
+| 9 | Guépard | $1{,}08 \times 10^2$ |
+| 10 | Espadon | $1{,}12 \times 10^2$ |
+| 11 | Faucon | $1{,}8 \times 10^2$ |
+| 12 | Boeing 747 | $2{,}484 \times 10^2$ |
+| 13 | Tornade | $4{,}68 \times 10^2$ |
+| 14 | TGV | $5{,}742 \times 10^2$ |
+| 15 | Terre, équateur | $1{,}6704 \times 10^3$ |
+| 16 | Terre, autour du Soleil | $1{,}0728 \times 10^5$ |
