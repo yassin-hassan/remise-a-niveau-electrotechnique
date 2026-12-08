@@ -451,3 +451,259 @@ $5{,}904 \times 10^7$ par 3 min, sans unité ni phrase de réponse.
 - **Correction :**
 
 $$\frac{59\,040\,000\ \text{L}}{180\ \text{s}} = 5{,}904 \times 10^7\ \text{L} / 3\ \text{min}$$
+
+### Exercice 14 : convertir des vitesses en km/h
+
+**Source :** Yvan Monka, proportionnalité
+**Date :** 2026-12-08
+**Brouillon :** [scan](brouillons/2026-12-08-conversions-vitesses.pdf), [randonneur, deuxième essai](brouillons/2026-12-08-conversions-vitesses-randonneur.pdf), [scan corrigé](brouillons/2026-12-08-conversions-vitesses-correction.pdf), [rédaction reprise](brouillons/2026-12-08-conversions-vitesses-redaction.pdf), [randonneur refait](brouillons/2026-12-08-conversions-vitesses-randonneur-redaction.pdf), [randonneur, version finale](brouillons/2026-12-08-conversions-vitesses-randonneur-final.pdf), [faucon](brouillons/2026-12-08-conversions-vitesses-faucon.pdf), [escargot](brouillons/2026-12-08-conversions-vitesses-escargot.pdf), [escargot corrigé](brouillons/2026-12-08-conversions-vitesses-escargot-correction.pdf), [Boeing 747](brouillons/2026-12-08-conversions-vitesses-boeing.pdf), [Usain Bolt](brouillons/2026-12-08-conversions-vitesses-usain-bolt.pdf), [Usain Bolt corrigé](brouillons/2026-12-08-conversions-vitesses-usain-bolt-correction.pdf), [espadon](brouillons/2026-12-08-conversions-vitesses-espadon.pdf), [espadon corrigé](brouillons/2026-12-08-conversions-vitesses-espadon-correction.pdf), [boa](brouillons/2026-12-08-conversions-vitesses-boa.pdf), [limace](brouillons/2026-12-08-conversions-vitesses-limace.pdf), [lièvre](brouillons/2026-12-08-conversions-vitesses-lievre.pdf), [lévrier](brouillons/2026-12-08-conversions-vitesses-levrier.pdf), [autruche](brouillons/2026-12-08-conversions-vitesses-autruche.pdf), [record du TGV](brouillons/2026-12-08-conversions-vitesses-tgv.pdf), [tornade](brouillons/2026-12-08-conversions-vitesses-tornade.pdf), [rotations de la Terre](brouillons/2026-12-08-conversions-vitesses-terre.pdf)
+
+#### Énoncé
+
+Convertir des vitesses dans la même unité pour les ordonner.
+
+1. Convertir les vitesses ci-dessous en km/h.
+
+| | |
+|---|---|
+| Randonneur expérimenté | 3 s pour 5 m |
+| Guépard en chasse | 270 m en 9 s |
+| Faucon pèlerin en piqué | 150 m en 3 s |
+| Escargot motivé | 12 cm par minute |
+| Boeing 747 au décollage | 69 m par seconde |
+| Record d'Usain Bold en 2009 | 9,58 s sur 100 m |
+| Espadon voilier | 11,2 km en 6 min |
+| Boa constrictor | 23 m en 4 min |
+| Limace sportive | 30 min par mètre |
+| Lièvre en pleine course | 1,2 km/min |
+| Lévrier en cynodrome | 20,6 m/s |
+| Autruche en fuite | 16,2 km en 10 min |
+| Record du TGV en 2007 | 638 m en 4 s |
+| Vitesse d'une tornade | 130 m par seconde |
+| Rotation de la Terre à l'équateur | 464 m/s |
+| Rotation de la Terre autour du Soleil | 29,8 km/s |
+
+#### Résolution
+
+Trois premières vitesses seulement.
+
+Randonneur :
+
+$$\frac{5\ \text{m}}{3\ \text{s}} = \frac{0{,}005\ \text{km}}{8{,}3 \times 10^{-4}\ \text{h}} = \frac{5 \times 10^{-3}\ \text{km}}{8{,}3 \times 10^{-4}\ \text{h}}$$
+
+Deux tentatives raturées, pour le guépard puis pour le faucon. Résolution conservée :
+
+Guépard :
+
+$$\frac{270\ \text{m}}{9\ \text{s}} = \dots = \frac{2{,}7 \times 10^{-5}\ \text{km}}{2{,}5 \times 10^{-3}\ \text{h}}$$
+
+(L'étape du milieu est raturée.)
+
+Faucon :
+
+$$\frac{150\ \text{m}}{3\ \text{s}} = \frac{1{,}5 \times 10^{-5}\ \text{km}}{8{,}3 \times 10^{-4}\ \text{h}}$$
+
+Randonneur, deuxième essai (une première ligne raturée) :
+
+$$\frac{5\ \text{m}}{3\ \text{s}} = \frac{5 \times \frac{1}{3}}{3 \times \frac{1}{3}} = \frac{\frac{5}{3}}{1} = \frac{5}{3}\ \text{m/s}$$
+
+$$0{,}0016\ \text{km/s} \implies 0{,}0016 : 3\,600$$
+
+$$0{,}00000046\ \text{km/h} = 4{,}6 \times 10^{-7}\ \text{km/h}$$
+
+Escargot (le scan est tourné de 90°) :
+
+$$12\ \text{cm/minute} = \frac{12\ \text{cm}}{1\ \text{m}} = \frac{12 \times 60\ \text{cm}}{1 \times 60\ \text{m}}$$
+
+$$= \frac{180\ \text{cm}}{1\ \text{h}} = 0{,}0018\ \text{km/h}$$
+
+(Une première fraction raturée sur la deuxième ligne.)
+
+Boeing 747 : $69$ m/s.
+
+$$\frac{69\ \text{m}}{1\ \text{s}} = \frac{69 \times 3\,600\ \text{m}}{1 \times 3\,600\ \text{s}}$$
+
+$$= \frac{248\,400\ \text{m}}{1\ \text{h}} = 248{,}4\ \text{km/h}$$
+
+Usain Bolt (« Us » sur la feuille, sous le Boeing recopié) : $9{,}58$ s sur $100$ m.
+
+$$= \frac{100\ \text{m}}{9{,}58\ \text{s}} = \frac{100 \times \frac{1}{9{,}58}\ \text{m}}{9{,}58 \times \frac{1}{9{,}58}\ \text{s}}$$
+
+$$= \frac{\frac{100}{9{,}58}\ \text{m}}{1\ \text{s}} = \frac{\frac{100}{9{,}58} \times 3\,600\ \text{m}}{1 \times 3\,600\ \text{s}}$$
+
+$$= 37\,578{,}2881\ \text{m/h} = 37{,}5782881\ \text{km/h}$$
+
+Espadon : $11{,}2$ km en $6$ min.
+
+$$\frac{11{,}2\ \text{km}}{6\ \text{min}} = \frac{11{,}1 \times \frac{1}{6}\ \text{km}}{6 \times \frac{1}{6}\ \text{min}}$$
+
+$$= \frac{\frac{11{,}1}{6}\ \text{km}}{1\ \text{min}} = \frac{\frac{11{,}1}{6} \times 60\ \text{km}}{1 \times 60\ \text{min}}$$
+
+$$= 666\ \text{km/h}$$
+
+Boa : $23$ m en $4$ m.
+
+$$\frac{23\ \text{m}}{4\ \text{min}} = \frac{23 \times \frac{1}{4}\ \text{m}}{4 \times \frac{1}{4}\ \text{min}} = \frac{\frac{23}{4}\ \text{m}}{1\ \text{min}}$$
+
+$$\frac{\frac{23}{4} \times 60\ \text{m}}{1 \times 60\ \text{min}} = \frac{345\ \text{m}}{1\ \text{h}} = 0{,}345\ \text{km/h}$$
+
+Limace : $30$ min par m. (Sur la même feuille que le boa, où le titre est corrigé en « 23 m en 4 min » et un « = » est ajouté au début de la deuxième ligne.)
+
+$$\frac{1\ \text{m}}{30\ \text{min}} = \frac{\frac{1}{30}\ \text{m}}{1\ \text{min}} = \frac{\frac{1}{30} \times 60\ \text{m}}{60\ \text{min}}$$
+
+$$= \frac{60}{30}\ \text{m/h} = 2\ \text{m/h} = 0{,}002\ \text{km/h}$$
+
+(« min » rayé et remplacé par « h » dans les deux unités de la dernière ligne.)
+
+Lièvre : $1{,}2$ km/min.
+
+$$= 1{,}2 \times 60\ \text{km/h}$$
+
+$$= 72\ \text{km/h}$$
+
+Lévrier : $20{,}6$ m/s. (Sous le lièvre, sur la même feuille.)
+
+$$= 20{,}6 \times 3\,600\ \text{m/h}$$
+
+$$= 74\,160\ \text{m/h}$$
+
+$$\approx 74{,}2\ \text{km/h}$$
+
+Autruche : $16{,}2$ km en $10$ min. (Sur la feuille de l'exercice 12, dont le calcul est barré d'un trait.)
+
+$$\frac{16{,}2\ \text{km}}{10\ \text{min}} = \frac{16{,}2 \times 6\ \text{km}}{60\ \text{min}}$$
+
+$$= 97{,}2\ \text{km/h}$$
+
+Record du TGV : $638$ m en $4$ s.
+
+$$\frac{638\ \text{m}}{4\ \text{s}} = \frac{638 \times \frac{1}{4}\ \text{m}}{4 \times \frac{1}{4}\ \text{s}} = \frac{638}{4}\ \text{m/s}$$
+
+$$= \frac{638}{4} \times 3\,600\ \text{m/h} = 574\,200\ \text{m/h}$$
+
+$$= 574{,}2\ \text{km/h}$$
+
+Tornade : $130$ m/s. (Le scan est tourné de 90°.)
+
+$$= 130 \times 3\,600\ \text{m/h}$$
+
+$$= 468\,000\ \text{m/h}$$
+
+$$= 468\ \text{km/h}$$
+
+Rotation de la Terre à l'équateur : $464$ m/s.
+
+$$= 464 \times 3\,600\ \text{m/h}$$
+
+$$= 1\,670\,400\ \text{m/h}$$
+
+$$= 1\,670{,}4\ \text{km/h}$$
+
+(Le troisième chiffre de $1\,670\,400$ est peu lisible ; je le lis comme un 7, la même forme que dans $1\,670{,}4$.)
+
+Rotation de la Terre autour du Soleil : $29{,}8$ km/s. (Début du titre raturé.)
+
+$$= 29{,}8 \times 3\,600\ \text{km/h}$$
+
+$$= 107\,280\ \text{km/h}$$
+
+#### Résultat
+
+Rotation de la Terre à l'équateur : $1\,670{,}4$ km/h. Rotation de la Terre autour du Soleil : $107\,280$ km/h. Tornade : $468$ km/h. Record du TGV : $574{,}2$ km/h. Autruche : $97{,}2$ km/h. Lévrier : $74{,}2$ km/h. Lièvre : $72$ km/h. Limace : $0{,}002$ km/h. Boa : $0{,}345$ km/h. Espadon : $666$ km/h. Usain Bolt : $37{,}5782881$ km/h. Boeing 747 : $248{,}4$ km/h. Escargot : $0{,}0018$ km/h. Randonneur : $4{,}6 \times 10^{-7}$ km/h. Guépard et faucon : pas encore de résultat en km/h, les calculs s'arrêtent à une fraction en km sur h.
+
+#### Erreur et correction
+
+Randonneur, guépard, faucon, escargot, Usain Bolt et espadon corrigés.
+
+- **Erreurs :**
+  - Randonneur, deuxième essai : passage de km/s à km/h fait en divisant par $3\,600$ ; la division de $0{,}0016$ par $3\,600$ était fausse elle aussi, et $0{,}0016$ était une valeur tronquée écrite sans « ≈ ».
+  - Guépard, premier essai : $270$ m écrit $2{,}7 \times 10^{-5}$ km, puissance de 10 fausse.
+  - Faucon, premier essai : $150$ m écrit $1{,}5 \times 10^{-5}$ km, puissance de 10 fausse.
+  - Escargot : $12 \times 60$ calculé $180$, et « m » écrit pour les minutes.
+  - Espadon : $11{,}2$ recopié $11{,}1$ à partir de la deuxième fraction, et $666$ km/h qui ne correspondait pas au calcul précédent.
+  - Usain Bolt : résultat non arrondi, $37{,}5782881$ km/h, écrit avec « = » alors que la division ne tombe pas juste.
+- **Correction :** une ligne raturée en haut de la feuille.
+
+Randonneur :
+
+$$\frac{5\ \text{m}}{3\ \text{s}} = \frac{5}{3}\ \text{m/s}$$
+
+$$= \frac{5 \times 10^{-3}}{3}\ \text{km/s}$$
+
+On multiplie par $3\,600$ pour passer en heure.
+
+$$= \frac{5 \times 10^{-3}}{3} \times 3\,600$$
+
+$$= 6$$
+
+Donc $6$ km/h.
+
+Guépard : $270$ m en $9$ s.
+
+$$\frac{270\ \text{m}}{9\ \text{s}} = \frac{0{,}27\ \text{km}}{9\ \text{s}} = \frac{0{,}27 \times \frac{1}{9}}{9 \times \frac{1}{9}\ \text{s}}$$
+
+$$= 0{,}03\ \text{km/s}$$
+
+On multiplie par $3\,600$ pour avoir $3\,600\ \text{s} = 1\ \text{h}$.
+
+$$= 108\ \text{km/h}$$
+
+Rédaction reprise sur la même feuille, avec des unités ajoutées :
+
+Randonneur :
+
+$$= \frac{5 \times 10^{-3}\ \text{km} \times 3\,600}{3\ \text{s}}$$
+
+$$= 6\ \text{km/s} \qquad \text{Donc } 6\ \text{km/h}$$
+
+Guépard :
+
+$$\frac{0{,}27 \times \frac{1}{9}\ \text{km}}{9 \times \frac{1}{9}\ \text{s}}$$
+
+Randonneur refait sur une nouvelle feuille :
+
+$$\frac{5\ \text{m}}{3\ \text{s}} = \frac{0{,}005\ \text{km}}{3\ \text{s}} = \frac{5 \times 10^{-3} \times \frac{1}{3}\ \text{km}}{3 \times \frac{1}{3}\ \text{s}} =$$
+
+$$\approx 0.0016\ \text{km/s}$$
+
+On multiplie par $3\,600$ pour trouver km/h, ce qui donne $6$ km/h.
+
+Randonneur, version finale :
+
+$$\frac{5\ \text{m}}{3\ \text{s}} = \frac{5}{3}\ \text{m/s} = \frac{\frac{5}{3} \times 3\,600\ \text{m}}{1 \times 3\,600\ \text{s}} = \frac{6\,000\ \text{m}}{1\ \text{h}}$$
+
+$$= 6\ \text{km/h}$$
+
+Faucon : $150$ m en $3$ s.
+
+$$\frac{150\ \text{m}}{3\ \text{s}} = \frac{150 \times \frac{1}{3}\ \text{m}}{3 \times \frac{1}{3}\ \text{s}} = \frac{150}{3}\ \text{m/s}$$
+
+$$= \frac{\frac{150}{3} \times 3\,600\ \text{m}}{1 \times 3\,600\ \text{s}} = \frac{180\,000\ \text{m}}{1\ \text{h}}$$
+
+$$= 180\ \text{km/h}$$
+
+Escargot, corrigé sur la même feuille : « m » remplacé par « min », la ligne avec $180$ cm rayée.
+
+$$12\ \text{cm/minute} = \frac{12\ \text{cm}}{1\ \text{min}} = \frac{12 \times 60\ \text{cm}}{1 \times 60\ \text{min}}$$
+
+$$\frac{720\ \text{cm}}{1\ \text{h}} = 0{,}0072\ \text{km/h}$$
+
+Usain Bolt, corrigé sur la même feuille (dernière ligne) :
+
+$$\approx 37\,578{,}3\ \text{m/h}$$
+
+$$\approx 37{,}5783\ \text{km/h}$$
+
+Puis arrondi au dixième en km/h (correction donnée à l'oral, pas sur la feuille) :
+
+$$\approx 37{,}6\ \text{km/h}$$
+
+Espadon, corrigé sur la même feuille (scan de deux pages : un gros plan, puis la feuille entière). $11{,}1$ surchargé en $11{,}2$ dans les deux fractions de la troisième ligne, et corrigé à l'oral dans la deuxième fraction (pas sur la feuille). La ligne $666$ km/h est rayée.
+
+$$\frac{11{,}2\ \text{km}}{6\ \text{min}} = \frac{11{,}2 \times \frac{1}{6}\ \text{km}}{6 \times \frac{1}{6}\ \text{min}}$$
+
+$$= \frac{\frac{11{,}2}{6}\ \text{km}}{1\ \text{min}} = \frac{\frac{11{,}2}{6} \times 60\ \text{km}}{1 \times 60\ \text{min}}$$
+
+$$\frac{\frac{672}{6}\ \text{km}}{1\ \text{h}} = 112\ \text{km/h}$$
+
+- **À retenir :** pour passer d'une vitesse par seconde à une vitesse par heure, on multiplie le haut et le bas de la fraction par le même nombre pour que le dénominateur fasse $3\,600$ s, soit $1$ h.
