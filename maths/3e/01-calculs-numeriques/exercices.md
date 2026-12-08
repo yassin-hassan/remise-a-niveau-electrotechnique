@@ -91,7 +91,7 @@ $A = \frac{44}{21}$, $B = \frac{-2}{3}$, $C = \frac{-7}{72}$.
 
 **Source :** Yvan Monka, calculs numériques (exercice extrait du manuel Myriade 3e, Bordas)
 **Date :** 2026-12-08
-**Brouillon :** [scan 3](brouillons/2026-12-08-fractions-3.pdf), [scan 4](brouillons/2026-12-08-fractions-4.pdf)
+**Brouillon :** [scan 3](brouillons/2026-12-08-fractions-3.pdf), [scan 4](brouillons/2026-12-08-fractions-4.pdf), [scan 5](brouillons/2026-12-08-puissances-1.pdf) (c recopié)
 
 #### Énoncé
 
@@ -115,7 +115,7 @@ $$\frac{7}{15} - \frac{3}{25} : \frac{9}{35} = \frac{7}{15} - \frac{3}{25} \time
 
 $$= \frac{7}{15} - \frac{7}{15} = 0$$
 
-c. (Le scan 4 est tourné de 90°.)
+c. (Le scan 4 est tourné de 90°. Le c est recopié à l'identique en haut du scan 5.)
 
 $$\left(\frac{1}{2}\right)^3 - \left(\frac{1}{3}\right)^2 = \frac{1^3}{2^3} - \frac{1^2}{3^2} = \frac{1}{8} - \frac{1}{9}$$
 
@@ -124,3 +124,81 @@ $$= \frac{9 - 8}{72} = \frac{1}{72}$$
 #### Résultat
 
 a. $\frac{25}{18}$ ; b. $0$ ; c. $\frac{1}{72}$.
+
+### Exercice 5 : écrire avec une unique puissance
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-08
+**Brouillon :** [scan 5](brouillons/2026-12-08-puissances-1.pdf), [scan 6](brouillons/2026-12-08-puissances-2.pdf)
+
+#### Énoncé
+
+Simplifier les écritures suivantes en les écrivant avec une unique puissance :
+
+$$A = 5 \times 5 \times 5 \times 5 \times 5 \times 5 \qquad B = 2 \times 4 \times 8 \times 1^2 \qquad C = 9 \times 3^2 \times 9^3 \times 3^4 \times 3^0$$
+
+#### Résolution
+
+$$A = 5^6$$
+
+$$B = 2 \times 2^2 \times 2^3 \times 2^0$$
+
+$$= 2^6$$
+
+(Un premier début de $B$ est barré ; dans la première ligne, un « 1 » est barré et remplacé par $2^0$.)
+
+$$C = 9 \times 3^2 \times 9^3 \times 3^4 \times 3^0$$
+
+$$= 3^2 \times 3^2 \times (3^2)^3 \times 3^4 \times 3^0$$
+
+$$= 3^8 \times 3^6 = 3^{14}$$
+
+(La dernière ligne de $C$ est recopiée en haut du scan 6.)
+
+#### Résultat
+
+$A = 5^6$, $B = 2^6$, $C = 3^{14}$.
+
+### Exercice 6 : calculs avec des puissances
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-08
+**Brouillon :** [scan 6](brouillons/2026-12-08-puissances-2.pdf), [scan 7](brouillons/2026-12-08-puissances-3.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Calculer :
+
+$$A = 5 \times 2^4 - (-5)^2 \times 2 \qquad B = 4^2 \times (-2)^3 + 2^{-3} \qquad C = 7 \times (8 - 3^2)^4 \qquad D = (-1)^6 \times (-1)^7$$
+
+#### Résolution
+
+(Le scan 6 est tourné de 90°.)
+
+$$A = 5 \times 2^4 - (-5)^2 \times 2$$
+
+$$= 5 \times 16 - 25 \times 2$$
+
+$$= 80 - 50 = 30$$
+
+(Un début de deuxième ligne est raturé.)
+
+$$B = 4^2 \times (-2)^3 + 2^{-3}$$
+
+$$= 16 \times (-8) + 2^{-3}$$
+
+(Tentative barrée : $= 8 + 2^{-3}$, puis $8 + \frac{1}{2^3} = 8 + \frac{1}{8} = \frac{64 + 1}{8} = \frac{65}{8}$.)
+
+$$= -128 + \frac{1}{2^3} = -128 + \frac{1}{8}$$
+
+$$= \frac{-1\,023}{8} = -127{,}875$$
+
+$$D = (-1)^6 \times (-1)^7 = 1 \times (-1) = -1$$
+
+$$C = 7 \times (8 - 3^2)^4 = 7 \times (-1)^4 = 7 \times 1 = 7$$
+
+#### Résultat
+
+$A = 30$, $B = \frac{-1\,023}{8} = -127{,}875$, $C = 7$, $D = -1$.
