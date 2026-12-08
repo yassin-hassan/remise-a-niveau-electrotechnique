@@ -202,3 +202,145 @@ $$C = 7 \times (8 - 3^2)^4 = 7 \times (-1)^4 = 7 \times 1 = 7$$
 #### Résultat
 
 $A = 30$, $B = \frac{-1\,023}{8} = -127{,}875$, $C = 7$, $D = -1$.
+
+### Exercice 7 : hauteur d'une balle qui rebondit
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-08
+**Brouillon :** [scan](brouillons/2026-12-08-balle-rebonds.pdf)
+
+#### Énoncé
+
+On laisse tomber une balle d'une hauteur de 2 m. À chaque rebond, elle rebondit aux trois quarts de la hauteur d'où elle est tombée. Quelle est la hauteur, au centimètre près, de la balle au sixième rebond ?
+
+#### Résolution
+
+(Schéma : une flèche verticale de 2 m.)
+
+$$\left(\left(\left(2 \times \frac{3}{4}\right) \times \frac{3}{4}\right) \times \frac{3}{4}\right) \dots \quad \text{6 fois}$$
+
+$$2 \times \left(\frac{3}{4}\right)^6 \approx 0{,}36\ \text{m}$$
+
+$$\approx 36\ \text{cm}$$
+
+Après le 6ème rebond la balle atteint la hauteur d'environ 36 cm.
+
+#### Résultat
+
+Environ $36$ cm.
+
+### Exercice 8 : écrire sous la forme $a^{-n}$
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-08
+**Brouillon :** [scan](brouillons/2026-12-08-puissances-negatives.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Écrire sous la forme $a^{-n}$ :
+
+$$A = \frac{1}{3 \times 3 \times 3 \times 3 \times 3} \qquad B = \frac{1}{(-6) \times (-6) \times (-6)} \qquad C = \frac{1}{(-6)^8 \times (-1)^8}$$
+
+#### Résolution
+
+(Le scan est tourné de 90° ; la phrase de réponse de l'exercice 7 est recopiée en haut de la feuille.)
+
+$$A = \frac{1}{3 \times 3 \times 3 \times 3 \times 3} = \frac{1}{3^5} = 3^{-5}$$
+
+$$B = \frac{1}{(-6) \times (-6) \times (-6)} = \frac{1}{(-6)^3} = (-6)^{-3}$$
+
+$$C = \frac{1}{(-6)^8 \times (-1)^8} = \frac{1}{(-6)^8 \times 1} = \frac{1}{(-6)^8} = (-6)^{-8}$$
+
+#### Résultat
+
+$A = 3^{-5}$, $B = (-6)^{-3}$, $C = (-6)^{-8}$.
+
+### Exercice 9 : écrire sous forme scientifique
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-08
+**Brouillon :** [scan](brouillons/2026-12-08-notation-scientifique-1.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Écrire sous forme scientifique :
+
+$$A = 8\,300\,000 \qquad B = 19\,308\,000\,000 \qquad C = 0{,}00023$$
+
+$$D = 0{,}000\,045 \qquad E = 147{,}3 \times 10^5 \qquad F = 0{,}0125 \times 10^{-2}$$
+
+#### Résolution
+
+$$A = 8\,300\,000 = 8{,}3 \times 10^6$$
+
+$$B = 19\,308\,000\,000 = 1{,}9308 \times 10^{10}$$
+
+$$C = 0{,}00023 = 2{,}3 \times 10^{-4}$$
+
+$$D = 0{,}000\,045 = 4{,}5 \times 10^{-5}$$
+
+$$E = 147{,}3 \times 10^5$$
+
+$$= 1{,}473 \times 10^7$$
+
+$$F = 0{,}0125 \times 10^{-2}$$
+
+$$= 1{,}125 \times 10^{-4}$$
+
+#### Résultat
+
+$A = 8{,}3 \times 10^6$, $B = 1{,}9308 \times 10^{10}$, $C = 2{,}3 \times 10^{-4}$, $D = 4{,}5 \times 10^{-5}$, $E = 1{,}473 \times 10^7$, $F = 1{,}125 \times 10^{-4}$.
+
+#### Erreur et correction
+
+$F$ : en passant de $0{,}0125 \times 10^{-2}$ à la notation scientifique, les chiffres ont été mal recopiés ($1{,}125$ au lieu de $1{,}25$). L'exposant $-4$ était juste. Correction (donnée à l'oral, pas sur la feuille) :
+
+$$F = 0{,}0125 \times 10^{-2} = 1{,}25 \times 10^{-4}$$
+
+### Exercice 10 : longueurs en mètre et en notation scientifique
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-08
+**Brouillon :** [scan](brouillons/2026-12-08-notation-scientifique-2.pdf)
+
+#### Énoncé
+
+Écrire les longueurs suivantes en mètre et sous forme scientifique :
+
+1. La distance Saturne-Soleil est égale à 1 milliard 427 millions de kilomètres.
+2. L'étoile Sirius se trouve à 81 364,6 milliards de kilomètres.
+3. Le diamètre du virus le SARS-Cov-2 est compris entre 60 et 140 nanomètres.
+
+Indication : $1\ \text{nm} = 10^{-9}$ m.
+
+#### Résolution
+
+1)
+
+$$1\,427\,000\,000\ \text{km}$$
+
+$$= 1{,}427 \times 10^9\ \text{km} = 1{,}427 \times 10^{12}\ \text{m}$$
+
+2)
+
+$$81\,364\,600\,000\,000\ \text{km}$$
+
+$$= 8{,}13646 \times 10^{13}\ \text{km} = 8{,}13646 \times 10^{16}\ \text{m}$$
+
+3)
+
+$$60\ \text{nm} = 60 \times 10^{-9}\ \text{m}$$
+
+$$= 6 \times 10^{-8}\ \text{m}$$
+
+$$140\ \text{nm} = 140 \times 10^{-9}\ \text{m}$$
+
+$$= 1{,}4 \times 10^{-7}\ \text{m}$$
+
+#### Résultat
+
+1. $1{,}427 \times 10^{12}$ m ; 2. $8{,}13646 \times 10^{16}$ m ; 3. entre $6 \times 10^{-8}$ m et $1{,}4 \times 10^{-7}$ m.
