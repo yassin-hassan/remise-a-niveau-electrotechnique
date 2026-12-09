@@ -344,3 +344,139 @@ $$= 1{,}4 \times 10^{-7}\ \text{m}$$
 #### Résultat
 
 1. $1{,}427 \times 10^{12}$ m ; 2. $8{,}13646 \times 10^{16}$ m ; 3. entre $6 \times 10^{-8}$ m et $1{,}4 \times 10^{-7}$ m.
+
+### Exercice 11 : comparer des nombres en notation scientifique
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-09
+**Brouillon :** aucun, réponses données à l'oral
+
+#### Énoncé
+
+1. On donne les distances séparant des planètes de notre système solaire au Soleil :
+
+| Planète | Distance au Soleil |
+|---|---|
+| La Terre | $1{,}5 \times 10^8$ km |
+| Saturne | $1{,}5 \times 10^9$ km |
+| Vénus | $1{,}1 \times 10^8$ km |
+| Mars | $2{,}2 \times 10^8$ km |
+
+Ranger ces planètes selon leur éloignement au Soleil.
+
+2. On a déterminé les dimensions de certaines cellules et virus. Voici les résultats :
+
+| Objet | Diamètre |
+|---|---|
+| Cellule animale | $5 \times 10^{-2}$ mm |
+| Cellule végétale | $8{,}5 \times 10^{-2}$ mm |
+| Virus | $5{,}5 \times 10^{-3}$ mm |
+
+Ranger les cellules et virus dans l'ordre croissant de leur dimension.
+
+#### Résolution
+
+1) Saturne, Mars, la Terre, Vénus.
+
+2) Virus, cellule animale, cellule végétale.
+
+#### Résultat
+
+1. Saturne, Mars, la Terre, Vénus ; 2. virus, cellule animale, cellule végétale.
+
+### Exercice 12 : division des bactéries
+
+**Source :** Yvan Monka, calculs numériques
+**Date :** 2026-12-09
+**Brouillon :** aucun, réponse donnée à l'oral
+
+#### Énoncé
+
+On admet que lorsque les conditions sont favorables, une bactérie se divise en deux bactéries, puis chacune des deux bactéries obtenues se divise à nouveau en deux nouvelles bactéries et ainsi de suite...
+
+Sachant que le nombre de bactéries est multiplié par deux toutes les 30 min, combien obtient-on de bactéries au bout de 24 h ?
+
+#### Résolution
+
+Sachant qu'il y a 48 fois 30 min dans 24, nous obtiendrons donc $2^{48}$ bactéries après 24 h.
+
+#### Résultat
+
+$2^{48}$ bactéries au bout de 24 h.
+
+### Exercice 13 : calculer des expressions pour $x = 4$ et $y = -2$
+
+**Source :** manuel Myriade 3e (Bordas), repris par Yvan Monka, calculs numériques
+**Date :** 2026-12-09
+**Brouillon :** [scan](brouillons/2026-12-09-expressions-x-y.pdf)
+
+#### Énoncé
+
+Calculer les expressions suivantes pour $x = 4$ et $y = (-2)$ :
+
+a. $3 + x^2 + y^2$ $\qquad$ b. $4 + x^3 - y^5$ $\qquad$ c. $(x + y)^4$ $\qquad$ d. $(x - y)^3$
+
+#### Résolution
+
+a.
+
+$$3 + 4^2 + (-2)^2$$
+
+$$= 3 + 16 + 4$$
+
+$$= 23$$
+
+b.
+
+$$4 + 4^3 - (-2)^5$$
+
+$$= 4 + 64 + 32$$
+
+$$= 100$$
+
+c.
+
+$$(4 - 2)^4 = 2^4 = 16$$
+
+d.
+
+$$(4 - (-2))^3 = 6^3 = 216$$
+
+(Une première valeur de $6^3$ est raturée sur le brouillon.)
+
+#### Résultat
+
+a. $23$ ; b. $100$ ; c. $16$ ; d. $216$.
+
+### Exercice 14 : QCM, brevet Nouvelle-Calédonie 2020
+
+**Source :** Diplôme national du brevet, Nouvelle-Calédonie, 14 décembre 2020, exercice 1 (QCM), questions 1 et 2
+**Date :** 2026-12-09
+**Brouillon :** [scan](brouillons/2026-12-09-brevet-qcm.pdf)
+
+#### Énoncé
+
+Pour chaque question, une seule des trois réponses proposées est exacte. Sur la copie, indiquer le numéro de la question et la réponse A, B ou C choisie. Aucune justification n'est demandée.
+
+| | Propositions | Réponse A | Réponse B | Réponse C |
+|---|---|---|---|---|
+| 1. | $\frac{5}{3} - \frac{1}{3} \times \frac{3}{2}$ est égal à : | $\frac{2}{3}$ | $2$ | $\frac{7}{6}$ |
+| 2. | L'écriture scientifique de $245 \times 10^{-5}$ est : | $245 \times 5$ | $2{,}45 \times 10^{-3}$ | $2{,}45 \times 10^{-7}$ |
+
+#### Résolution
+
+1.
+
+$$\frac{5}{3} - \frac{1}{3} \times \frac{3}{2}$$
+
+(Une première tentative est raturée sur le brouillon.)
+
+$$= \frac{5}{3} - \frac{3}{6} = \frac{10 - 3}{6} = \frac{7}{6}$$
+
+2.
+
+$$245 \times 10^{-5} = 2{,}45 \times 10^{-3}$$
+
+#### Résultat
+
+1. $\frac{7}{6}$ ; 2. $2{,}45 \times 10^{-3}$.
