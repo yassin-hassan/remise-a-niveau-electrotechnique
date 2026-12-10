@@ -104,3 +104,161 @@ $$x = -\frac{9}{3} = -3$$
 #### Résultat
 
 $x = -3$.
+
+### Exercice 3 : résoudre une équation avec des fractions
+
+**Source :** Yvan Monka, équations
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-fractions.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre :
+
+$$\frac{x + 4}{3} - \frac{x - 1}{12} = \frac{3}{4}$$
+
+#### Résolution
+
+$$\frac{x + 4}{3} - \frac{x - 1}{12} = \frac{3}{4}$$
+
+$$\frac{4(x + 4)}{12} - \frac{x - 1}{12} = \frac{9}{12}$$
+
+$$4(x + 4) - (x - 1) = 9$$
+
+$$4x + 16 - x + 1 = 9$$
+
+$$3x = 9 - 17$$
+
+$$3x = -8$$
+
+$$x = -\frac{8}{3}$$
+
+#### Résultat
+
+$x = -\dfrac{8}{3}$.
+
+### Exercice 4 : résoudre une équation produit
+
+**Source :** Yvan Monka, équations
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-produit-nul-1.pdf) (haut de la page)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre $(4x + 6)(3 - 7x) = 0$.
+
+#### Résolution
+
+$$4x + 6 = 0$$
+
+$$4x = -6$$
+
+$$x = -\frac{6}{4} = -\frac{3}{2}$$
+
+$$3 - 7x = 0$$
+
+$$-7x = -3$$
+
+$$x = \frac{3}{7}$$
+
+$$S = \left\{ -\frac{3}{2} \, ; \, \frac{3}{7} \right\}$$
+
+#### Résultat
+
+$S = \left\{ -\dfrac{3}{2} \, ; \, \dfrac{3}{7} \right\}$.
+
+### Exercice 5 : résoudre des équations produits
+
+**Source :** Yvan Monka, équations
+**Date :** 2026-12-10
+**Brouillon :** [scan 1](brouillons/2026-12-10-produit-nul-1.pdf) (a et b, bas de la page), [scan 2](brouillons/2026-12-10-produit-nul-2.pdf) (c et d)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre :
+
+a. $(x - 10)(-3x - 12) = 0$ $\qquad$ b. $(6 - y)(-y - 13) = 0$
+
+c. $(2x + 1)(-11 - x) = 0$ $\qquad$ d. $(-4a + 1)(-2 - 6a) = 0$
+
+#### Résolution
+
+a.
+
+$$x - 10 = 0 \qquad -3x - 12 = 0$$
+
+$$x = 10 \qquad -3x = 12$$
+
+$$x = -\frac{12}{3} = -4$$
+
+$$S = \{-4 \, ; \, 10\}$$
+
+b.
+
+$$6 - y = 0 \qquad -y - 13 = 0$$
+
+$$-y = -6 \qquad -y = 13$$
+
+$$y = 6 \qquad y = -13$$
+
+$$S = \{-13 \, ; \, 6\}$$
+
+c.
+
+$$2x + 1 = 0 \qquad -11 - x = 0$$
+
+$$2x = -1 \qquad -x = 11$$
+
+$$x = -\frac{1}{2} \qquad x = -11$$
+
+$$S = \left\{-11 \, ; \, -\frac{1}{2}\right\}$$
+
+d.
+
+$$-4a + 1 = 0 \qquad -2 - 6a = 0$$
+
+$$-4a = -1 \qquad -6a = 2$$
+
+$$a = \frac{1}{4} \qquad a = -\frac{2}{6} = -\frac{1}{3}$$
+
+$$S = \left\{-\frac{1}{3} \, ; \, \frac{1}{4}\right\}$$
+
+#### Résultat
+
+a. $S = \{-4 \, ; \, 10\}$ ; b. $S = \{-13 \, ; \, 6\}$ ; c. $S = \left\{-11 \, ; \, -\dfrac{1}{2}\right\}$ ; d. $S = \left\{-\dfrac{1}{3} \, ; \, \dfrac{1}{4}\right\}$.
+
+### Exercice 6 : problème, la carte d'abonnement au cinéma
+
+**Source :** Yvan Monka, équations
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-produit-nul-2.pdf) (bas de la page)
+
+#### Énoncé
+
+Une carte d'abonnement pour le cinéma coûte 12 €. Avec cette carte, le prix d'une entrée est de 5 €. Paulo prétend avoir dépensé 77 € cette année pour le cinéma. Combien de films a-t-il vu ?
+
+#### Résolution
+
+(Première mise en équation raturée : « Soit $x$ la carte d'abonnement, $x = 12$, et $y$ le nombre de films ».)
+
+Soit $x$ le nombre de films.
+
+$$5x + 12 = 77$$
+
+$$5x = 77 - 12$$
+
+$$5x = 65$$
+
+$$x = \frac{65}{5} = 13$$
+
+Paulo a vu 13 films.
+
+#### Résultat
+
+Paulo a vu 13 films.
