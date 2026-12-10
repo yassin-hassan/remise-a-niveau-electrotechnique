@@ -262,3 +262,51 @@ Paulo a vu 13 films.
 #### Résultat
 
 Paulo a vu 13 films.
+
+### Exercice 7 : problème, deux champs de même aire
+
+**Source :** Yvan Monka, équations
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-champs-meme-aire.pdf)
+
+#### Énoncé
+
+Deux agriculteurs possèdent des champs ayant un côté en commun de longueur inconnue. L'un est de forme carrée ; l'autre de forme un triangle rectangle de base 100 m. Sachant que les 2 champs ont même surface, calculer leurs dimensions.
+
+#### Résolution
+
+(Deux premières figures raturées. Figure gardée : un carré de côté $x$ et un triangle rectangle accolé, de côtés de l'angle droit $x$ et 100 m.)
+
+Première tentative, en divisant par $x$ (en partie raturée) :
+
+$$\frac{x \times x}{x} = \frac{50x}{x}$$
+
+$$x^2 = \frac{100x}{2}$$
+
+$$x^2 = 50x$$
+
+$$x = 50$$
+
+Reprise :
+
+$$x^2 - 50x = 0$$
+
+$$x(x - 50) = 0$$
+
+$$S = \{0 \, ; \, 50\}$$
+
+0 n'est pas intéressante car cela veut dire pas de champs.
+
+Surface champ carré : 50 m de côté.
+
+Surface champ triangle : 100 m et 50 m pour les côtés de l'angle droit.
+
+#### Résultat
+
+Champ carré : 50 m de côté. Champ triangulaire : côtés de l'angle droit de 100 m et 50 m.
+
+#### Erreur et correction
+
+- **Erreur :** première tentative, passage de $x^2 = 50x$ à $x = 50$ en divisant par $x$, sans justifier que $x \neq 0$. La solution $x = 0$ disparaît sans être examinée.
+- **Correction :** tout ramené d'un côté, $x^2 - 50x = 0$, factorisé en $x(x - 50) = 0$, produit nul : $S = \{0 \, ; \, 50\}$. La valeur 0 est écartée car le champ carré serait réduit à un point et le champ triangulaire à une barrière de 100 m.
+- **À retenir :** ne pas diviser par une expression qui contient l'inconnue. Ramener tout d'un côté pour avoir « … = 0 », factoriser, appliquer le produit nul, puis trier les solutions selon le contexte.
