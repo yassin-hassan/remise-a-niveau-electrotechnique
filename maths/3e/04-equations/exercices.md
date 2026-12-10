@@ -800,3 +800,51 @@ e) $-3t = -45$, $t = \dfrac{45}{3} = 15$
 Exercice 5 : a) $\dfrac{1}{2}$ ; b) $\dfrac{8}{7}$ ; c) $4$ ; d) $\dfrac{16}{5}$ ; e) $-9$.
 
 Exercice 6 : a) $-\dfrac{5}{4}$ ; b) $3$ ; c) $15$ ; d) $50$ ; e) $15$.
+
+### Exercice 14 : équations avec un coefficient fractionnaire (entraînement 7)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 7
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-entrainement-5.pdf) (en bas, « Ex 8 : a » commencé, sans calcul)
+
+#### Énoncé
+
+Résoudre les équations :
+
+a) $8 = 4y$ $\quad$ b) $-10x = 100$ $\quad$ c) $\dfrac{4}{-5}x = 2$ $\quad$ d) $\dfrac{2}{3}x = 9$ $\quad$ e) $\dfrac{8}{7}x = 14$
+
+#### Résolution
+
+a)
+
+$$8 = 4y$$
+
+$$\frac{8}{4} = y = 2$$
+
+b) (zéros barrés pour simplifier la fraction)
+
+$$-10x = 100$$
+
+$$x = -\frac{100}{10} = -10$$
+
+c)
+
+$$\frac{4}{-5}x = 2$$
+
+$$x = 2 \times \frac{-5}{4} = \frac{-10}{4} = -\frac{5}{2}$$
+
+d)
+
+$$\frac{2}{3}x = 9$$
+
+$$x = 9 \times \frac{3}{2} = \frac{27}{2}$$
+
+e)
+
+$$\frac{8}{7}x = 14$$
+
+$$x = \frac{14 \times 7}{8} = \frac{98}{8} = \frac{49}{4}$$
+
+#### Résultat
+
+a) $y = 2$ ; b) $x = -10$ ; c) $x = -\dfrac{5}{2}$ ; d) $x = \dfrac{27}{2}$ ; e) $x = \dfrac{49}{4}$.
