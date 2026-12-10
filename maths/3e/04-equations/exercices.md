@@ -310,3 +310,105 @@ Champ carré : 50 m de côté. Champ triangulaire : côtés de l'angle droit de 
 - **Erreur :** première tentative, passage de $x^2 = 50x$ à $x = 50$ en divisant par $x$, sans justifier que $x \neq 0$. La solution $x = 0$ disparaît sans être examinée.
 - **Correction :** tout ramené d'un côté, $x^2 - 50x = 0$, factorisé en $x(x - 50) = 0$, produit nul : $S = \{0 \, ; \, 50\}$. La valeur 0 est écartée car le champ carré serait réduit à un point et le champ triangulaire à une barrière de 100 m.
 - **À retenir :** ne pas diviser par une expression qui contient l'inconnue. Ramener tout d'un côté pour avoir « … = 0 », factoriser, appliquer le produit nul, puis trier les solutions selon le contexte.
+
+### Exercice 8 : programme de calcul, brevet 2020
+
+**Source :** Brevet des collèges Métropole La Réunion, 14 septembre 2020, exercice 2 (vidéo d'Yvan Monka)
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-brevet-2020-programme-calcul.pdf) (2 pages ; la page 2 est coupée à droite)
+
+#### Énoncé
+
+On considère le programme de calcul suivant :
+
+- Choisir un nombre ;
+- Ajouter 7 à ce nombre ;
+- Soustraire 7 au nombre choisi au départ ;
+- Multiplier les deux résultats précédents ;
+- Ajouter 50.
+
+1. Montrer que si le nombre choisi au départ est 2, alors le résultat obtenu est 5.
+2. Quel est le résultat obtenu avec ce programme si le nombre choisi au départ est $-10$ ?
+3. Un élève s'aperçoit qu'en calculant le double de 2 et en ajoutant 1, il obtient 5, le même résultat que celui qu'il a obtenu à la question 1. Il pense alors que le programme de calcul revient à calculer le double du nombre de départ et à ajouter 1. A-t-il raison ?
+4. Si $x$ désigne le nombre choisi au départ, montrer que le résultat du programme de calcul est $x^2 + 1$.
+5. Quel(s) nombre(s) doit-on choisir au départ du programme de calcul pour obtenir 17 comme résultat ?
+
+#### Résolution
+
+1.
+
+- $2$
+- $9$
+- $2 - 7 = -5$
+- $-5 \times 9 = -45$
+- $-45 + 50 = 5$
+
+On trouve bien 5.
+
+2.
+
+- $-10$
+- $-10 + 7 = -3$
+- $-10 - 7 = -17$
+- $-3 \times -17 = 51$
+- $51 + 50 = 101$
+
+On trouve 101 quand $x = -10$.
+
+3. Non car ça ne marche pas pour notre résultat précédent :
+
+- $-10 \times 2 = -20$
+- $-20 + 1 = -19$
+
+Alors que le programme nous donne 101 pour $x = -10$ et non $-19$. (Écrit « 19 » sur le brouillon, corrigé.)
+
+4. Il s'agit de démontrer que $(x - 7)(x + 7) + 50 = x^2 + 1$.
+
+$$(x - 7)(x + 7) + 50 = x^2 - 7^2 + 50$$
+
+$$= x^2 - 49 + 50 = x^2 + 1$$
+
+C'est démontré.
+
+5. Posons :
+
+$$x^2 + 1 = 17$$
+
+$$x^2 = 17 - 1$$
+
+$$x^2 = 16$$
+
+$$x = \sqrt{16} = 4$$
+
+On choisit $x = 4$.
+
+Plus général :
+
+$$x^2 + 1 = 17$$
+
+$$x^2 + 1 - 17 = 0$$
+
+$$x^2 - 16 = 0$$
+
+$$x^2 - 4^2 = 0$$
+
+$$(x - 4)(x + 4) = 0$$
+
+$$x - 4 = 0 \qquad x + 4 = 0$$
+
+$$x = 4 \qquad x = -4$$
+
+Nous avons $S = \{-4 \, ; \, 4\}$. (Fin de la phrase coupée sur le scan.)
+
+#### Résultat
+
+1. 5 ; 2. 101 ; 3. non ; 4. démontré ; 5. $x = 4$, puis $S = \{-4 \, ; \, 4\}$ dans la version générale.
+
+#### Erreur et correction
+
+- **Erreur :** question 5, première version, passage de $x^2 = 16$ à $x = \sqrt{16} = 4$ seulement. La solution négative est perdue, alors que l'énoncé demande « quel(s) nombre(s) ».
+- **Correction :** tout ramené d'un côté, $x^2 - 16 = 0$, écrit $x^2 - 4^2 = 0$, factorisé en $(x - 4)(x + 4) = 0$, produit nul : $x = 4$ ou $x = -4$.
+- **À retenir :** pour une équation avec $x^2$, ramener tout d'un côté, factoriser et appliquer le produit nul, au lieu de prendre directement la racine carrée.
+- **Erreur :** question 3, « et non 19 » au lieu de $-19$, signe perdu en recopiant le résultat dans la phrase.
+- **Correction :** « et non $-19$ ».
+- **À retenir :** relire la phrase de conclusion en la comparant au calcul.
