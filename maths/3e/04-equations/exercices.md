@@ -412,3 +412,161 @@ Nous avons $S = \{-4 \, ; \, 4\}$. (Fin de la phrase coupée sur le scan.)
 - **Erreur :** question 3, « et non 19 » au lieu de $-19$, signe perdu en recopiant le résultat dans la phrase.
 - **Correction :** « et non $-19$ ».
 - **À retenir :** relire la phrase de conclusion en la comparant au calcul.
+
+### Exercice 9 : programme de calcul Scratch, Julie et Maxime
+
+**Source :** Yvan Monka, équations
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-programme-scratch.pdf) (2 pages)
+
+#### Énoncé
+
+On considère le programme de calcul ci-contre dans lequel x, Etape 1, Etape 2 et Résultat sont quatre variables.
+
+Programme Scratch (blocs recopiés) :
+
+- quand le drapeau est cliqué ;
+- demander « Choisis un nombre. » et attendre ;
+- mettre x à réponse ;
+- dire « Je multiplie le nombre par 6. » pendant 2 secondes ;
+- mettre Etape 1 à $6 \times x$ ;
+- dire « J'ajoute 10 au résultat. » pendant 2 secondes ;
+- mettre Etape 2 à Etape 1 $+ 10$ ;
+- dire « Je divise le résultat par 2. » pendant 2 secondes ;
+- mettre Résultat à Etape 2 $/ 2$ ;
+- dire regroupe « J'obtiens finalement » Résultat.
+
+1. a. Julie a fait fonctionner ce programme en choisissant le nombre 5. Vérifier que ce qui est dit à la fin est : « J'obtiens finalement 20 ».
+   b. Que dit le programme si Julie le fait fonctionner en choisissant au départ le nombre 7 ?
+2. Julie fait fonctionner le programme, et ce qui est dit à la fin est : « J'obtiens finalement 8 ». Quel nombre Julie a-t-elle choisi au départ ?
+3. Si l'on appelle $x$ le nombre choisi au départ, écrire en fonction de $x$ l'expression obtenue à la fin du programme, puis réduire cette expression autant que possible.
+4. Maxime utilise le programme de calcul ci-dessous :
+   - Choisir un nombre.
+   - Lui ajouter 2.
+   - Multiplier le résultat par 5.
+
+   Peut-on choisir un nombre pour lequel le résultat obtenu par Maxime est le même que celui obtenu par Julie ?
+
+#### Résolution
+
+1. a. (Une tentative raturée sur les deux premières lignes.)
+
+- Réponse : $x = 5$
+- Étape 1 : $6 \times 5 = 30$
+- Étape 2 : $30 + 10 = 40$
+- Résultat : $40 / 2 = 20$
+
+Le programme imprime bien le résultat de 20.
+
+b.
+
+- Réponse : $x = 7$
+- Étape 1 : $6 \times 7 = 42$
+- Étape 2 : $42 + 10 = 52$
+- Résultat : $\dfrac{52}{2} = 26$
+
+Elle obtient 26.
+
+2. Il faut généraliser le programme :
+
+$$\frac{6x + 10}{2}$$
+
+Posons :
+
+$$\frac{6x + 10}{2} = 8$$
+
+$$3x + 5 = 8$$
+
+$$3x = 8 - 5 = 3$$
+
+$$x = 1$$
+
+Julie a choisi 1.
+
+3.
+
+$$A(x) = 3x + 5$$
+
+4. Le programme de Maxime donne :
+
+$$5(x + 2)$$
+
+On veut donc trouver $x$ pour que :
+
+$$3x + 5 = 5(x + 2)$$
+
+$$3x + 5 = 5x + 10$$
+
+$$3x - 5x = 10 - 5$$
+
+$$-2x = 5$$
+
+$$x = -\frac{5}{2}$$
+
+#### Résultat
+
+1. a. 20 ; b. 26 ; 2. Julie a choisi 1 ; 3. $A(x) = 3x + 5$ ; 4. $x = -\dfrac{5}{2}$.
+
+### Exercice 10 : QCM sur les équations
+
+**Source :** Yvan Monka, équations, QCM en vidéo
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-qcm.pdf) (2 pages ; la page 2 ne contient que la réponse à la question 5)
+
+#### Énoncé
+
+(Seules les bonnes réponses figurent sur la capture d'écran du corrigé ; les autres propositions n'ont pas été recopiées.)
+
+1. $-21$ est la solution de l'équation : … (C : $\dfrac{x}{-3} = 7$)
+2. L'équation $3x - 5 + 2x = 1 - 7x$ … (A : a pour solution $\dfrac{1}{2}$)
+3. L'équation $4(2x - 4) + x = -(1 - 6x)$ a pour solution : … (B : $5$)
+4. Les solutions de l'équation $(8x - 4)(3 + 6x) = 0$ sont : … (A : $-\dfrac{1}{2}$ et $\dfrac{1}{2}$)
+5. $-5$ est la solution de l'équation : … (A : $x^2 - 25 = 0$)
+
+#### Résolution
+
+Q1 : C (une première lettre raturée)
+
+Q2 :
+
+$$3x - 5 + 2x = 1 - 7x$$
+
+$$3x + 7x + 2x = 1 + 5$$
+
+$$12x = 6$$
+
+$$x = \frac{6}{12} = \frac{1}{2}$$
+
+Réponse A.
+
+Q3 :
+
+$$4(2x - 4) + x = -(1 - 6x)$$
+
+$$8x - 16 + x = -1 + 6x$$
+
+$$8x + x - 6x = -1 + 16$$
+
+$$3x = 15$$
+
+$$x = \frac{15}{3} = 5$$
+
+Réponse B.
+
+Q4 :
+
+$$(8x - 4)(3 + 6x) = 0$$
+
+$$8x - 4 = 0 \qquad 3 + 6x = 0$$
+
+$$8x = 4 \qquad 6x = -3$$
+
+$$x = \frac{4}{8} = \frac{1}{2} \qquad x = -\frac{3}{6} = -\frac{1}{2}$$
+
+Réponse A.
+
+Q5 : A (lettre repassée, peu lisible sur le scan)
+
+#### Résultat
+
+Cinq bonnes réponses sur cinq : 1 C, 2 A, 3 B, 4 A, 5 A.
