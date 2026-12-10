@@ -570,3 +570,233 @@ Q5 : A (lettre repassée, peu lisible sur le scan)
 #### Résultat
 
 Cinq bonnes réponses sur cinq : 1 C, 2 A, 3 B, 4 A, 5 A.
+
+### Exercice 11 : vérifier si des nombres sont solutions (entraînement 1)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 1
+**Date :** 2026-12-10
+**Brouillon :** [scan 1](brouillons/2026-12-10-entrainement-1.pdf) (en haut, une ligne « Q5 » raturée, reste du QCM), [scan 2](brouillons/2026-12-10-entrainement-2.pdf) (haut de la page : $-3$ refait et $-5$)
+
+#### Énoncé
+
+Vérifier si les nombres suivants sont solutions de l'équation $6x^2 + 6x - 36 = 0$ :
+
+$$10 \; ; \; 2 \; ; \; 0 \; ; \; -3 \; ; \; -5$$
+
+#### Résolution
+
+$$6x^2 + 6x - 36 = 0$$
+
+$x = 10$ :
+
+$$6(10^2) + 6(10) - 36$$
+
+$$= 600 + 60 - 36 = 660 - 36 = 624 \neq 0$$
+
+Non.
+
+$x = 2$ :
+
+$$6(2^2) + 6(2) - 36 = 24 + 12 - 36 = 36 - 36 = 0$$
+
+Solution.
+
+$x = 0$ :
+
+$$6(0^2) + 6(0) - 36 = -36$$
+
+Non.
+
+$x = -3$ :
+
+$$6(-3^2) + 6(-3) - 36 = 6 \times 9 + -9 - 36$$
+
+$$= 54 - 45 = 9$$
+
+Non.
+
+#### Suite (scan 2)
+
+$x = -3$ (refait) :
+
+$$6(-3^2) + 6(-3) - 36 = 6 \times 9 - 18 - 36$$
+
+$$= 54 - 54 = 0$$
+
+Solution.
+
+$x = -5$ :
+
+$$6(-5^2) + 6(-5) - 36 = 6 \times 25 - 30 - 36$$
+
+$$= 150 - 66 = 84$$
+
+Non.
+
+#### Résultat
+
+2 et $-3$ sont solutions ; 10, 0 et $-5$ ne sont pas solutions.
+
+#### Erreur et correction
+
+- **Erreur :** $x = -3$, premier essai : $6(-3)$ calculé $-9$, au lieu d'une multiplication. Le résultat final (9) et la conclusion « Non » étaient donc faux.
+- **Correction :** $6(-3) = -18$, puis $54 - 18 - 36 = 54 - 54 = 0$ : $-3$ est solution.
+- **À retenir :** une erreur sur un seul terme change la conclusion ; refaire chaque produit séparément avant d'additionner.
+- **Erreur :** $x = -3$ et $x = -5$, notation $6(-3^2)$ et $6(-5^2)$ : sans parenthèses autour du nombre négatif, le carré ne porte que sur 3 ou 5. La bonne valeur était utilisée dans le calcul.
+- **Correction :** $6 \times (-5)^2$, de même $6 \times (-3)^2$.
+- **À retenir :** pour élever un nombre négatif au carré, mettre le nombre entre parenthèses avant l'exposant.
+
+### Exercice 12 : résoudre des équations (entraînement 2, 3 et 4)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement 2 à 4
+**Date :** 2026-12-10
+**Brouillon :** [scan 1](brouillons/2026-12-10-entrainement-2.pdf) (bas de la page), [scan 2](brouillons/2026-12-10-entrainement-3.pdf), [scan 3](brouillons/2026-12-10-entrainement-4.pdf) (haut de la page : 3 b et 4 a refaits)
+
+#### Énoncé
+
+Exercice 2. Résoudre les équations :
+
+a) $4x - 5 = 6 + 3x$ $\qquad$ b) $7x - 3 = -4 + 6x$ $\qquad$ c) $10x - 6 = 5 + 9x + 1$
+
+Exercice 3. Résoudre les équations :
+
+a) $5x = 1 + 4x$ $\qquad$ b) $3 - 4x + 5 = -5x$ $\qquad$ c) $-x - 6 = 4 - 2x + 1$
+
+Exercice 4. Résoudre les équations :
+
+a) $5x - 4 + 6x = 5 + 10x$ $\qquad$ b) $3 - x + 5 = -3x - 5 + x$ $\qquad$ c) $7x - 6 = 3 - 2x - 1 + 8x$
+
+#### Résolution
+
+Sur le brouillon, sous le titre « Ex 2 » : a), puis b) et c), qui sont les équations b et c de l'exercice 3.
+
+Exercice 2 a) (une première écriture raturée) :
+
+$$4x - 5 = 6 + 3x$$
+
+$$4x - 3x = 6 + 5$$
+
+$$x = 11$$
+
+Exercice 3 b) (une ligne raturée) :
+
+$$3 - 4x + 5 = -5x$$
+
+$$-4x + 5x = 5 - 3$$
+
+$$x = 2$$
+
+Exercice 3 c) :
+
+$$-x - 6 = 4 - 2x + 1$$
+
+$$-x + 2x = 4 + 1 + 6$$
+
+$$x = 11$$
+
+Exercice 4 a) :
+
+$$5x - 4x + 6 = 5 + 10x$$
+
+$$5x - 4x - 10x = 5 - 6$$
+
+$$-9x = -1$$
+
+$$x = \frac{1}{9}$$
+
+Exercice 4 b) :
+
+$$3 - x + 5 = -3x - 5 + x$$
+
+$$-x + 3x - x = -5 - 3 - 5$$
+
+$$x = -13$$
+
+Exercice 4 c) :
+
+$$7x - 6 = 3 - 2x - 1 + 8x$$
+
+$$7x + 2x - 8x = 3 - 1 + 6$$
+
+$$x = 8$$
+
+#### Résultat
+
+Exercice 2 a) $x = 11$ ; exercice 3 b) $x = 2$ ; exercice 3 c) $x = 11$ ; exercice 4 a) $x = \dfrac{1}{9}$ ; exercice 4 b) $x = -13$ ; exercice 4 c) $x = 8$.
+
+Pas encore faits : exercice 2 b) et c), exercice 3 a).
+
+#### Suite (scan 3) : 3 b et 4 a refaits
+
+Exercice 3 b) :
+
+$$3 - 4x + 5 = -5x$$
+
+$$-4x + 5x = -5 - 3$$
+
+$$x = -8$$
+
+Exercice 4 a) :
+
+$$5x - 4 + 6x = 5 + 10x$$
+
+$$5x + 6x - 10x = 5 + 4$$
+
+$$x = 9$$
+
+#### Erreur et correction
+
+- **Erreur :** exercice 3 b), deuxième ligne, $-4x + 5x = 5 - 3$ : le $+5$ du membre de gauche passé à droite sans changer de signe. Résultat faux, $x = 2$.
+- **Correction :** $-4x + 5x = -5 - 3$, donc $x = -8$.
+- **À retenir :** chaque terme qui change de membre change de signe, y compris le deuxième nombre.
+- **Erreur :** exercice 4 a), première ligne, énoncé mal recopié : $5x - 4x + 6 = 5 + 10x$ au lieu de $5x - 4 + 6x = 5 + 10x$. Calcul cohérent avec la ligne recopiée, mais ce n'était pas l'équation demandée ($x = \frac{1}{9}$).
+- **Correction :** $5x + 6x - 10x = 5 + 4$, donc $x = 9$.
+- **À retenir :** relire l'énoncé recopié terme par terme avant de commencer.
+
+### Exercice 13 : équations de la forme $ax = b$ (entraînement 5 et 6)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement 5 et 6
+**Date :** 2026-12-10
+**Brouillon :** [scan](brouillons/2026-12-10-entrainement-4.pdf) (sous 3 b et 4 a)
+
+#### Énoncé
+
+Exercice 5. Résoudre les équations :
+
+a) $14x = 7$ $\quad$ b) $7x = 8$ $\quad$ c) $12t = 48$ $\quad$ d) $5x = 16$ $\quad$ e) $-3t = 27$
+
+Exercice 6. Résoudre les équations :
+
+a) $-4x = 5$ $\quad$ b) $-2x = -6$ $\quad$ c) $\dfrac{1}{3}y = 5$ $\quad$ d) $\dfrac{x}{2} = 25$ $\quad$ e) $-3t = -45$
+
+#### Résolution
+
+Exercice 5 :
+
+a) $14x = 7$, $x = \dfrac{7}{14} = \dfrac{1}{2}$
+
+b) $7x = 8$, $x = \dfrac{8}{7}$
+
+c) $12t = 48$, $t = \dfrac{48}{12} = 4$
+
+d) $5x = 16$, $x = \dfrac{16}{5}$
+
+e) $-3t = 27$, $t = -\dfrac{27}{3} = -9$
+
+Exercice 6 :
+
+a) $-4x = 5$, $x = -\dfrac{5}{4}$
+
+b) $-2x = -6$, $x = \dfrac{6}{2} = 3$
+
+c) $\dfrac{1}{3}y = 5$, $y = 15$ (un premier chiffre raturé)
+
+d) $\dfrac{x}{2} = 25$, $x = 50$
+
+e) $-3t = -45$, $t = \dfrac{45}{3} = 15$
+
+#### Résultat
+
+Exercice 5 : a) $\dfrac{1}{2}$ ; b) $\dfrac{8}{7}$ ; c) $4$ ; d) $\dfrac{16}{5}$ ; e) $-9$.
+
+Exercice 6 : a) $-\dfrac{5}{4}$ ; b) $3$ ; c) $15$ ; d) $50$ ; e) $15$.
