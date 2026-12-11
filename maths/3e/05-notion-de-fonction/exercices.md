@@ -330,3 +330,169 @@ c) $f : 1 \mapsto -3$
 **Correction :** deux antécédents de 2 : $-2$ et $-4$ (un autre se trouve entre 5 et 6, vers $5{,}25$ en lecture approchée).
 
 **À retenir :** pour un antécédent, partir de la valeur 2 sur l'axe des ordonnées, aller jusqu'à la courbe, puis lire l'abscisse ; vérifier ensuite en relisant l'image du nombre trouvé.
+
+### Exercice 11 : la ficelle (activité bilan)
+
+**Source :** Yvan Monka, notion de fonction, activité « La ficelle »
+**Date :** 2026-12-11
+**Brouillon :** [scan 1](brouillons/2026-12-11-ficelle-1.pdf) (questions 1 à 3, deux pages), [scan 2](brouillons/2026-12-11-ficelle-2.pdf) (fin de 3, questions 4 à 6), [scan 3](brouillons/2026-12-11-ficelle-3.pdf) (question 7, avec la reprise de 7 c et 7 d)
+
+#### Énoncé
+
+Avec une ficelle de longueur 10 cm, on fabrique un rectangle. On désigne par $x$ la longueur d'un côté de ce rectangle.
+
+1) Calculer l'aire du rectangle pour $x = 3$ cm.
+
+2) Exprimer l'aire du rectangle en fonction de $x$.
+
+3) À l'aide du tableau de valeurs ci-dessous, déterminer la valeur de $x$ pour laquelle l'aire du rectangle semble la plus grande possible.
+
+| $x$ | $1$ | $1{,}5$ | $2$ | $2{,}5$ | $3$ | $3{,}5$ | $4$ | $4{,}5$ |
+|---|---|---|---|---|---|---|---|---|
+| Aire | | | | | | | | |
+
+4) On note $A$ la fonction donnant l'aire du rectangle en fonction de $x$. Justifier que : $A(x) = 5x - x^2$.
+
+5) À l'aide du tableau de valeurs, donner :
+a) l'image de $2{,}5$ par la fonction $A$ ;
+b) un antécédent de $6$ par la fonction $A$.
+
+6) Représenter les données du tableau de valeurs dans un repère tel qu'on trouve en abscisse la longueur du côté du rectangle $x$ et en ordonnée son aire correspondante $A(x)$. Puis, tracer à main levée la courbe représentative de la fonction $A$. Vérifier à l'aide d'un logiciel ou d'une calculatrice.
+
+7) Répondre graphiquement aux questions suivantes :
+a) Donner un ordre de grandeur de l'aire du rectangle si un de ses côtés mesure 0,5 cm ?
+b) Qu'en est-il si un de ses côtés mesure 5 cm ?
+c) Donner les dimensions d'un rectangle dont l'aire est environ égale à 1 cm².
+d) Quelle semble être la nature du rectangle dont l'aire est maximum ?
+
+#### Résolution
+
+En haut de la page, un premier schéma raturé (« $A = 10$ »), puis un rectangle de côté $x$.
+
+Périmètre $= 10$
+
+$P = 2 \times (\text{longueur} + \text{largeur})$, la largeur notée $l$.
+
+1)
+
+$$2(3 + l) = 10$$
+
+$$6 + 2l = 10$$
+
+$$2l = 10 - 6 = 4$$
+
+$$l = \frac{4}{2} = 2$$
+
+Longueur $= 2 = l$
+
+Donc l'aire $= 2 \times 3 = 6$ cm².
+
+2) (début raturé) Soit $l$ la longueur.
+
+$$2(x + l) = 10$$
+
+$$2x + 2l = 10$$
+
+$$2l = 10 - 2x$$
+
+$$l = 5 - x$$
+
+Schéma : rectangle de côtés $x$ et $5 - x$.
+
+$$A(x) = x(5 - x) = 5x - x^2$$
+
+3)
+
+| $x$ | $1$ | $1{,}5$ | $2$ | $2{,}5$ | $3$ | $3{,}5$ | $4$ | $4{,}5$ |
+|---|---|---|---|---|---|---|---|---|
+| $A(x)$ | $4$ | $5{,}25$ | $6$ | $6{,}25$ | $6$ | $5{,}25$ (une valeur raturée au-dessus) | $4$ | $2{,}5$ |
+
+$$A(1) = 5(1) - 1^2 = 5 - 1 = 4$$
+
+(une première ligne pour $A(1{,}5)$ raturée)
+
+$$A(1{,}5) = 5(1{,}5) - 1{,}5^2 = 7{,}5 - 2{,}25 = 5{,}25$$
+
+$$A(2) = 5(2) - 2^2 = 10 - 4 = 6$$
+
+$$A(2{,}5) = 5(2{,}5) - 2{,}5^2 = 12{,}5 - 6{,}25 = 6{,}25$$
+
+$$A(3) = 5(3) - 3^2 = 15 - 9 = 6$$
+
+$$A(3{,}5) = 5(3{,}5) - 3{,}5^2 = 17{,}5 - 12{,}25 = 5{,}25$$
+
+$$A(4) = 5(4) - 4^2 = 20 - 16 = 4$$
+
+$$A(4{,}5) = 5(4{,}5) - 4{,}5^2 = 22{,}5 - 20{,}25 = 2{,}5$$
+
+L'aire est la plus grande quand $x = 2{,}5$.
+
+4) Nous savons que périmètre $= 2(L + l)$.
+
+$$10 = 2(x + l)$$
+
+$$10 = 2x + 2l$$
+
+$$2l = 10 - 2x$$
+
+$$l = 5 - x$$
+
+Et que l'aire d'un rectangle $A = L \times l$.
+
+Donc $A = (5 - x)x = 5x - x^2$.
+
+5) $A(2{,}5) = 6{,}25$
+
+Un antécédent de 6 par $A$ est 2.
+
+6) Graphique tracé à main levée : axe des abscisses gradué 0, 1, 1,5, 2, 2,5, 3, 3,5, 4, 4,5 ; axe des ordonnées $A(x)$ gradué de 1 à 6 ; les huit points du tableau placés et reliés par une courbe en arche, de $x = 1$ à $x = 4{,}5$.
+
+7)
+
+a. Environ 2,25.
+
+b. On voit que $A(5) = 0$.
+
+c. $x$ est de 0,2, donc
+
+(première tentative, barrée ensuite)
+
+$$1 = 0{,}2 \times l$$
+
+$$l = \frac{1}{0{,}2} = \frac{1}{\frac{2}{10}} = 1 \times \frac{10}{2}$$
+
+$$l = \frac{10}{2} = 5$$
+
+(reprise, plus bas sur la page)
+
+$$P = 10 = 2 \times (0{,}2 + l)$$
+
+$$0{,}8 + 2l = 10$$
+
+$$2l = 10 - 0{,}8$$
+
+$$2l = 9{,}2$$
+
+$$l = \frac{9{,}2}{2} = 4{,}6$$
+
+d. Quand $x = 2{,}5$, c'est un carré car un seul point sur la courbe.
+
+(la ligne « Donc $6{,}25 = 2{,}5 \times l$ » raturée)
+
+#### Résultat
+
+1) $6$ cm² ; 2) $A(x) = x(5 - x) = 5x - x^2$ ; 3) aire la plus grande pour $x = 2{,}5$ ; 4) justifié ; 5) a) $6{,}25$, b) $2$ ; 6) courbe tracée de $x = 1$ à $x = 4{,}5$ ; 7) a) environ 2,25 ; b) $A(5) = 0$ ; c) $0{,}2$ et $4{,}6$ (première tentative : $0{,}2$ et $5$) ; d) un carré, pour $x = 2{,}5$.
+
+#### Erreur et correction
+
+**Erreur :** 3), $A(4{,}5)$ : soustraction fausse, $22{,}5 - 20{,}25$ calculé $2{,}5$, reporté dans le tableau et sur le dernier point de la courbe.
+
+**Correction :** $22{,}5 - 20{,}25 = 2{,}25$, donc $A(4{,}5) = 2{,}25$.
+
+**À retenir :** contrôler une valeur par la symétrie du tableau : $A(4{,}5) = A(0{,}5)$, car les deux rectangles sont les mêmes.
+
+**Erreur :** 7 c), première tentative : second côté calculé avec l'aire ($1 = 0{,}2 \times l$, d'où $l = 5$), sans tenir compte de la ficelle ; le rectangle $0{,}2 \times 5$ aurait un périmètre de $10{,}4$ cm. Reprise avec le périmètre, mais $2 \times 0{,}2$ calculé $0{,}8$, d'où $l = 4{,}6$.
+
+**Correction :** $2 \times 0{,}2 = 0{,}4$, donc $2l = 9{,}6$ et $l = 4{,}8$. Rectangle de $0{,}2$ cm sur $4{,}8$ cm, d'aire $0{,}96$ cm², environ 1 cm².
+
+**À retenir :** dans un problème avec contrainte (ici la ficelle de 10 cm), le second côté découle toujours de la contrainte, $l = 5 - x$ ; vérifier le résultat en recalculant le périmètre.
