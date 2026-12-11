@@ -848,3 +848,385 @@ $$x = \frac{14 \times 7}{8} = \frac{98}{8} = \frac{49}{4}$$
 #### Résultat
 
 a) $y = 2$ ; b) $x = -10$ ; c) $x = -\dfrac{5}{2}$ ; d) $x = \dfrac{27}{2}$ ; e) $x = \dfrac{49}{4}$.
+
+### Exercice 15 : équations avec des parenthèses (entraînement 8)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 8
+**Date :** 2026-12-11
+**Brouillon :** [scan 1](brouillons/2026-12-11-entrainement-6.pdf) (a ; nouveau scan de la page de l'exercice 14, avec la suite en bas), [scan 2](brouillons/2026-12-11-entrainement-7.pdf) (b et c)
+
+#### Énoncé
+
+Résoudre les équations :
+
+a) $3(x - 5) + (8x + 2) = 7x - 9$ $\quad$ b) $2(x - 3) - (x + 5) = 4$ $\quad$ c) $3(x + 1) - 2(3x + 3) = 0$
+
+#### Résolution
+
+a)
+
+$$3(x - 5) + (8x + 2) = 7x - 9$$
+
+$$3x - 15 + 8x + 2 = 7x - 9$$
+
+$$3x + 8x - 7x = -9 - 2 + 15$$
+
+$$4x = 4$$
+
+$$x = 1$$
+
+b)
+
+$$2(x - 3) - (x + 5) = 4$$
+
+$$2x - 6 - x - 5 = 4$$
+
+$$2x - x = 4 + 5 + 6$$
+
+$$x = 16$$
+
+c)
+
+$$3(x + 1) - 2(3x + 3) = 0$$
+
+$$3x + 3 - 6x - 6 = 0$$
+
+$$3x - 6x = 6 - 3$$
+
+$$-3x = 3$$
+
+$$x = -1$$
+
+#### Résultat
+
+a) $x = 1$ ; b) $x = 16$ ; c) $x = -1$.
+
+#### Erreur et correction
+
+**Erreur :** b), dernière ligne, addition fausse dans le membre de droite : $4 + 5 + 6$ calculé $16$.
+
+**Correction :** $4 + 5 + 6 = 15$, donc $x = 15$.
+
+**À retenir :** refaire les additions de la dernière ligne avant d'écrire la solution.
+
+### Exercice 16 : équations avec des parenthèses (entraînement 9)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 9
+**Date :** 2026-12-11
+**Brouillon :** [scan 1](brouillons/2026-12-11-entrainement-7.pdf) (a, en bas), [scan 2](brouillons/2026-12-11-entrainement-8.pdf) (b à d), [scan 3](brouillons/2026-12-11-entrainement-9.pdf) (e et f)
+
+#### Énoncé
+
+Résoudre les équations :
+
+a) $2x - 8(x - 4) = 8x + 6 - 7 + 4x$ $\quad$ b) $-(x + 5) = 5(1 - 2x)$
+
+c) $9x - 7x + 5 - 9x = 6 - 4x + 8x$ $\quad$ d) $6(3y - 5) = -(-5 - y)$
+
+e) $7x - 2x + 2x - 9 + 7x = 14x$ $\quad$ f) $-(18 - x) + 7(3x + 5) = -(2 - 4x)$
+
+#### Résolution
+
+a)
+
+$$2x - 8(x - 4) = 8x + 6 - 7 + 4x$$
+
+$$2x - 8x + 32 = 8x + 6 - 7 + 4x$$
+
+$$2x - 8x - 8x - 4x = 6 - 7 - 32$$
+
+$$-18x = -33$$
+
+$$x = \frac{33}{18} = \frac{11}{6}$$
+
+b)
+
+$$-(x + 5) = 5(1 - 2x)$$
+
+$$-x - 5 = 5 - 10x$$
+
+$$-x + 10x = 5 + 5$$
+
+$$9x = 10$$
+
+$$x = \frac{10}{9}$$
+
+c) (les deux $9x$ barrés sur la deuxième ligne ; première version, corrigée ensuite sur le même brouillon)
+
+$$9x - 7x + 5 - 9x = 6 - 4x + 8x$$
+
+$$9x - 7x + 4x - 8x - 9x = 6 + 5$$
+
+$$-11x = 11$$
+
+$$x = -1$$
+
+d)
+
+$$6(3y - 5) = -(-5 - y)$$
+
+$$18y - 30 = 5 + y$$
+
+$$18y - y = 5 + 30$$
+
+$$17y = 35$$
+
+$$y = \frac{35}{17}$$
+
+e) (une ligne raturée après la première)
+
+$$7x - 2x + 2x - 9 + 7x = 14x$$
+
+$$14x - 14x = 9$$
+
+$$0 = 9$$
+
+Pas de solutions.
+
+f)
+
+$$-(18 - x) + 7(3x + 5) = -(2 - 4x)$$
+
+$$-18 + x + 21x + 35 = -2 + 4x$$
+
+$$x + 21x - 4x = -2 - 35 + 18$$
+
+$$18x = -19$$
+
+$$x = \frac{-19}{18}$$
+
+#### Résultat
+
+a) $x = \dfrac{11}{6}$ ; b) $x = \dfrac{10}{9}$ ; c) $x = -1$ ; d) $y = \dfrac{35}{17}$ ; e) pas de solutions ; f) $x = \dfrac{-19}{18}$.
+
+#### Erreur et correction
+
+**Erreur :** c), deuxième ligne, $+5$ passé dans le membre de droite sans changer de signe : $6 + 5$, d'où $-11x = 11$ et $x = -1$.
+
+**Correction :** $6 - 5$, donc $-11x = 1$ et $x = -\dfrac{1}{11}$.
+
+**À retenir :** un terme qui change de membre change de signe, constantes comme termes en $x$.
+
+### Exercice 17 : équations produits (entraînement 10)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 10
+**Date :** 2026-12-11
+**Brouillon :** [scan](brouillons/2026-12-11-entrainement-10.pdf)
+
+#### Énoncé
+
+Résoudre les équations-produit :
+
+a) $(4x - 4)(8x + 2) = 0$ $\quad$ b) $(x - 6)(x + 3) = 0$ $\quad$ c) $(x + 2)(3x + 3) = 0$
+
+d) $(x - 5)(6x - 12) = 0$ $\quad$ e) $(x - 3)(x + 1) = 0$ $\quad$ f) $(x + 6)(3x - 4) = 0$
+
+#### Résolution
+
+a)
+
+$$(4x - 4)(8x + 2) = 0$$
+
+$4x - 4 = 0$ $\qquad$ $8x + 2 = 0$
+
+$4x = 4$ $\qquad$ $8x = -2$
+
+$x = 1$ $\qquad$ $x = \dfrac{-2}{8} = \dfrac{-1}{4}$ (signe « = » absent après $x$ sur le brouillon, ajouté ensuite)
+
+$$S = \left\{-\frac{1}{4} \, ; \, 1\right\}$$
+
+b)
+
+$$(x - 6)(x + 3) = 0$$
+
+$x - 6 = 0$ $\qquad$ $x + 3 = 0$
+
+$x = 6$ $\qquad$ $x = -3$
+
+$$S = \{-3 \, ; \, 6\}$$
+
+c)
+
+$$(x + 2)(3x + 3) = 0$$
+
+$x + 2 = 0$ $\qquad$ $3x + 3 = 0$
+
+$x = -2$ $\qquad$ $3x = -3$
+
+$\phantom{x = -2}$ $\qquad$ $x = -1$
+
+$$S = \{-2 \, ; \, -1\}$$
+
+d)
+
+$$(x - 5)(6x - 12) = 0$$
+
+$x - 5 = 0$ $\qquad$ $6x - 12 = 0$
+
+$x = 5$ $\qquad$ $6x = 12$
+
+$\phantom{x = 5}$ $\qquad$ $x = \dfrac{12}{6} = 2$
+
+$$S = \{2 \, ; \, 5\}$$
+
+(Ensemble de solutions absent du brouillon, ajouté ensuite.)
+
+e)
+
+$$(x - 3)(x + 1) = 0$$
+
+$x - 3 = 0$ $\qquad$ $x + 1 = 0$
+
+$x = 3$ $\qquad$ $x = -1$
+
+$$S = \{-1 \, ; \, 3\}$$
+
+f)
+
+$$(x + 6)(3x - 4) = 0$$
+
+$x + 6 = 0$ $\qquad$ $3x - 4 = 0$
+
+$x = -6$ $\qquad$ $3x = 4$
+
+$\phantom{x = -6}$ $\qquad$ $x = \dfrac{4}{3}$
+
+$$S = \left\{-6 \, ; \, \frac{4}{3}\right\}$$
+
+#### Résultat
+
+a) $S = \left\{-\dfrac{1}{4} \, ; \, 1\right\}$ ; b) $S = \{-3 \, ; \, 6\}$ ; c) $S = \{-2 \, ; \, -1\}$ ; d) $S = \{2 \, ; \, 5\}$ ; e) $S = \{-1 \, ; \, 3\}$ ; f) $S = \left\{-6 \, ; \, \dfrac{4}{3}\right\}$.
+
+### Exercice 18 : équations produits (entraînement 11)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 11
+**Date :** 2026-12-11
+**Brouillon :** [scan](brouillons/2026-12-11-entrainement-11.pdf)
+
+#### Énoncé
+
+Résoudre les équations-produit :
+
+a) $(3x + 9)(x - 2) = 0$ $\quad$ b) $(4x + 6)(7x - 49) = 0$ $\quad$ c) $(3x + 12)(2 + 3x) = 0$
+
+d) $(6x + 10)(1 - 2x) = 0$ $\quad$ e) $(x - 3)(3x - x) = 0$ $\quad$ f) $(x - 6)(3x + 4) = 0$
+
+#### Résolution
+
+En haut de la page :
+
+Si $A \times B = 0$, alors $A = 0$ ou $B = 0$.
+
+a)
+
+$$(3x + 9)(x - 2) = 0$$
+
+$3x + 9 = 0$ $\qquad$ $x - 2 = 0$
+
+$3x = -9$ $\qquad$ $x = 2$
+
+$x = -\dfrac{9}{3} = -3$
+
+$$S = \{-3 \, ; \, 2\}$$
+
+b)
+
+$$(4x + 6)(7x - 49) = 0$$
+
+$4x + 6 = 0$ $\qquad$ $7x - 49 = 0$
+
+$4x = -6$ $\qquad$ $7x = 49$
+
+$x = \dfrac{-6}{4} = -\dfrac{3}{2}$ $\qquad$ $x = \dfrac{49}{7} = 7$
+
+$$S = \left\{-\frac{3}{2} \, ; \, 7\right\}$$
+
+c)
+
+$$(3x + 12)(2 + 3x) = 0$$
+
+$3x + 12 = 0$ $\qquad$ $2 + 3x = 0$
+
+$3x = -12$ $\qquad$ $3x = -2$
+
+$x = -\dfrac{12}{3} = -4$ $\qquad$ $x = -\dfrac{2}{3}$
+
+$$S = \left\{-4 \, ; \, -\frac{2}{3}\right\}$$
+
+d)
+
+$$(6x + 10)(1 - 2x) = 0$$
+
+$6x + 10 = 0$ $\qquad$ $1 - 2x = 0$
+
+$6x = -10$ $\qquad$ $-2x = -1$
+
+$x = \dfrac{-10}{6}$ $\qquad$ $x = \dfrac{1}{2}$
+
+$$S = \left\{-\frac{10}{6} \, ; \, \frac{1}{2}\right\}$$
+
+(Simplifié ensuite : $-\dfrac{10}{6} = -\dfrac{5}{3}$.)
+
+e)
+
+$$(x - 3)(3x - x) = 0$$
+
+$x = 3$ $\qquad$ $3x - x = 0$
+
+$\phantom{x = 3}$ $\qquad$ $2x = 0$
+
+$\phantom{x = 3}$ $\qquad$ $x = 0$
+
+$$S = \{0 \, ; \, 3\}$$
+
+f)
+
+$$(x - 6)(3x + 4) = 0$$
+
+$x = 6$ $\qquad$ $3x = -4$
+
+$\phantom{x = 6}$ $\qquad$ $x = -\dfrac{4}{3}$
+
+$$S = \left\{-\frac{4}{3} \, ; \, 6\right\}$$
+
+#### Résultat
+
+a) $S = \{-3 \, ; \, 2\}$ ; b) $S = \left\{-\dfrac{3}{2} \, ; \, 7\right\}$ ; c) $S = \left\{-4 \, ; \, -\dfrac{2}{3}\right\}$ ; d) $S = \left\{-\dfrac{5}{3} \, ; \, \dfrac{1}{2}\right\}$ ; e) $S = \{0 \, ; \, 3\}$ ; f) $S = \left\{-\dfrac{4}{3} \, ; \, 6\right\}$.
+
+### Exercice 19 : équations produits avec un facteur constant (entraînement 12 b et f)
+
+**Source :** Yvan Monka, équations, exercices d'entraînement, exercice 12
+**Date :** 2026-12-11
+**Brouillon :** [scan](brouillons/2026-12-11-entrainement-12.pdf)
+
+#### Énoncé
+
+Résoudre les équations-produit :
+
+b) $2(x - 6)(6 - 3x) = 0$ $\quad$ f) $-(x + 1)(2x - 4) = 0$
+
+#### Résolution
+
+b)
+
+$$2(x - 6)(6 - 3x) = 0$$
+
+$x = 6$ $\qquad$ $-3x = -6$
+
+$\phantom{x = 6}$ $\qquad$ $x = \dfrac{6}{3} = 2$
+
+$$S = \{2 \, ; \, 6\}$$
+
+f)
+
+$$-(x + 1)(2x - 4) = 0$$
+
+$x = -1$ $\qquad$ $2x = 4$
+
+$\phantom{x = -1}$ $\qquad$ $x = \dfrac{4}{2} = 2$
+
+$$S = \{-1 \, ; \, 2\}$$
+
+#### Résultat
+
+b) $S = \{2 \, ; \, 6\}$ ; f) $S = \{-1 \, ; \, 2\}$.

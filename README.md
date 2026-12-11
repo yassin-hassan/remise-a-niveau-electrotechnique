@@ -131,7 +131,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Calculs numériques (3e) | Terminé | [08/12](journal.md#2026-12-08), [09/12](journal.md#2026-12-09) |
 | Développements (3e) | Terminé | [09/12](journal.md#2026-12-09) |
 | Factorisations (3e) | Terminé | [09/12](journal.md#2026-12-09), [10/12](journal.md#2026-12-10) |
-| Équations (3e) | En cours | [10/12](journal.md#2026-12-10) |
+| Équations (3e) | Terminé | [10/12](journal.md#2026-12-10), [11/12](journal.md#2026-12-11) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
