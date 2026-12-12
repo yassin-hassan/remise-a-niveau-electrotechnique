@@ -496,3 +496,112 @@ d. Quand $x = 2{,}5$, c'est un carré car un seul point sur la courbe.
 **Correction :** $2 \times 0{,}2 = 0{,}4$, donc $2l = 9{,}6$ et $l = 4{,}8$. Rectangle de $0{,}2$ cm sur $4{,}8$ cm, d'aire $0{,}96$ cm², environ 1 cm².
 
 **À retenir :** dans un problème avec contrainte (ici la ficelle de 10 cm), le second côté découle toujours de la contrainte, $l = 5 - x$ ; vérifier le résultat en recalculant le périmètre.
+
+### Exercice 12 : périmètre et aire (activité)
+
+**Source :** Yvan Monka, notion de fonction, activité « Périmètre et aire »
+**Date :** 2026-12-11
+**Brouillon :** [scan 1](brouillons/2026-12-11-perimetre-et-aire-1.pdf) (questions 1 et 2), [scan 2](brouillons/2026-12-12-perimetre-et-aire-2.pdf) (question 3, 12/12), [scan 3](brouillons/2026-12-12-perimetre-et-aire-3.pdf) (questions 3 c, 3 d et 4, 12/12)
+
+#### Énoncé
+
+On considère un rectangle ABCD d'aire 1. L'objectif du problème est de déterminer les dimensions d'un tel rectangle tel que son périmètre soit minimum.
+
+1) a) Prouver que AB = 2 et BC = 0,5 conviennent.
+b) Calculer le périmètre de ABCD dans ce cas.
+
+2) Faire quelques essais pour d'autres valeurs de AB : dans chaque cas, donner la longueur AB, la longueur BC et la valeur du périmètre correspondante.
+
+3) a) On pose maintenant $x = AB$. Démontrer que $BC = \dfrac{1}{x}$.
+b) Exprimer le périmètre $P$ de ABCD en fonction de $x$.
+c) Recopier et compléter le tableau de valeurs :
+
+| $x$ | $0{,}25$ | $0{,}5$ | $0{,}75$ | $1$ | $1{,}25$ | $1{,}5$ | $1{,}75$ | $2$ | $2{,}25$ | $2{,}5$ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $P(x)$ | | | | | | | | | | |
+
+d) À l'aide du tableau, tracer sur une feuille de papier millimétrée la courbe représentative de la fonction $P$.
+
+4) Déterminer graphiquement la valeur de $x$ pour laquelle le périmètre est minimum et conclure. Sur le graphique, on laissera apparents les traits de construction.
+
+#### Résolution
+
+Schéma : rectangle ABCD, « $A = 1$ ».
+
+1) a)
+
+$$1 = AB \times BC$$
+
+$$1 = 2 \times 0{,}5$$
+
+$$1 = 2 \times \frac{1}{2} = \frac{2}{2} = 1$$
+
+Ça convient.
+
+b)
+
+$$P = 2(AB + BC) = 2(2 + 0{,}5) = 2(2{,}5) = 5$$
+
+2) Supposons $AB = 4$ et $BC = \dfrac{1}{4}$.
+
+$$P = 2(4 + 0{,}25) = 2(4{,}25) = 8{,}5$$
+
+Supposons $AB = 1$, $BC = 1$.
+
+$$P = 2(1 + 1) = 2(2) = 4$$
+
+3) a)
+
+$$\text{Aire} = AB \times BC$$
+
+$$1 = x \times BC$$
+
+$$BC = \frac{1}{x}$$
+
+b)
+
+$$P = 2(AB + BC)$$
+
+$$P(x) = 2\left(x + \frac{1}{x}\right)$$
+
+Lignes raturées sur le brouillon : $= \dfrac{2(x^2 + 1)}{x} = 2(x + 1) = 2x + 2$, « Donc $P(x) = 2x + 2$ », puis $P(x) = \dfrac{2(x^2 + 1)}{x}$.
+
+c)
+
+| $x$ | $0{,}25$ | $0{,}5$ | $0{,}75$ | $1$ | $1{,}25$ | $1{,}5$ | $1{,}75$ | $2$ | $2{,}25$ | $2{,}5$ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $P(x)$ | $8{,}5$ | $5$ | ~~$3{,}5$~~ $4{,}17$ | $4$ | ~~$3{,}6$~~ $4{,}1$ | $4{,}33$ | $4{,}64$ | $5$ | $5{,}38$ | $5{,}8$ |
+
+Sur le brouillon, $3{,}5$ et $3{,}6$ sont rayés, les nouvelles valeurs sont écrites en dessous. Calculs faits à l'oral le 12/12 :
+
+- $P(0{,}75) = 2\left(\dfrac{3}{4} + \dfrac{4}{3}\right)$ : expression posée seul ; calcul donné après demande de la solution, $\dfrac{25}{6} \approx 4{,}17$ ;
+- $P(1{,}25) = 2\left(\dfrac{5}{4} + \dfrac{4}{5}\right) = 2\left(\dfrac{41}{20}\right) = \dfrac{82}{20} = \dfrac{41}{10} = 4{,}1$ ;
+- $P(1{,}5)$ : d'abord $\dfrac{26}{3}$, puis $\dfrac{26}{6} = \dfrac{13}{3} \approx 4{,}3$ ;
+- $P(1{,}75)$ : $\dfrac{7}{4} + \dfrac{4}{7} = \dfrac{65}{28}$, $P(1{,}75) = \dfrac{65}{14}$ ;
+- $P(2) = 5$ (question 1 b) ;
+- $P(2{,}25) = \dfrac{194}{36} = \dfrac{97}{18}$ ;
+- $P(2{,}5) = \dfrac{29}{5}$ (scan 3).
+
+Calcul de $P(2{,}5)$ (scan 3) :
+
+À part : $2 + \dfrac{1}{2} = \dfrac{5}{2}$
+
+$$P(2{,}5) = 2\left(\frac{5}{2} + \frac{2}{5}\right) = 2\left(\frac{25 + 4}{10}\right) = 2\left(\frac{29}{10}\right) = \frac{58}{10} = \frac{29}{5}$$
+
+d) Courbe tracée à main levée, sans papier millimétré : axe des abscisses gradué de $0{,}25$ à $2{,}5$, axe des ordonnées gradué en $4$, $5$ et $8{,}5$. Points placés pour les dix valeurs du tableau, reliés par une courbe qui descend fortement de $x = 0{,}25$ à $x = 0{,}75$, passe par un point bas vers $x = 1$, puis remonte presque en ligne droite jusqu'à $x = 2{,}5$.
+
+4) Minimum est $P(1) = 4$.
+
+Conclusion donnée à l'oral le 12/12 : « carré ».
+
+#### Résultat
+
+Le périmètre est minimum pour $x = 1$ : $P(1) = 4$. Le rectangle d'aire 1 de périmètre minimum est un carré.
+
+#### Erreur et correction
+
+**Erreur :** question 3 c, $P(0{,}75)$ calculé $3{,}5$, puis encore $3{,}5$ avec $2\left(\frac{3}{4} + \frac{4}{3}\right)$ : en passant $\frac{4}{3}$ en douzièmes, numérateur multiplié par $3$ au lieu de $4$ ($\frac{12}{12}$ au lieu de $\frac{16}{12}$). $P(1{,}25)$ calculé $3{,}6$. À l'oral, $P(1{,}5)$ d'abord écrit $\frac{26}{3}$ : dénominateur divisé par $2$ en multipliant la fraction par $2$. $P(2{,}25) = \frac{97}{18} = 5{,}388\ldots$ écrit $5{,}38$ dans le tableau : nombre tronqué au lieu d'être arrondi.
+
+**Correction :** $P(0{,}75) = \frac{25}{6} \approx 4{,}17$ (solution demandée) ; $P(1{,}25) = \frac{41}{10} = 4{,}1$ ; $P(1{,}5) = \frac{26}{6} \approx 4{,}3$ ; $P(2{,}25) \approx 5{,}39$ (corrigé à l'oral, d'abord arrondi au dixième, $5{,}4$).
+
+**À retenir :** pour mettre au même dénominateur, écrire le multiplicateur en haut et en bas de la fraction. Pour multiplier une fraction par un nombre entier, on multiplie seulement le numérateur. Diviser par un nombre plus petit que 1 donne un résultat plus grand. Pour arrondir, regarder le chiffre qui suit le dernier chiffre gardé : s'il vaut 5 ou plus, augmenter le dernier chiffre de 1.
