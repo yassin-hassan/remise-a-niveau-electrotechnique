@@ -286,6 +286,13 @@ $$f(0) = 4(0) + 3 = 3$$
 
 « Camille a parcouru 3 km. »
 
+Reprise de la question 3, le 13/12, en haut du [brouillon suivant](brouillons/2026-12-13-brevet-reunion-2020.pdf) :
+
+$$v = \frac{d}{t}$$
+$$d = v \times t$$
+$$d = 4 \times 0{,}75$$
+$$d = 3$$
+
 4. « On sait qu'elle marche à une vitesse constante de 4 km/h soit $4t$ en fonction de $t$ pour trouver après $t$ heures combien de km a-t-elle parcouru. Mais qu'elle a aussi 45 min d'avance, soit $\frac{3}{4}$ d'une heure, nous pouvons utiliser le tableau de proportionnalité suivant : »
 
 | 1 h | 0,75 h |
@@ -307,3 +314,112 @@ $$g(1{,}5) = 6(1{,}5) = 9$$
 2. $t = \frac{3}{2}$
 3. 3 km.
 5. Claude rattrape Camille après 1 h 30.
+
+### Exercice 9 : Brevet Métropole La Réunion 2020, tarifs des activités
+
+**Source :** Yvan Monka, cours de 3e sur les fonctions affines, brevet des collèges Métropole La Réunion, 14 septembre 2020, exercice 4
+**Date :** 2026-12-13
+**Brouillon :** [scan, pages 1 et 2](brouillons/2026-12-13-brevet-reunion-2020.pdf)
+
+#### Énoncé
+
+Une association propose diverses activités pour occuper les enfants pendant les vacances scolaires. Plusieurs tarifs sont proposés :
+
+- Tarif A : 8 € par demi-journée ;
+- Tarif B : une adhésion de 30 € donnant droit à un tarif préférentiel de 5 € par demi-journée.
+
+Un fichier sur tableur a été préparé pour calculer le coût à payer en fonction du nombre de demi-journées d'activités pour chacun des tarifs proposés :
+
+| | A | B | C | D | E | F |
+|---|---|---|---|---|---|---|
+| 1 | Nombre de demi-journées | 1 | 2 | 3 | 4 | 5 |
+| 2 | Tarif A | 8 | 16 | | | |
+| 3 | Tarif B | 35 | 40 | | | |
+
+Les questions 1, 2, 4 et 5 ne nécessitent pas de justification.
+
+1. Compléter le tableau.
+2. Retrouver parmi les réponses suivantes la formule qui a été saisie dans la cellule B3 avant de l'étirer vers la droite : A `=8*B1`, B `=30*B1+5`, C `=5*B1+30*B1`, D `=30+5*B1`, E `=35`.
+3. On considère les fonctions $f$ et $g$ qui donnent les tarifs à payer en fonction du nombre $x$ de demi-journées d'activités : tarif A, $f(x) = 8x$ ; tarif B, $g(x) = 30 + 5x$. Parmi ces fonctions, quelle est celle qui traduit une situation de proportionnalité ?
+4. Sur le graphique fourni, on a représenté la fonction $g$. Représenter sur ce même graphique la fonction $f$.
+5. Déterminer le nombre de demi-journées d'activités pour lequel le tarif A est égal au tarif B.
+6. Avec un budget de 100 €, déterminer le nombre maximal de demi-journées auxquelles on peut participer. Décrire la méthode choisie.
+
+#### Résolution
+
+1. « Soit $x$ le nombre de demi-journées : »
+
+$$f(x) = 8x \quad (T_A)$$
+$$g(x) = 5x + 30 \quad (T_B)$$
+
+Ligne des lettres de colonnes (A à F) rayée.
+
+| $x$ | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| $T_A$ | 8 | 16 | 24 | 32 | 40 |
+| $T_B$ | 35 | 40 | 45 | 50 | 55 |
+
+2. « Réponse D car elle correspond à $g(x) = 5x + 30$ qui modélise le tarif B. »
+
+3. « La fonction $f$ car linéaire $\Longleftrightarrow$ proportionnalité. »
+
+4. Graphique refait à main levée sur le brouillon : axe des ordonnées gradué en $10$, $20$ et $40$, axe des abscisses gradué en $1$. Droite $g(x)$ qui part de l'axe des ordonnées entre $20$ et $40$. Droite $f(x)$ qui part de l'origine et passe par un point marqué à l'abscisse $1$, vers $10$.
+
+5. « On va résoudre $f(x) = g(x)$ »
+
+$$8x = 30 + 5x$$
+$$8x - 5x = 30$$
+$$x = \frac{30}{3} = 10$$
+
+(coefficient raturé devant $x$ à la dernière ligne)
+
+6.
+
+$$f(x) = 100 \quad \text{quel } x \text{ ?}$$
+$$8x = 100$$
+$$x = \frac{100}{8} = \frac{25}{2} = 12{,}5$$
+
+$$g(x) = 100$$
+$$5x + 30 = 100$$
+$$5x = 70$$
+$$x = \frac{70}{5} = 14$$
+
+« Donc 14 demi-journées avec le tarif B. »
+
+#### Résultat
+
+1. Tarif A : 24, 32, 40 ; tarif B : 45, 50, 55.
+2. Réponse D.
+3. La fonction $f$.
+5. 10 demi-journées.
+6. 14 demi-journées, avec le tarif B.
+
+
+### Exercice 10 : QCM sur les fonctions affines
+
+**Source :** Yvan Monka, QCM en vidéo sur les fonctions affines (3e)
+**Date :** 2026-12-13
+
+#### Énoncé
+
+Cinq questions à choix multiples :
+
+1. Une droite passant par l'origine est tracée. La fonction $f$ représentée est une fonction : A linéaire ; B constante ; C quelconque.
+2. Une droite est tracée. La droite représentative de la fonction $f$ a pour ordonnée à l'origine : A $1$ ; B $-1$ ; C $0$.
+3. Une droite décroissante est tracée. La droite représentative de la fonction $f$ a pour coefficient directeur : A $-2$ ; B $3$ ; C $-3$.
+4. On considère la fonction affine $f$ telle que $f(1) = -3$ et $f(-1) = 2$. Le coefficient directeur de la droite représentative de $f$ est égal à : A $-2{,}5$ ; B $0{,}4$ ; C $-0{,}4$.
+5. Une droite est tracée. Une expression de la fonction $f$ représentée est : A $f(x) = x - 2$ ; B $f(x) = 2x - 1$ ; C $f(x) = x - 1$.
+
+#### Résolution
+
+Réponses données à l'oral le 13/12, sans brouillon :
+
+1. A
+2. B
+3. C
+4. A
+5. B
+
+#### Résultat
+
+1. A, 2. B, 3. C, 4. A, 5. B.
