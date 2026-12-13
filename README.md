@@ -139,7 +139,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Factorisations (3e) | Terminé | [09/12](journal.md#2026-12-09), [10/12](journal.md#2026-12-10) |
 | Équations (3e) | Terminé | [10/12](journal.md#2026-12-10), [11/12](journal.md#2026-12-11) |
 | Notion de fonction (3e) | Terminé | [11/12](journal.md#2026-12-11), [12/12](journal.md#2026-12-12) |
-| Fonctions affines (3e) | En cours | [12/12](journal.md#2026-12-12) |
+| Fonctions affines (3e) | En cours | [12/12](journal.md#2026-12-12), [13/12](journal.md#2026-12-13) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
