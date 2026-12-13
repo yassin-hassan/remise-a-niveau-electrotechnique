@@ -117,6 +117,9 @@ maths/3e/
   06-fonctions-affines/
     exercices.md
     brouillons/
+  07-proportionnalite/
+    exercices.md
+    brouillons/
 a-revoir.md
 journal.md
 ```
@@ -127,19 +130,20 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 
 | Notion | Statut | Journal |
 |---|---|---|
-| Nombres relatifs | Terminé | [20/11](journal.md#2026-11-20), [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24) |
-| Fractions | Terminé | [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24), [25/11](journal.md#2026-11-25) |
-| Divisibilité et nombres premiers | Terminé | [21/11](journal.md#2026-11-21) |
-| Puissances | Terminé | [26/11](journal.md#2026-11-26), [27/11](journal.md#2026-11-27), [28/11](journal.md#2026-11-28), [29/11](journal.md#2026-11-29) |
-| Calcul littéral | Terminé | [02/12](journal.md#2026-12-02), [03/12](journal.md#2026-12-03) |
-| Équations | Terminé | [04/12](journal.md#2026-12-04) |
-| Proportionnalité | Terminé | [05/12](journal.md#2026-12-05), [07/12](journal.md#2026-12-07), [08/12](journal.md#2026-12-08) |
+| Nombres relatifs (4e) | Terminé | [20/11](journal.md#2026-11-20), [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24) |
+| Fractions (4e) | Terminé | [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24), [25/11](journal.md#2026-11-25) |
+| Divisibilité et nombres premiers (4e) | Terminé | [21/11](journal.md#2026-11-21) |
+| Puissances (4e) | Terminé | [26/11](journal.md#2026-11-26), [27/11](journal.md#2026-11-27), [28/11](journal.md#2026-11-28), [29/11](journal.md#2026-11-29) |
+| Calcul littéral (4e) | Terminé | [02/12](journal.md#2026-12-02), [03/12](journal.md#2026-12-03) |
+| Équations (4e) | Terminé | [04/12](journal.md#2026-12-04) |
+| Proportionnalité (4e) | Terminé | [05/12](journal.md#2026-12-05), [07/12](journal.md#2026-12-07), [08/12](journal.md#2026-12-08) |
 | Calculs numériques (3e) | Terminé | [08/12](journal.md#2026-12-08), [09/12](journal.md#2026-12-09) |
 | Développements (3e) | Terminé | [09/12](journal.md#2026-12-09) |
 | Factorisations (3e) | Terminé | [09/12](journal.md#2026-12-09), [10/12](journal.md#2026-12-10) |
 | Équations (3e) | Terminé | [10/12](journal.md#2026-12-10), [11/12](journal.md#2026-12-11) |
 | Notion de fonction (3e) | Terminé | [11/12](journal.md#2026-12-11), [12/12](journal.md#2026-12-12) |
 | Fonctions affines (3e) | Terminé | [12/12](journal.md#2026-12-12), [13/12](journal.md#2026-12-13) |
+| Proportionnalité (3e) | En cours | [13/12](journal.md#2026-12-13) |
 
 Statuts possibles : À faire, En cours, Terminé.
 

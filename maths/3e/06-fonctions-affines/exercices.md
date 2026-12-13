@@ -412,7 +412,13 @@ Cinq questions à choix multiples :
 
 #### Résolution
 
-Réponses données à l'oral le 13/12, sans brouillon :
+Réponses données à l'oral le 13/12. Seule la question 4 a un calcul écrit, en haut du [premier brouillon du chapitre Proportionnalité (3e)](../07-proportionnalite/brouillons/2026-12-13-pourcentages.pdf) :
+
+$A(1 ; -3)$, $B(-1 ; 2)$
+
+$$\frac{2 + 3}{-1 - 1} = \frac{5}{-2}$$
+
+Réponses :
 
 1. A
 2. B
