@@ -341,3 +341,265 @@ $$= 500{,}05 \quad \text{réponse C}$$
 #### Résultat
 
 1 : B, 2 : A, 3 : C, 4 : C, 5 : C.
+
+### Exercice 10 : simplifier des racines carrées
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan](brouillons/2026-12-15-racines-carrees-1.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Simplifier :
+
+$$A = \sqrt{32} \times \sqrt{2} \qquad B = \sqrt{3} \times \sqrt{36} \times \sqrt{3} \qquad C = (4\sqrt{5})^2$$
+
+$$D = \frac{\sqrt{98}}{\sqrt{2}} \qquad E = \frac{\sqrt{50}}{\sqrt{72}} \qquad F = \frac{\sqrt{32} \times \sqrt{10}}{\sqrt{80}}$$
+
+#### Résolution
+
+(Le scan est tourné de 90°.)
+
+$$A = \sqrt{32} \times \sqrt{2} = \sqrt{32 \times 2} = \sqrt{64} = 8$$
+
+$$B = \sqrt{3} \times \sqrt{36} \times \sqrt{3}$$
+
+$$= \sqrt{3 \times 3} \times \sqrt{36}$$
+
+$$= \sqrt{9} \times \sqrt{36} = 3 \times 6 = 18$$
+
+$$C = (4\sqrt{5})^2 = (\sqrt{16}\sqrt{5})^2 = (\sqrt{16 \times 5})^2 = (\sqrt{80})^2 = 80$$
+
+$$D = \frac{\sqrt{98}}{\sqrt{2}} = \sqrt{\frac{98}{2}} = \sqrt{49} = 7$$
+
+$$E = \frac{\sqrt{50}}{\sqrt{72}} = \sqrt{\frac{50}{72}} = \sqrt{\frac{25}{36}}$$
+
+$$= \frac{\sqrt{25}}{\sqrt{36}} = \frac{5}{6}$$
+
+$$F = \frac{\sqrt{32} \times \sqrt{10}}{\sqrt{80}} = \sqrt{\frac{320}{80}}$$
+
+$$= \sqrt{\frac{16}{4}} = \frac{\sqrt{16}}{\sqrt{4}} = \frac{4}{2} = 2$$
+
+#### Résultat
+
+$A = 8$, $B = 18$, $C = 80$, $D = 7$, $E = \frac{5}{6}$, $F = 2$.
+
+### Exercice 11 : écrire sous la forme $a\sqrt{b}$
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan](brouillons/2026-12-15-racines-carrees-2.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Écrire sous la forme $a\sqrt{b}$ :
+
+$$A = \sqrt{72} \qquad B = \sqrt{45}$$
+
+#### Résolution
+
+$$A = \sqrt{72} = \sqrt{9 \times 8} = \sqrt{9}\sqrt{8} = 3\sqrt{8} = 3\sqrt{4 \times 2}$$
+
+(Une première ligne pour $B$ est barrée ici, puis refaite plus bas.)
+
+$$= 3\sqrt{4}\sqrt{2} = 3 \times 2 \times \sqrt{2} = 6\sqrt{2}$$
+
+$$B = \sqrt{45} = \sqrt{9 \times 5} = \sqrt{9}\sqrt{5} = 3\sqrt{5}$$
+
+#### Résultat
+
+$A = 6\sqrt{2}$, $B = 3\sqrt{5}$.
+
+### Exercice 12 : écrire plus simplement
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan](brouillons/2026-12-15-racines-carrees-2.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Écrire plus simplement :
+
+$$A = 4\sqrt{3} - 2\sqrt{3} + 6\sqrt{3} \qquad B = 7\sqrt{2} - 3\sqrt{5} + 8\sqrt{2} - \sqrt{5}$$
+
+#### Résolution
+
+$$A = 4\sqrt{3} - 2\sqrt{3} + 6\sqrt{3}$$
+
+$$= 8\sqrt{3}$$
+
+$$B = 7\sqrt{2} - 3\sqrt{5} + 8\sqrt{2} - \sqrt{5}$$
+
+$$= 15\sqrt{2} - 4\sqrt{5}$$
+
+#### Résultat
+
+$A = 8\sqrt{3}$, $B = 15\sqrt{2} - 4\sqrt{5}$.
+
+### Exercice 13 : réduire (1)
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan 1](brouillons/2026-12-15-racines-carrees-2.pdf), [scan 2](brouillons/2026-12-15-racines-carrees-3.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Réduire :
+
+$$A = \sqrt{12} + 7\sqrt{3} - \sqrt{27} \qquad B = \sqrt{125} - 2\sqrt{20} + 6\sqrt{80}$$
+
+#### Résolution
+
+(Un premier début est raturé sur la deuxième ligne de $A$.)
+
+$$A = \sqrt{12} + 7\sqrt{3} - \sqrt{27}$$
+
+$$= \sqrt{3 \times 2 \times 2} + 7\sqrt{3} - \sqrt{9 \times 3}$$
+
+$$= \sqrt{4}\sqrt{3} + 7\sqrt{3} - \sqrt{9}\sqrt{3}$$
+
+$$= 2\sqrt{3} + 7\sqrt{3} - 3\sqrt{3}$$
+
+$$= 6\sqrt{3}$$
+
+$$B = \sqrt{125} - 2\sqrt{20} + 6\sqrt{80}$$
+
+$$= \sqrt{5 \times 25} - 2\sqrt{5 \times 4} + 6\sqrt{8 \times 10}$$
+
+$$= \sqrt{5}\sqrt{25} - 2\sqrt{5}\sqrt{4} + 6\sqrt{4 \times 2 \times 5 \times 2}$$
+
+(Deux lignes raturées.)
+
+$$= 5\sqrt{5} - 4\sqrt{5} + 12\sqrt{2}\sqrt{5}\sqrt{2}$$
+
+$$= \sqrt{5} + 12\sqrt{5}\sqrt{4} = \sqrt{5} + 24\sqrt{5} = 25\sqrt{5}$$
+
+#### Résultat
+
+$A = 6\sqrt{3}$, $B = 25\sqrt{5}$.
+
+### Exercice 14 : réduire (2)
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan](brouillons/2026-12-15-racines-carrees-3.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon, consigne non écrite.)
+
+Réduire :
+
+$$A = 2\sqrt{18} + \sqrt{32} - \sqrt{50} \qquad B = 3\sqrt{5} - 2\sqrt{20} + 3\sqrt{80}$$
+
+#### Résolution
+
+(Un terme est raturé sur la deuxième ligne de $A$ et sur la troisième ligne de $B$.)
+
+$$A = 2\sqrt{18} + \sqrt{32} - \sqrt{50}$$
+
+$$= 2\sqrt{3 \times 2 \times 3} + \sqrt{4 \times 4 \times 2} - \sqrt{25 \times 2}$$
+
+$$= 2\sqrt{9}\sqrt{2} + \sqrt{4}\sqrt{4}\sqrt{2} - \sqrt{25}\sqrt{2}$$
+
+$$= 6\sqrt{2} + 4\sqrt{2} - 5\sqrt{2} = 5\sqrt{2}$$
+
+$$B = 3\sqrt{5} - 2\sqrt{20} + 3\sqrt{80}$$
+
+$$= 3\sqrt{5} - 2\sqrt{5 \times 4} + 3\sqrt{4 \times 2 \times 5 \times 2}$$
+
+$$= 3\sqrt{5} - 4\sqrt{5} + 12\sqrt{5}$$
+
+$$= 11\sqrt{5}$$
+
+#### Résultat
+
+$A = 5\sqrt{2}$, $B = 11\sqrt{5}$.
+
+### Exercice 15 : écrire sous la forme $a + b\sqrt{c}$
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan](brouillons/2026-12-15-racines-carrees-4.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Écrire sous la forme $a + b\sqrt{c}$ :
+
+$$A = (\sqrt{3} - 4)^2 \qquad B = (\sqrt{2} - \sqrt{5})(\sqrt{2} + \sqrt{5}) \qquad C = (3 + \sqrt{3})(4 - 2\sqrt{3})$$
+
+#### Résolution
+
+$$A = (\sqrt{3} - 4)^2$$
+
+$$= (\sqrt{3})^2 - 8\sqrt{3} + 4^2$$
+
+$$= 3 - 8\sqrt{3} + 16$$
+
+$$= 19 - 8\sqrt{3}$$
+
+$$B = (\sqrt{2} - \sqrt{5})(\sqrt{2} + \sqrt{5})$$
+
+$$= (\sqrt{2})^2 - (\sqrt{5})^2$$
+
+$$= 2 - 5 = -3$$
+
+$$C = (3 + \sqrt{3})(4 - 2\sqrt{3})$$
+
+$$= 12 - 6\sqrt{3} + 4\sqrt{3} - 2\sqrt{3}\sqrt{3}$$
+
+$$= 12 - 2\sqrt{3} - 2\sqrt{9}$$
+
+(Deux lignes raturées.)
+
+$$= 12 - 2\sqrt{3} - 2 \times 3$$
+
+$$= 12 - 2\sqrt{3} - 6$$
+
+$$= -2\sqrt{3} + 6$$
+
+#### Résultat
+
+$A = 19 - 8\sqrt{3}$, $B = -3$, $C = -2\sqrt{3} + 6$.
+
+### Exercice 16 : développer et réduire
+
+**Source :** Yvan Monka, fractions, puissances, racines carrées
+**Date :** 2026-12-15
+**Brouillon :** [scan](brouillons/2026-12-15-racines-carrees-4.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Développer et réduire :
+
+$$A = (3 - \sqrt{2})(3 + \sqrt{2}) \qquad B = (3\sqrt{5} + 1)^2 \qquad C = \sqrt{3}(\sqrt{6} + \sqrt{15}) - 3(\sqrt{2} + \sqrt{5})$$
+
+#### Résolution
+
+$$A = (3 - \sqrt{2})(3 + \sqrt{2}) = 3^2 - (\sqrt{2})^2 = 9 - 2 = 7$$
+
+$$B = (3\sqrt{5} + 1)^2 = (3\sqrt{5})^2 + 6\sqrt{5} + 1$$
+
+$$= 9 \times 5 + 6\sqrt{5} + 1 = 6\sqrt{5} + 46$$
+
+$$C = \sqrt{3}(\sqrt{6} + \sqrt{15}) - 3(\sqrt{2} + \sqrt{5}) = \sqrt{3}\sqrt{6} + \sqrt{3}\sqrt{15} - 3\sqrt{2} - 3\sqrt{5}$$
+
+(Les termes opposés sont barrés sur le brouillon.)
+
+$$= 3\sqrt{2} + 3\sqrt{5} - 3\sqrt{2} - 3\sqrt{5} = 0$$
+
+#### Résultat
+
+$A = 7$, $B = 6\sqrt{5} + 46$, $C = 0$.
