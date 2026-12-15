@@ -120,6 +120,10 @@ maths/3e/
   07-proportionnalite/
     exercices.md
     brouillons/
+maths/2de/
+  01-calcul-litteral/
+    exercices.md
+    brouillons/
 a-revoir.md
 journal.md
 ```
@@ -144,6 +148,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Notion de fonction (3e) | Terminé | [11/12](journal.md#2026-12-11), [12/12](journal.md#2026-12-12) |
 | Fonctions affines (3e) | Terminé | [12/12](journal.md#2026-12-12), [13/12](journal.md#2026-12-13) |
 | Proportionnalité (3e) | Terminé | [13/12](journal.md#2026-12-13) |
+| Calcul littéral (2de) | Terminé | [14/12](journal.md#2026-12-14), [15/12](journal.md#2026-12-15) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
