@@ -127,6 +127,9 @@ maths/2de/
   02-fractions-puissances-racines/
     exercices.md
     brouillons/
+  03-equations/
+    exercices.md
+    brouillons/
 a-revoir.md
 journal.md
 ```
@@ -153,6 +156,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Proportionnalité (3e) | Terminé | [13/12](journal.md#2026-12-13) |
 | Calcul littéral (2de) | Terminé | [14/12](journal.md#2026-12-14), [15/12](journal.md#2026-12-15) |
 | Fractions, puissances, racines carrées (2de) | Terminé | [15/12](journal.md#2026-12-15) |
+| Équations (2de) | Terminé | [15/12](journal.md#2026-12-15) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
