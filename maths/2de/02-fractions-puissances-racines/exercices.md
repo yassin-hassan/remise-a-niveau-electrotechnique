@@ -311,7 +311,7 @@ $10^2$, $10^{-17}$, $10^{-2}$, $10^{19}$.
 1. $\dfrac{3}{5} - \dfrac{2}{5} \times 2$
 2. $\dfrac{-4}{\frac{5}{2}}$
 3. $50 \times 10^7 \times 300 \times 10^{-8}$
-4. (illisible sur le scan)
+4. $\dfrac{40 \times 10^5}{2 \times 10^{-8}}$ (énoncé donné à l'oral, illisible sur le scan)
 5. $5 \times 10^2 + 5 \times 10^{-2}$
 
 #### Résolution
@@ -328,9 +328,9 @@ $$= 15000 \times 10^{-1} = 1500$$
 
 $$= 1{,}5 \times 10^3 \quad \text{réponse C}$$
 
-(Question 4 : page très pâle, seules les deux dernières lignes sont lisibles.)
+(Question 4 : page très pâle, la première ligne de calcul est illisible.)
 
-$$4.\ \ldots = 20 \times 10^{13}$$
+$$4.\ \frac{40 \times 10^5}{2 \times 10^{-8}} = \ldots = 20 \times 10^{13}$$
 
 $$= 2 \times 10^{14} \quad \text{réponse C}$$
 
