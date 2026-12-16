@@ -2,6 +2,12 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-16
+
+**Systèmes d'équations (2de).** Début du chapitre, cours de 2de d'Yvan Monka (dossier ouvert le 15/12). Résolution par substitution, $\begin{cases} 3x + 2y = 0 \\ x - 4y = 14 \end{cases}$ et $\begin{cases} 3x - 2y = -17 \\ -x + y = 6 \end{cases}$ (Systèmes d'équations, [exercices 1 et 2](maths/2de/04-systemes-equations/exercices.md)). Résolution par combinaison linéaire, une équation multipliée puis les deux, dont $\begin{cases} 3x + 2y = 11 \\ 4x - 5y = -16 \end{cases}$ ([exercices 3, 4 et 5](maths/2de/04-systemes-equations/exercices.md)). Deux séries de systèmes, méthode choisie selon le système, dont $\begin{cases} 4x + 9y = 35 \\ 6x - 5y = -77 \end{cases}$ ([exercices 6 et 7](maths/2de/04-systemes-equations/exercices.md)). Le soir, problème mis en système : composition d'un bouquet de 13 fleurs à 14,50 € ([exercice 8](maths/2de/04-systemes-equations/exercices.md)), puis poules et lapins, 21 têtes et 68 pattes ([exercice 9](maths/2de/04-systemes-equations/exercices.md)). QCM de Monka, cinq questions : systèmes sans solution, point d'intersection de deux droites, problème de prix ([exercice 10](maths/2de/04-systemes-equations/exercices.md)). Question sur la multiplication d'une équation par 10 : les coefficients changent, pas les solutions. Fin du chapitre Systèmes d'équations (2de).
+
+**Erreurs.** Aucune erreur dans les exercices 1 à 9. Exercice 2 : première tentative raturée, $-17$ recopié $17$, refaite seul. Exercice 9 : $y = \frac{44}{2}$ raturé, refait seul. Exercice 10, question 3 : erreur de calcul dans le second membre de la deuxième équation après multiplication par $4$, conclusion « pas de solutions » tirée de ce calcul. Corrigé à l'oral : $-12$, même droite, infinité de solutions ; réponse C juste. Lignes barrées dans les exercices 1, 3, 5 et 8. Remarque : exercice 8, inconnues $x$ et $y$ non définies (roses, hortensias), passage aux coefficients entiers ($\times 10$) non écrit.
+
 ## 2026-12-15
 
 **Calcul littéral (2de).** Développements de différences de produits, $A = 3x(1 - x) - (2 + x)(2 - x)$ et $B = (2x - 3)^2 - (x - 3)(2 - 2x)$ (Calcul littéral, [exercice 16](maths/2de/01-calcul-litteral/exercices.md)). Factorisations : facteur commun $3x$ dans $6x - 3xy + 15x^2$, facteur commun entre parenthèses dans $D$, facteur commun $(3x - 4)$ dans $(3x - 4)^2 + 3x - 4$, différence de deux carrés $16 - (1 - 3x)^2$ ([exercice 17](maths/2de/01-calcul-litteral/exercices.md)). Fin du chapitre Calcul littéral (2de).

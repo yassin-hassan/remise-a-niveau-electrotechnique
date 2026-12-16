@@ -130,6 +130,9 @@ maths/2de/
   03-equations/
     exercices.md
     brouillons/
+  04-systemes-equations/
+    exercices.md
+    brouillons/
 a-revoir.md
 journal.md
 ```
@@ -157,6 +160,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Calcul littéral (2de) | Terminé | [14/12](journal.md#2026-12-14), [15/12](journal.md#2026-12-15) |
 | Fractions, puissances, racines carrées (2de) | Terminé | [15/12](journal.md#2026-12-15) |
 | Équations (2de) | Terminé | [15/12](journal.md#2026-12-15) |
+| Systèmes d'équations (2de) | Terminé | [16/12](journal.md#2026-12-16) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
