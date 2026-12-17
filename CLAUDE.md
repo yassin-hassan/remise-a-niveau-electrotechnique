@@ -11,7 +11,7 @@ Ce dépôt documente ma remise à niveau en mathématiques et en électrotechniq
 5. **Tableau de progression.** Mets à jour le tableau du README quand je termine une notion. Il a un tableau par partie (Maths 4e, Maths 3e, Maths 2de, Électricité...) ; un nouveau chapitre y est ajouté avec le statut « En cours » et un lien vers son `exercices.md`.
 6. **Langue :** français. Pas d'emojis, pas de formules creuses.
 7. **Commits :** propose un message de commit court en français (ex. `maths: équations, exercices 1 à 8`), mais laisse-moi valider avant de committer. N'ajoute jamais de ligne `Co-Authored-By` ni aucune mention de Claude dans les commits.
-8. **Nouveau chapitre.** Quand je commence un nouveau chapitre, crée son dossier numéroté à la suite des autres (ex. `maths/4e/03-puissances/`), avec un `exercices.md` (titre, source, date) et un dossier `brouillons/` (avec un `.gitkeep` tant qu'il est vide).
+8. **Nouveau chapitre.** Quand je commence un nouveau chapitre, crée son dossier numéroté à la suite des autres (ex. `maths/4e/03-puissances/`), avec un `exercices.md` (titre, source, date) et un dossier `brouillons/` (avec un `.gitkeep` tant qu'il est vide). Ne crée pas de dossier `notes-de-cours/` d'office : seulement quand j'ajoute des notes de cours au chapitre, qui y sont alors rangées (un fichier `.md` par sujet), avec un lien vers elles en tête de l'`exercices.md`.
 9. **Nouveau brouillon.** Quand j'ajoute un brouillon dans un dossier `brouillons/`, sans attendre que je le demande : retire du fichier toute donnée de localisation (GPS), renomme-le au format `AAAA-MM-JJ-sujet.pdf`, transcris-le dans le `exercices.md` du chapitre (règle 2), puis vérifie-le (règle 3).
 
 ## Modèle d'exercice
