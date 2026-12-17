@@ -16,59 +16,42 @@ Les résolutions sont les miennes, erreurs comprises. Quand je me trompe, je gar
 
 ## Progression
 
-| Notion | Statut | Journal |
+### Maths 4e
+
+| Chapitre | Statut | Période |
 |---|---|---|
-| Nombres relatifs (4e) | Terminé | [20/11](journal.md#2026-11-20), [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24) |
-| Fractions (4e) | Terminé | [21/11](journal.md#2026-11-21), [23/11](journal.md#2026-11-23), [24/11](journal.md#2026-11-24), [25/11](journal.md#2026-11-25) |
-| Divisibilité et nombres premiers (4e) | Terminé | [21/11](journal.md#2026-11-21) |
-| Puissances (4e) | Terminé | [26/11](journal.md#2026-11-26), [27/11](journal.md#2026-11-27), [28/11](journal.md#2026-11-28), [29/11](journal.md#2026-11-29) |
-| Calcul littéral (4e) | Terminé | [02/12](journal.md#2026-12-02), [03/12](journal.md#2026-12-03) |
-| Équations (4e) | Terminé | [04/12](journal.md#2026-12-04) |
-| Proportionnalité (4e) | Terminé | [05/12](journal.md#2026-12-05), [07/12](journal.md#2026-12-07), [08/12](journal.md#2026-12-08) |
-| Calculs numériques (3e) | Terminé | [08/12](journal.md#2026-12-08), [09/12](journal.md#2026-12-09) |
-| Développements (3e) | Terminé | [09/12](journal.md#2026-12-09) |
-| Factorisations (3e) | Terminé | [09/12](journal.md#2026-12-09), [10/12](journal.md#2026-12-10) |
-| Équations (3e) | Terminé | [10/12](journal.md#2026-12-10), [11/12](journal.md#2026-12-11) |
-| Notion de fonction (3e) | Terminé | [11/12](journal.md#2026-12-11), [12/12](journal.md#2026-12-12) |
-| Fonctions affines (3e) | Terminé | [12/12](journal.md#2026-12-12), [13/12](journal.md#2026-12-13) |
-| Proportionnalité (3e) | Terminé | [13/12](journal.md#2026-12-13) |
-| Calcul littéral (2de) | Terminé | [14/12](journal.md#2026-12-14), [15/12](journal.md#2026-12-15) |
-| Fractions, puissances, racines carrées (2de) | Terminé | [15/12](journal.md#2026-12-15) |
-| Équations (2de) | Terminé | [15/12](journal.md#2026-12-15) |
-| Systèmes d'équations (2de) | Terminé | [16/12](journal.md#2026-12-16) |
-| Notions de base de l'électricité | En cours | [17/12](journal.md#2026-12-17) |
+| [Nombres relatifs](maths/4e/01-nombres-relatifs/exercices.md) | Terminé | [20/11](journal.md#2026-11-20) → [24/11](journal.md#2026-11-24) |
+| [Fractions](maths/4e/02-fractions/exercices.md) | Terminé | [21/11](journal.md#2026-11-21) → [25/11](journal.md#2026-11-25) |
+| [Puissances](maths/4e/03-puissances/exercices.md) | Terminé | [26/11](journal.md#2026-11-26) → [29/11](journal.md#2026-11-29) |
+| [Calcul littéral](maths/4e/04-calcul-litteral/exercices.md) | Terminé | [02/12](journal.md#2026-12-02) → [03/12](journal.md#2026-12-03) |
+| [Équations](maths/4e/05-equations/exercices.md) | Terminé | [04/12](journal.md#2026-12-04) |
+| [Proportionnalité](maths/4e/06-proportionnalite/exercices.md) | Terminé | [05/12](journal.md#2026-12-05) → [08/12](journal.md#2026-12-08) |
+
+### Maths 3e
+
+| Chapitre | Statut | Période |
+|---|---|---|
+| [Calculs numériques](maths/3e/01-calculs-numeriques/exercices.md) | Terminé | [08/12](journal.md#2026-12-08) → [09/12](journal.md#2026-12-09) |
+| [Développements](maths/3e/02-developpements/exercices.md) | Terminé | [09/12](journal.md#2026-12-09) |
+| [Factorisations](maths/3e/03-factorisations/exercices.md) | Terminé | [09/12](journal.md#2026-12-09) → [10/12](journal.md#2026-12-10) |
+| [Équations](maths/3e/04-equations/exercices.md) | Terminé | [10/12](journal.md#2026-12-10) → [11/12](journal.md#2026-12-11) |
+| [Notion de fonction](maths/3e/05-notion-de-fonction/exercices.md) | Terminé | [11/12](journal.md#2026-12-11) → [12/12](journal.md#2026-12-12) |
+| [Fonctions affines](maths/3e/06-fonctions-affines/exercices.md) | Terminé | [12/12](journal.md#2026-12-12) → [13/12](journal.md#2026-12-13) |
+| [Proportionnalité](maths/3e/07-proportionnalite/exercices.md) | Terminé | [13/12](journal.md#2026-12-13) |
+
+### Maths 2de
+
+| Chapitre | Statut | Période |
+|---|---|---|
+| [Calcul littéral](maths/2de/01-calcul-litteral/exercices.md) | Terminé | [14/12](journal.md#2026-12-14) → [15/12](journal.md#2026-12-15) |
+| [Fractions, puissances, racines carrées](maths/2de/02-fractions-puissances-racines/exercices.md) | Terminé | [15/12](journal.md#2026-12-15) |
+| [Équations](maths/2de/03-equations/exercices.md) | Terminé | [15/12](journal.md#2026-12-15) |
+| [Systèmes d'équations](maths/2de/04-systemes-equations/exercices.md) | Terminé | [16/12](journal.md#2026-12-16) |
+
+### Électricité
+
+| Chapitre | Statut | Période |
+|---|---|---|
+| [Notions de base](electricite/01-notions-de-base/exercices.md) | En cours | [17/12](journal.md#2026-12-17) → |
 
 Statuts possibles : À faire, En cours, Terminé.
-
-## Modèle d'exercice
-
-```markdown
-### Exercice N : titre court
-
-**Source :** Yvan Monka, chapitre, numéro de l'exercice
-**Date :** AAAA-MM-JJ
-**Brouillon :** [photo](brouillons/nom-du-fichier.jpg)
-
-#### Énoncé
-
-Énoncé court.
-
-#### Résolution
-
-Étapes de calcul en LaTeX :
-
-$$
-(x+3)(x-2) = x^2 - 2x + 3x - 6
-$$
-
-#### Résultat
-
-Résultat final.
-
-#### Erreur et correction
-
-(Section présente uniquement si une erreur a été relevée.)
-- **Erreur :** ligne concernée et nature de l'erreur.
-- **Correction :** ma correction.
-- **À retenir :** ce que je dois surveiller la prochaine fois.
-```
