@@ -133,6 +133,10 @@ maths/2de/
   04-systemes-equations/
     exercices.md
     brouillons/
+electricite/
+  01-notions-de-base/
+    exercices.md
+    brouillons/
 a-revoir.md
 journal.md
 ```
@@ -161,6 +165,7 @@ Chaque chapitre a son dossier. `brouillons/` contient les photos de mes feuilles
 | Fractions, puissances, racines carrées (2de) | Terminé | [15/12](journal.md#2026-12-15) |
 | Équations (2de) | Terminé | [15/12](journal.md#2026-12-15) |
 | Systèmes d'équations (2de) | Terminé | [16/12](journal.md#2026-12-16) |
+| Notions de base de l'électricité | En cours | [17/12](journal.md#2026-12-17) |
 
 Statuts possibles : À faire, En cours, Terminé.
 
