@@ -63,7 +63,7 @@ Le générateur ne fournit pas ces électrons : ce sont ceux du conducteur, qui 
 
 La tension mesure à quel point le générateur pousse les électrons d'une borne vers l'autre. C'est l'écart de niveau électrique entre deux points. Un point qui a des électrons en trop a un niveau bas, un point qui en manque a un niveau haut. Plus l'écart entre les deux est grand, plus les électrons sont poussés fort. Elle se mesure en volts (V) : 1,5 V pour une pile, 230 V pour une prise.
 
-La tension peut exister sans que rien ne circule : une pile posée sur une table a une tension de 1,5 V, même si rien n'y est branché. Elle est prête à pousser, mais il faut un chemin pour que les électrons se déplacent. La tension est la cause, le déplacement des électrons est la conséquence.
+La tension peut exister sans que rien ne circule : une pile posée sur une table a une tension de 1,5 V, même si rien n'y est branché. La pile est prête à pousser, mais il faut un chemin pour que les électrons se déplacent.
 
 ### Qu'est-ce que le courant électrique ?
 
@@ -71,4 +71,29 @@ Quand le générateur pousse les électrons libres, ils dérivent tous ensemble 
 
 ### L'intensité du courant
 
-L'intensité dit combien de charges traversent le conducteur à chaque seconde.
+L'intensité mesure la quantité de charge qui traverse le conducteur à chaque seconde. Plus il passe de charge, plus l'intensité est grande.
+
+Dans un métal, tous les électrons ont la même charge. Mesurer la quantité de charge revient donc à compter les électrons qui passent. Dans l'eau salée, en revanche, certains ions portent 2 ou 3 charges élémentaires et comptent double ou triple. C'est pour ça qu'on parle de quantité de charge pour rester général.
+
+L'intensité se mesure en ampères (A). Une lampe LED consomme environ 0,05 A, une bouilloire environ 10 A. Pour 1 A, environ 6 milliards de milliards d'électrons passent chaque seconde.
+
+### Le sens du courant
+
+Dans le fil, les électrons libres vont de la borne - vers la borne +. Pourtant, on dit que le courant va de la borne + vers la borne - : c'est le sens conventionnel du courant.
+
+Pour que le courant dure, il ne suffit pas que le générateur pousse les électrons : il faut qu'ils puissent revenir à lui. Le chemin qu'ils suivent doit former une boucle : c'est le circuit électrique.
+
+### Le circuit électrique
+
+Pour que le courant dure, le chemin doit former une boucle fermée, qui part d'une borne du générateur et revient à l'autre : c'est un circuit électrique. Si le chemin est coupé, les électrons s'accumulent au bout du fil et repoussent ceux qui arrivent. Le déplacement s'arrête presque aussitôt.
+
+Un circuit simple contient : un générateur, qui met les électrons en mouvement (pile, batterie) ; un ou plusieurs récepteurs, qui utilisent le courant (lampe, moteur, radiateur) ; des fils, qui relient les dipôles (éléments à deux bornes) ; un interrupteur, qui ouvre ou ferme le circuit.
+
+Quand le courant traverse un récepteur, il produit un effet : la lampe éclaire, le radiateur chauffe, le moteur tourne. Ce sont les effets du courant. On en distingue quatre.
+
+### Les effets du courant
+
+- L'effet thermique : les électrons qui circulent heurtent les ions du métal et le chauffent. C'est ce qu'on utilise dans un radiateur ou un grille-pain. Le même effet explique qu'un fil traversé par un courant trop fort chauffe.
+- L'effet lumineux : le courant produit de la lumière : dans une lampe à filament, le fil chauffe tellement qu'il brille, et une LED produit directement de la lumière.
+- L'effet magnétique : un fil parcouru par un courant agit comme un aimant. C'est ce qui fait tourner un moteur.
+- L'effet chimique : le courant provoque des réactions chimiques. C'est ce qui se passe quand on recharge une batterie.

@@ -2,6 +2,16 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-19
+
+**Notions de base de l'électricité.** Suite des notes personnelles ([notes](electricite/01-notions-de-base/notes-de-cours/notions-de-base.md)), bloc sur l'intensité repris le 18/12. Intensité : quantité de charge qui traverse le conducteur chaque seconde, comptage des électrons dans un métal, ions à 2 ou 3 charges élémentaires dans l'eau salée, ampère et ordres de grandeur. Sens conventionnel du courant, de la borne + vers la borne -, opposé au déplacement des électrons. Circuit électrique : boucle fermée, arrêt du courant si le chemin est coupé, générateur, récepteurs, fils, interrupteur, dipôles. Effets du courant : thermique, lumineux, magnétique, chimique. Phrase « La tension est la cause » retirée de la note sur la tension.
+
+Questions traitées à l'oral, hors notes : tension et intensité (analogie des réservoirs), mesure de l'intensité avec un ampèremètre en série et de la tension avec un voltmètre en dérivation, sens du courant à l'intérieur du générateur, dipôles, circuit ouvert et circuit fermé (interrupteur fermé : le courant passe), contacts NO et NF d'un relais, découpage possible des notes en deux fichiers (matière et charge, courant électrique).
+
+**Erreurs.** « La tension est la cause » : la tension présentée comme ce qui agit ; la cause identifiée seul comme le champ créé par les bornes du générateur, phrase retirée.
+
+**À travailler.** Fichier « charge d'une particule et charge globale » encore vide.
+
 ## 2026-12-17
 
 **Notions de base de l'électricité.** Début du chapitre, notes personnelles rédigées avant le cours de Fabrice Sincère, à partir de questions posées à l'oral ([notes](electricite/01-notions-de-base/notes-de-cours/notions-de-base.md)). Chaîne suivie : électricité, charge électrique (propriété de certaines particules, deux signes, attraction et répulsion), particules (proton, neutron, électron), atome (noyau, électrons retenus par attraction, neutralité, identité fixée par le nombre de protons). Électrons de la dernière couche moins retenus, électrons libres dans un métal, ion positif, métal neutre dans son ensemble. Conducteurs et isolants selon le nombre d'électrons libres. Conduction dans l'eau par les ions des sels dissous. Générateur : bornes chargées par réactions chimiques, poussée expliquée par la règle d'attraction et de répulsion, champ électrique de chaque borne, électrons du courant fournis par le conducteur. Tension : écart de niveau électrique entre deux points, en volts. Courant : déplacement d'ensemble de particules chargées. Intensité commencée.
