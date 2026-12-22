@@ -2,11 +2,21 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-22
+
+**Notions de base de l'électricité.** Questions à l'oral, sans ajout aux notes. Potentiel et tension : tension définie comme différence de potentiel entre deux points, un point seul n'a pas de tension, potentiel bas pour un point qui a des électrons en trop (il repousse les électrons), haut pour un point qui en manque (il les attire), potentiel relatif à une référence à 0 V. Tension sans courant (pile seule, circuit ouvert), courant défini comme le déplacement lui-même. Lien tension et intensité pour un même dipôle. Sens de lecture d'une tension (U_AB = -U_BA), aperçu de la loi des mailles et des conventions générateur et récepteur. Énergie : la charge gagne de l'énergie dans le générateur et en perd dans le récepteur, qui la transforme sans garder de charge ; énergie potentielle liée à la position ; potentiel comme énergie d'un coulomb placé en un point. Unités introduites : coulomb, joule, ampère comme coulomb par seconde, watt, puissance égale à tension fois intensité.
+
+Lecture du sommaire et des diapositives de l'introduction du cours d'électrocinétique de Fabrice Sincère : notions introduites par le cours et notions supposées acquises (joule, préfixes, notation scientifique, conversions d'unités). Plan retenu : une fiche courte « Grandeurs et unités électriques » (charge, énergie, intensité, tension, puissance, énergie consommée), une séance sur les préfixes (M, k, m, µ), puis le cours de Fabrice Sincère. Lettres grecques et manipulation des formules laissées pour le cours.
+
+**Erreurs.** « Plus un point a des électrons, plus sa tension est basse » : tension attribuée à un point seul, corrigée seul en potentiel. Courant présenté comme ce qui précède le déplacement des électrons. Récepteur présenté comme gardant la charge qui le traverse, alors qu'il prend son énergie. Potentiel décrit comme « l'énergie que la charge peut générer » : précisé en énergie d'un coulomb, relative à une référence.
+
+**À travailler.** Fiche « Grandeurs et unités électriques ». Préfixes et conversions. Fichier « charge d'une particule et charge globale » encore vide.
+
 ## 2026-12-19
 
 **Notions de base de l'électricité.** Suite des notes personnelles ([notes](electricite/01-notions-de-base/notes-de-cours/notions-de-base.md)), bloc sur l'intensité repris le 18/12. Intensité : quantité de charge qui traverse le conducteur chaque seconde, comptage des électrons dans un métal, ions à 2 ou 3 charges élémentaires dans l'eau salée, ampère et ordres de grandeur. Sens conventionnel du courant, de la borne + vers la borne -, opposé au déplacement des électrons. Circuit électrique : boucle fermée, arrêt du courant si le chemin est coupé, générateur, récepteurs, fils, interrupteur, dipôles. Effets du courant : thermique, lumineux, magnétique, chimique. Phrase « La tension est la cause » retirée de la note sur la tension.
 
-Questions traitées à l'oral, hors notes : tension et intensité (analogie des réservoirs), mesure de l'intensité avec un ampèremètre en série et de la tension avec un voltmètre en dérivation, sens du courant à l'intérieur du générateur, dipôles, circuit ouvert et circuit fermé (interrupteur fermé : le courant passe), contacts NO et NF d'un relais, découpage possible des notes en deux fichiers (matière et charge, courant électrique).
+Questions traitées à l'oral, hors notes : tension et intensité (analogie des réservoirs), mesure de l'intensité avec un ampèremètre en série et de la tension avec un voltmètre en dérivation, sens du courant à l'intérieur du générateur, dipôles, circuit ouvert et circuit fermé (interrupteur fermé : le courant passe), contacts NO et NF d'un relais, découpage possible des notes en deux fichiers (matière et charge, courant électrique). Après le commit des notes : raisons du maintien du sens conventionnel, loi des nœuds sur un schéma de dérivation (cours vidéo), lien avec les lois de Kirchhoff et la loi d'Ohm, tension identique dans des branches en dérivation, court-circuit d'une lampe en série (nœuds, tension nulle à ses bornes, lampe restante plus brillante), différence de freinage entre un fil et un récepteur, tension représentée par des niveaux (altitude, dénivelé), fonctionnement d'une pile (réactions aux deux bornes, équilibre, oxydoréduction), lien historique entre l'électromagnétisme et la relativité restreinte.
 
 **Erreurs.** « La tension est la cause » : la tension présentée comme ce qui agit ; la cause identifiée seul comme le champ créé par les bornes du générateur, phrase retirée.
 
