@@ -2,6 +2,16 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-23
+
+**Notions de base de l'électricité.** Fiche « Grandeurs et unités électriques » ([fiche](electricite/01-notions-de-base/notes-de-cours/grandeurs-et-unites.md)) : charge (coulomb), énergie (joule), intensité ($I = Q / t$), tension ($U = E / Q$), puissance ($P = E / t = U \times I$), énergie consommée ($E = P \times t$, joule et kilowattheure), tableau récapitulatif. Calculs faits à l'oral : énergie reçue chaque seconde sous 230 V et 10 A (2 300 J), énergie d'une bouilloire de 2 300 W en 60 s (138 000 J), énergie d'un radiateur de 2 000 W en 3 h (21 600 000 J, soit 6 kWh).
+
+Questions traitées à l'oral, hors notes : lien entre charge et énergie ($E = Q \times U$), tension de 230 V entre la phase et le neutre d'une prise, courant alternatif (aperçu), rôle de la terre, danger de la phase, très basse tension d'un chargeur d'ordinateur.
+
+**Erreurs.** Énergie du radiateur demandée en kWh, donnée en joules et sans unité ; conversion faite ensuite seul après indication.
+
+**À travailler.** Préfixes et conversions. Toujours écrire l'unité. Fichier « charge d'une particule et charge globale » encore vide.
+
 ## 2026-12-22
 
 **Notions de base de l'électricité.** Questions à l'oral, sans ajout aux notes. Potentiel et tension : tension définie comme différence de potentiel entre deux points, un point seul n'a pas de tension, potentiel bas pour un point qui a des électrons en trop (il repousse les électrons), haut pour un point qui en manque (il les attire), potentiel relatif à une référence à 0 V. Tension sans courant (pile seule, circuit ouvert), courant défini comme le déplacement lui-même. Lien tension et intensité pour un même dipôle. Sens de lecture d'une tension (U_AB = -U_BA), aperçu de la loi des mailles et des conventions générateur et récepteur. Énergie : la charge gagne de l'énergie dans le générateur et en perd dans le récepteur, qui la transforme sans garder de charge ; énergie potentielle liée à la position ; potentiel comme énergie d'un coulomb placé en un point. Unités introduites : coulomb, joule, ampère comme coulomb par seconde, watt, puissance égale à tension fois intensité.
