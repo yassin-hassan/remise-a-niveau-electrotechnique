@@ -69,7 +69,7 @@ $$
 E = P \times t
 $$
 
-Avec $P$ en watts et $t$ en secondes, on obtient des joules. Comme le joule est très petit, on utilise une quantité plus grande pour l'électricité de la maison : le kilowattheure. C'est l'énergie consommée par un appareil de 1 000 W pendant 1 heure.
+Avec $P$ en watts et $t$ en secondes, on obtient des joules. Comme le joule est très petit, on utilise une unité plus grande pour l'électricité de la maison : le kilowattheure. C'est l'énergie consommée par un appareil de 1 000 W pendant 1 heure.
 
 $$
 1 \text{ kWh} = 1\,000 \text{ W} \times 3\,600 \text{ s} = 3\,600\,000 \text{ J}
