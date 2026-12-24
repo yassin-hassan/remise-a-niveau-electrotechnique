@@ -41,8 +41,6 @@ $$
 
 Exemple : avec une pile de 9 V, chaque coulomb qui fait le tour du circuit reçoit 9 joules dans la pile et les laisse dans les récepteurs.
 
-L'intensité dit combien de coulombs passent chaque seconde, et la tension dit combien de joules chaque coulomb transporte. En combinant les deux, on obtient l'énergie fournie chaque seconde : c'est la puissance.
-
 ### 5. La résistance (R), en ohms (Ω)
 
 La résistance dit à quel point un dipôle freine le courant. Pour une même tension, plus elle est grande, plus l'intensité est faible.
@@ -54,6 +52,8 @@ U = R \times I \quad \text{(loi d'Ohm)}
 $$
 
 Exemple : une bouilloire sous 230 V, traversée par 10 A, a une résistance de 23 Ω.
+
+L'intensité dit combien de coulombs passent chaque seconde, et la tension dit combien de joules chaque coulomb transporte. En combinant les deux, on obtient l'énergie fournie chaque seconde : c'est la puissance.
 
 ### 6. La puissance (P), en watts (W)
 
