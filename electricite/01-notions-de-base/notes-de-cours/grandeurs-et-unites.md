@@ -43,7 +43,19 @@ Exemple : avec une pile de 9 V, chaque coulomb qui fait le tour du circuit reço
 
 L'intensité dit combien de coulombs passent chaque seconde, et la tension dit combien de joules chaque coulomb transporte. En combinant les deux, on obtient l'énergie fournie chaque seconde : c'est la puissance.
 
-### 5. La puissance (P), en watts (W)
+### 5. La résistance (R), en ohms (Ω)
+
+La résistance dit à quel point un dipôle freine le courant. Pour une même tension, plus elle est grande, plus l'intensité est faible.
+
+1 ohm : il faut 1 volt pour faire passer 1 ampère.
+
+$$
+U = R \times I \quad \text{(loi d'Ohm)}
+$$
+
+Exemple : une bouilloire sous 230 V, traversée par 10 A, a une résistance de 23 Ω.
+
+### 6. La puissance (P), en watts (W)
 
 La puissance est l'énergie transférée chaque seconde. Elle dit à quelle vitesse un appareil consomme de l'énergie, ou à quelle vitesse un générateur en fournit.
 
@@ -61,7 +73,7 @@ $$
 
 Exemple : une bouilloire branchée sur 230 V et traversée par 10 A a une puissance de 2 300 W. Elle reçoit 2 300 joules chaque seconde.
 
-### 6. L'énergie consommée, en joules (J) ou en kilowattheures (kWh)
+### 7. L'énergie consommée, en joules (J) ou en kilowattheures (kWh)
 
 L'énergie consommée par un appareil dépend de sa puissance et de sa durée de fonctionnement.
 
@@ -85,4 +97,5 @@ Pour obtenir directement des kWh, on met la puissance en kilowatts et la durée 
 | Énergie | $E$ | joule (J) | combien d'énergie | $E = P \times t$ |
 | Intensité | $I$ | ampère (A) | coulombs par seconde | $I = Q / t$ |
 | Tension | $U$ | volt (V) | joules par coulomb | $U = E / Q$ |
+| Résistance | $R$ | ohm (Ω) | volts par ampère | $R = U / I$ |
 | Puissance | $P$ | watt (W) | joules par seconde | $P = E / t = U \times I$ |
