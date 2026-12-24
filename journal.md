@@ -8,9 +8,11 @@ Une entrée par jour de travail, la plus récente en haut.
 
 Fiche « Grandeurs et unités électriques » complétée ([fiche](electricite/01-notions-de-base/notes-de-cours/grandeurs-et-unites.md)) : résistance, ohm et loi d'Ohm ($U = R \times I$).
 
-**Erreurs.** Première série : sens de la conversion inversé pour kV, MΩ et µA (20 kV écrit 0,02 V) ; 300 mA écrit 3 A, décalage de deux rangs au lieu de trois ; zéros placés avant la virgule, puis un rang de trop pour 15 µA. Énergie de la box : puissance divisée par la durée au lieu d'être multipliée. Deuxième série : 36 µA converti comme des mA (0,036 A). Toutes corrigées après indications.
+**Labo.** Première manipulation, simulation PhET : deux lampes de 10 Ω en série sur une pile de 9 V ([compte rendu](electricite/labo/01-lampes-en-serie/compte-rendu.md)). Prévisions écrites avant les mesures, puis mesures au voltmètre et à l'ampèremètre : 4,5 V par lampe, 0 V le long d'un fil, 0,45 A, puis 0,9 A avec une seule lampe. Notions travaillées : potentiel défini pour une charge positive, branchement du voltmètre selon le sens conventionnel, loi d'Ohm appliquée à une portion de circuit (tension et résistance prises entre les deux mêmes points), résistances en série additionnées, puissance.
 
-**À travailler.** Confusion entre milli et micro. Vérifier que le résultat est plausible. Fichier « charge d'une particule et charge globale » encore vide. Suite : cours de Fabrice Sincère, courant électrique.
+**Erreurs.** Première série : sens de la conversion inversé pour kV, MΩ et µA (20 kV écrit 0,02 V) ; 300 mA écrit 3 A, décalage de deux rangs au lieu de trois ; zéros placés avant la virgule, puis un rang de trop pour 15 µA. Énergie de la box : puissance divisée par la durée au lieu d'être multipliée. Deuxième série : 36 µA converti comme des mA (0,036 A). Toutes corrigées après indications. Labo : intensité prévue identique avec une ou deux lampes (conservation de la charge appliquée à deux circuits différents) ; pointes du voltmètre inversées sur L1 (-4,5 V), en suivant le sens des électrons ; puissance de L1 prévue doublée au lieu de quadruplée ; courant imaginé plus fort avant la première lampe.
+
+**À travailler.** Confusion entre milli et micro. Vérifier que le résultat est plausible. Fichier « charge d'une particule et charge globale » encore vide. Distinguer potentiel et tension, charge et énergie. Suite : cours de Fabrice Sincère, courant électrique, et labo sur les lampes en dérivation.
 
 ## 2026-12-23
 
