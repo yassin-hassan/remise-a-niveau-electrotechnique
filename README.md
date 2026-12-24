@@ -48,3 +48,12 @@ Mes sources principales sont les cours d'Yvan Monka ([maths-et-tiques.fr](https:
 | [Notions de base](electricite/01-notions-de-base/exercices.md) | En cours | [17/12](journal.md#2026-12-17) → |
 
 Statuts possibles : À faire, En cours, Terminé.
+
+## Labo
+
+Circuits montés en simulation, avec mes mesures et mes explications.
+
+| Manipulation | Notions | Type | Date |
+|---|---|---|---|
+| [Lampes en série](electricite/labo/01-lampes-en-serie/compte-rendu.md) | Loi des mailles, loi d'Ohm, puissance | Simulation (PhET) | [24/12](journal.md#2026-12-24) |
+| [Court-circuit et fusible](electricite/labo/02-court-circuit-et-fusible/compte-rendu.md) | Court-circuit, protection, recherche de coupure | Simulation (PhET) | [24/12](journal.md#2026-12-24) |
