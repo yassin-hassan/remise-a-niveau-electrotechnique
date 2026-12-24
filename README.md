@@ -39,6 +39,7 @@ Mes sources principales sont les cours d'Yvan Monka ([maths-et-tiques.fr](https:
 | [Fractions, puissances, racines carrées](maths/2de/02-fractions-puissances-racines/exercices.md) | Terminé | [15/12](journal.md#2026-12-15) |
 | [Équations](maths/2de/03-equations/exercices.md) | Terminé | [15/12](journal.md#2026-12-15) |
 | [Systèmes d'équations](maths/2de/04-systemes-equations/exercices.md) | Terminé | [16/12](journal.md#2026-12-16) |
+| [Inéquations](maths/2de/05-inequations/exercices.md) | En cours | [24/12](journal.md#2026-12-24) → |
 
 ### Électricité
 
