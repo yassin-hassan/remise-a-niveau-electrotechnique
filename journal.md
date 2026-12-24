@@ -2,6 +2,14 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-24
+
+**Notions de base de l'électricité.** Séance sur les préfixes, faite à l'oral avant le cours de Fabrice Sincère : méga, kilo, milli, micro et les puissances de 10 correspondantes, facteur 1 000 entre deux préfixes voisins, centi à part (longueurs). Conversions dans les deux sens (kV, mA, µA, MΩ, kΩ). Conversions avant d'appliquer une formule : puissance d'un appareil sous 5 V et 400 mA (2 W), énergie d'une box de 12 W en 24 h (0,288 kWh). Deuxième série de huit questions sur les points ratés, dont un calcul en deux étapes, puissance puis énergie (9 V, 2 000 mA, 3 h : 0,054 kWh) : sept justes sur huit au premier essai.
+
+**Erreurs.** Première série : sens de la conversion inversé pour kV, MΩ et µA (20 kV écrit 0,02 V) ; 300 mA écrit 3 A, décalage de deux rangs au lieu de trois ; zéros placés avant la virgule, puis un rang de trop pour 15 µA. Énergie de la box : puissance divisée par la durée au lieu d'être multipliée. Deuxième série : 36 µA converti comme des mA (0,036 A). Toutes corrigées après indications.
+
+**À travailler.** Confusion entre milli et micro. Vérifier que le résultat est plausible. Fichier « charge d'une particule et charge globale » encore vide. Suite : cours de Fabrice Sincère, courant électrique.
+
 ## 2026-12-23
 
 **Notions de base de l'électricité.** Fiche « Grandeurs et unités électriques » ([fiche](electricite/01-notions-de-base/notes-de-cours/grandeurs-et-unites.md)) : charge (coulomb), énergie (joule), intensité ($I = Q / t$), tension ($U = E / Q$), puissance ($P = E / t = U \times I$), énergie consommée ($E = P \times t$, joule et kilowattheure), tableau récapitulatif. Calculs faits à l'oral : énergie reçue chaque seconde sous 230 V et 10 A (2 300 J), énergie d'une bouilloire de 2 300 W en 60 s (138 000 J), énergie d'un radiateur de 2 000 W en 3 h (21 600 000 J, soit 6 kWh).
