@@ -2,6 +2,14 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-26
+
+**Inéquations (2de).** Suite et fin du chapitre, cours de 2de d'Yvan Monka. Tableaux de signes de fonctions affines et constantes ([exercices 6 et 7](maths/2de/05-inequations/exercices.md)). Inéquations produit, dont $(2x + 4)(3x - 3) \geq 0$ ([exercices 8 et 9](maths/2de/05-inequations/exercices.md)). Inéquations quotient avec valeur interdite, dont $\frac{2x - 10}{x - 4} \geq 3$, ramenée à une comparaison à zéro ([exercices 10 et 11](maths/2de/05-inequations/exercices.md)). Deux QCM, 10 sur 10 ([exercices 12 et 13](maths/2de/05-inequations/exercices.md)).
+
+**Erreurs.** Exercice 6, fonction $g$ : signe perdu en posant l'équation, valeur d'annulation fausse dans le tableau, corrigée ensuite ($x = \frac{1}{3}$). Notation : valeur interdite mal notée dans plusieurs tableaux de quotient (exercices 10, 11 et 13), sans effet sur les solutions. Corrigé après indications : zéro du numérateur d'abord pris pour une valeur interdite.
+
+**À travailler.** Placement du zéro et de la double barre dans un tableau de signes de quotient. Relire le signe en recopiant une équation.
+
 ## 2026-12-24
 
 **Notions de base de l'électricité.** Séance sur les préfixes, faite à l'oral avant le cours de Fabrice Sincère : méga, kilo, milli, micro et les puissances de 10 correspondantes, facteur 1 000 entre deux préfixes voisins, centi à part (longueurs). Conversions dans les deux sens (kV, mA, µA, MΩ, kΩ). Conversions avant d'appliquer une formule : puissance d'un appareil sous 5 V et 400 mA (2 W), énergie d'une box de 12 W en 24 h (0,288 kWh). Deuxième série de huit questions sur les points ratés, dont un calcul en deux étapes, puissance puis énergie (9 V, 2 000 mA, 3 h : 0,054 kWh) : sept justes sur huit au premier essai.

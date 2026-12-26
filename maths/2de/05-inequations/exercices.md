@@ -274,3 +274,479 @@ Droite graduée : partie à gauche de $-\frac{4}{3}$ hachurée, $-\frac{4}{3}$ i
 - d. $x > -3$
 - e. $x > \frac{4}{7}$
 - f. $x \leq -\frac{4}{3}$
+
+### Exercice 6 : tableau de signes d'une fonction affine (1)
+
+**Source :** Yvan Monka, inéquations
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-tableau-signes-1.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Dresser le tableau de signes des fonctions :
+
+- $g(x) = -3x + 1$
+- $h(x) = 7 - x$
+- $k(x) = -2$
+
+#### Résolution
+
+**Fonction $g$**
+
+$$g(x) = 0$$
+
+$$3x + 1 = 0$$
+
+$$3x = -1$$
+
+$$x = -\frac{1}{3}$$
+
+$a < 0$
+
+| $x$ | $-\infty$ |  | $-\frac{1}{3}$ |  | $+\infty$ |
+|---|---|---|---|---|---|
+| $g(x)$ |  | $+$ | $0$ | $-$ |  |
+
+**Fonction $h$**
+
+$$h(x) = 0$$
+
+$$7 - x = 0$$
+
+$$-x = -7$$
+
+$$x = 7$$
+
+$a = -1$
+
+| $x$ | $-\infty$ |  | $7$ |  | $+\infty$ |
+|---|---|---|---|---|---|
+| $h(x)$ |  | $+$ | $0$ | $-$ |  |
+
+**Fonction $k$**
+
+| $x$ | $-\infty$ |  | $+\infty$ |
+|---|---|---|---|
+| $h(x)$ |  | $-$ |  |
+
+#### Résultat
+
+Voir les tableaux de signes.
+
+#### Erreur et correction
+
+- **Erreur :** fonction $g$, première ligne de l'équation : $3x + 1 = 0$ au lieu de $-3x + 1 = 0$. Signe perdu en recopiant, donc valeur fausse dans le tableau.
+- **Correction :** $g(x) = 0$ pour $x = \frac{1}{3}$. Les signes ne changent pas :
+
+| $x$ | $-\infty$ |  | $\frac{1}{3}$ |  | $+\infty$ |
+|---|---|---|---|---|---|
+| $g(x)$ |  | $+$ | $0$ | $-$ |  |
+
+- **À retenir :** vérifier en remplaçant $x$ par la valeur trouvée, on doit obtenir $0$.
+
+### Exercice 7 : tableau de signes d'une fonction affine (2)
+
+**Source :** Yvan Monka, inéquations
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-tableau-signes-2.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Dresser le tableau de signes des fonctions :
+
+- $f(x) = 6 - \frac{x}{4}$
+- $g(x) = -x$
+- $h(x) = x^2 + (1 - x)(1 + x)$
+
+#### Résolution
+
+**Fonction $f$**
+
+$$6 - \frac{x}{4} = 0$$
+
+$$-\frac{1}{4}x = -6$$
+
+$$x = 6 \times 4 = 24$$
+
+$a = -\frac{1}{4}$, décroissante.
+
+| $x$ | $-\infty$ |  | $24$ |  | $+\infty$ |
+|---|---|---|---|---|---|
+| $f(x)$ |  | $+$ | $0$ | $-$ |  |
+
+**Fonction $g$**
+
+$$-x = 0$$
+
+$$x = 0$$
+
+$a = -1$, décroissante (flèche vers le bas sur le brouillon).
+
+| $x$ | $-\infty$ |  | $0$ |  | $+\infty$ |
+|---|---|---|---|---|---|
+| $g(x)$ |  | $+$ | $0$ | $-$ |  |
+
+**Fonction $h$**
+
+$$h(x) = x^2 + (1 - x)(1 + x)$$
+
+$$= x^2 + 1^2 - x^2$$
+
+$$= 1$$
+
+| $x$ | $-\infty$ |  | $+\infty$ |
+|---|---|---|---|
+| $h(x)$ |  | $+$ |  |
+
+#### Résultat
+
+Voir les tableaux de signes.
+
+### Exercice 8 : inéquation produit (1)
+
+**Source :** Yvan Monka, inéquations
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-produit-1.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre $(3 - 6x)(x + 2) > 0$.
+
+#### Résolution
+
+$$3 - 6x = 0$$
+
+$$-6x = -3$$
+
+$$x = \frac{3}{6} = \frac{1}{2}$$
+
+et
+
+$$x = -2$$
+
+| $x$ | $-\infty$ |  | $-2$ |  | $\frac{1}{2}$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $3 - 6x$ |  | $+$ |  | $+$ | $0$ | $-$ |  |
+| $x + 2$ |  | $-$ | $0$ | $+$ |  | $+$ |  |
+| $(3 - 6x)(x + 2)$ |  | $-$ | $0$ | $+$ | $0$ | $-$ |  |
+
+(Au-dessus, développement barré de $(3x - 9)(1 - 2x)$.)
+
+#### Résultat
+
+$(3 - 6x)(x + 2) > 0$ quand $x \in \left]-2 \, ; \, \frac{1}{2}\right[$.
+
+### Exercice 9 : inéquation produit (2)
+
+**Source :** Yvan Monka, inéquations
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-produit-2.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre :
+
+- a. $(2x + 4)(3x - 3) \geq 0$
+- b. $(15 - 5x)(x + 1) > 0$
+
+#### Résolution
+
+**a.**
+
+$$2x = -4$$
+
+$$x = -2$$
+
+et
+
+$$x = 1$$
+
+| $x$ | $-\infty$ |  | $-2$ |  | $1$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $2x + 4$ |  | $-$ | $0$ | $+$ |  | $+$ |  |
+| $3x - 3$ |  | $-$ |  | $-$ | $0$ | $+$ |  |
+| $(2x + 4)(3x - 3)$ |  | $+$ | $0$ | $-$ | $0$ | $+$ |  |
+
+**b.**
+
+$$x = 3$$
+
+et
+
+$$x = -1$$
+
+| $x$ | $-\infty$ |  | $-1$ |  | $3$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $15 - 5x$ |  | $+$ |  | $+$ | $0$ | $-$ |  |
+| $x + 1$ |  | $-$ | $0$ | $+$ |  | $+$ |  |
+| $(15 - 5x)(x + 1)$ |  | $-$ | $0$ | $+$ | $0$ | $-$ |  |
+
+#### Résultat
+
+- a. $S = \left]-\infty \, ; \, -2\right] \cup \left[1 \, ; \, +\infty\right[$
+- b. $S = \left]-1 \, ; \, 3\right[$
+
+### Exercice 10 : inéquation quotient (1)
+
+**Source :** Yvan Monka, inéquations
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-quotient-1.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre $\frac{2 - 6x}{3x - 2} \leq 0$.
+
+#### Résolution
+
+$$2 - 6x = 0$$
+
+$$-6x = -2$$
+
+$$x = \frac{2}{6} = \frac{1}{3}$$
+
+et
+
+$$3x - 2 = 0$$
+
+$$3x = 2$$
+
+$$x = \frac{2}{3}$$
+
+| $x$ | $-\infty$ |  | $\frac{1}{3}$ |  | $\frac{2}{3}$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $2 - 6x$ |  | $+$ | $0$ | $-$ |  | $-$ |  |
+| $3x - 2$ |  | $-$ |  | $-$ | $0$ | $+$ |  |
+| $\frac{2 - 6x}{3x - 2}$ |  | $-$ | $0$ | $+$ | $\Vert\, 0$ | $-$ |  |
+
+#### Résultat
+
+$$S = \left]-\infty \, ; \, \frac{1}{3}\right] \cup \left]\frac{2}{3} \, ; \, +\infty\right[$$
+
+(Crochet devant $\frac{2}{3}$ corrigé sur le brouillon, avec la mention « exclu ».)
+
+#### Erreur et correction
+
+- **Erreur :** notation du tableau, ligne du quotient, en $x = \frac{2}{3}$ : un $0$ et une double barre au même endroit. Solutions justes.
+- **Correction :** $0$ sur la ligne du dénominateur, double barre seule sur la ligne du quotient.
+- **À retenir :** $0$ quand l'expression vaut zéro, double barre quand le quotient n'existe pas.
+
+### Exercice 11 : inéquation quotient (2)
+
+**Source :** Yvan Monka, inéquations
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-quotient-2.pdf)
+
+#### Énoncé
+
+(Énoncé recopié depuis le brouillon.)
+
+Résoudre :
+
+- a. $\frac{3x - 6}{x - 5} \leq 0$
+- b. $\frac{2x - 10}{x - 4} \geq 3$
+
+#### Résolution
+
+**a.**
+
+$$3x - 6 = 0$$
+
+$$3x = 6$$
+
+$$x = \frac{6}{3} = 2$$
+
+et
+
+$$x = 5$$
+
+| $x$ | $-\infty$ |  | $2$ |  | $5$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $3x - 6$ |  | $-$ | $0$ | $+$ |  | $+$ |  |
+| $x - 5$ |  | $-$ |  | $-$ | $\Vert$ | $+$ |  |
+| $\frac{3x - 6}{x - 5}$ |  | $+$ | $0$ | $-$ | $\Vert$ | $+$ |  |
+
+**b.**
+
+$$\frac{2x - 10}{x - 4} \geq 3$$
+
+$$\frac{2x - 10}{x - 4} - 3 \geq 0$$
+
+$$\frac{2x - 10 - 3(x - 4)}{x - 4} \geq 0$$
+
+Numérateur :
+
+$$2x - 10 - 3x + 12 = -x + 2$$
+
+$$\frac{-x + 2}{x - 4} \geq 0$$
+
+$$-x = -2$$
+
+$$x = 2$$
+
+et
+
+$$x = 4$$
+
+| $x$ | $-\infty$ |  | $2$ |  | $4$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $-x + 2$ |  | $+$ | $0$ | $-$ |  | $-$ |  |
+| $x - 4$ |  | $-$ |  | $-$ | $\Vert\, 0$ | $+$ |  |
+| $\frac{-x + 2}{x - 4}$ |  | $-$ |  | $+$ | $\Vert$ | $-$ |  |
+
+(Bord droit du scan coupé : fin des lignes $-x = -2$ et $x = 4$ lue d'après la suite du calcul.)
+
+#### Résultat
+
+- a. $S = \left[2 \, ; \, 5\right[$
+- b. $S = \left[2 \, ; \, 4\right[$
+
+#### Erreur et correction
+
+- **Erreur :** notation des tableaux. Double barre placée dès la ligne du dénominateur (a, en $x = 5$ ; b, en $x = 4$). Tableau b, ligne du quotient : rien d'indiqué en $x = 2$. Solutions justes.
+- **Correction :** $0$ sur la ligne du dénominateur, double barre sur la ligne du quotient seulement. En $x = 2$, le numérateur vaut $0$, donc le quotient aussi : $0$ sur les deux lignes.
+- **À retenir :** numérateur nul, le quotient vaut $0$ et la valeur peut être incluse ; dénominateur nul, le quotient n'existe pas et la valeur est exclue.
+
+### Exercice 12 : QCM (1)
+
+**Source :** Yvan Monka, inéquations, QCM
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-qcm-1.pdf)
+
+#### Énoncé
+
+(Inéquations recopiées depuis le brouillon ; propositions de réponse non recopiées. Énoncés des questions 1, 2 et 3 non recopiés.)
+
+- 4. $2x - 3 \geq -x + 9$
+- 5. $-3(x - 1) < 2(2 - x)$
+
+#### Résolution
+
+**Question 1**
+
+$$x \leq 9 \quad \text{réponse B}$$
+
+**Question 2**
+
+$$x > 12 \quad \text{réponse C}$$
+
+**Question 3**
+
+$$S = \left]-\infty \, ; \, -3\right[$$
+
+Propositions testées :
+
+$$x + 3 < 0$$
+
+$$x = -3$$
+
+$$x < -3 \quad \text{réponse A}$$
+
+$$x - 3 \leq 0 \qquad x = 3 \quad \text{(écartée)}$$
+
+$$x + 3 > 0 \qquad x = -3$$
+
+**Question 4**
+
+$$2x - 3 \geq -x + 9$$
+
+$$2x - 3 + x - 9 \geq 0$$
+
+$$3x - 12 \geq 0$$
+
+$$3x \geq 12$$
+
+$$x \geq \frac{12}{3} = 4 \quad \text{réponse B}$$
+
+**Question 5**
+
+$$-3(x - 1) < 2(2 - x)$$
+
+$$-3(x - 1) - 2(2 - x) < 0$$
+
+$$-3x + 3 - 4 + 2x < 0$$
+
+$$-x - 1 < 0$$
+
+$$-x < 1$$
+
+$$x > -1 \quad \text{réponse C}$$
+
+#### Résultat
+
+1. B ; 2. C ; 3. A ; 4. B ; 5. C. Score : 5/5.
+
+### Exercice 13 : QCM (2)
+
+**Source :** Yvan Monka, inéquations, QCM
+**Date :** 2026-12-26
+**Brouillon :** [scan](brouillons/2026-12-26-inequations-qcm-2.pdf)
+
+#### Énoncé
+
+(Énoncés recopiés depuis le brouillon ; propositions de réponse non recopiées. Questions 3 et 4 sans trace écrite.)
+
+- 1. $(3x - 5)(6 + 3x) = 0$
+- 2. $\frac{5x - 1}{x - 3} = 0$
+- 5. $\frac{2 - x}{2x - 8} \leq 0$
+
+#### Résolution
+
+**Question 1**
+
+$$3x = 5 \qquad 3x = -6$$
+
+$$x = \frac{5}{3} \qquad x = -\frac{6}{3} = -2$$
+
+$$S = \left\{-2 \, ; \, \frac{5}{3}\right\} \quad \text{réponse B}$$
+
+**Question 2**
+
+$$5x = 1$$
+
+$$x = \frac{1}{5}$$
+
+$$S = \left\{\frac{1}{5}\right\} \quad \text{réponse B}$$
+
+**Question 5**
+
+$$2 - x = 0$$
+
+$$-x = -2$$
+
+$$x = 2$$
+
+et
+
+$$2x - 8 = 0$$
+
+$$2x = 8$$
+
+$$x = 4$$
+
+| $x$ | $-\infty$ |  | $2$ |  | $4$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $2 - x$ |  | $+$ | $0$ | $-$ |  | $-$ |  |
+| $2x - 8$ |  | $-$ |  | $-$ | $\Vert$ | $+$ |  |
+| $\frac{2 - x}{2x - 8}$ |  | $-$ | $0$ | $+$ | $\Vert$ | $-$ |  |
+
+$$S = \left]-\infty \, ; \, 2\right] \cup \left]4 \, ; \, +\infty\right[ \quad \text{réponse B}$$
+
+#### Résultat
+
+1. B ; 2. B ; 5. B. Score : 5/5.
+
+#### Erreur et correction
+
+- **Erreur :** question 5, notation du tableau : double barre placée dès la ligne du dénominateur, en $x = 4$. Réponse juste.
+- **Correction :** $0$ sur la ligne du dénominateur, double barre sur la ligne du quotient seulement.
+- **À retenir :** même règle qu'aux exercices 10 et 11.
