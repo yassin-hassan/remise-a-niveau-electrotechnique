@@ -2,11 +2,21 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-27
+
+**Notions de base de l'électricité.** Suite du chapitre 1 de Fabrice Sincère, travaillée à l'oral : court-circuit, ampèremètre et multimètre (branchement, résistance interne), loi des nœuds avec des courants négatifs, potentiel, masse et tension ($u_{AB} = v_A - v_B$), loi des branches et loi des mailles, conventions générateur et récepteur, loi d'Ohm et conducteur ohmique. Exercices : loi des nœuds ([exercices 2 et 5](electricite/01-notions-de-base/exercices.md)), tension aux bornes d'une résistance ([exercice 3](electricite/01-notions-de-base/exercices.md)), tension mortelle ([exercice 4](electricite/01-notions-de-base/exercices.md)).
+
+**Erreurs.** Loi des nœuds : équation posée d'après le sens réel supposé au lieu des flèches, deux fois ; courant négatif lu dans le mauvais sens. Potentiel : $-9$ V au lieu de $9$ V en isolant $v_P$. Nombre d'électrons : multiplication au lieu d'une division. Toutes corrigées après indications.
+
+**À travailler.** Poser l'équation avec les flèches seulement. Choisir entre multiplier et diviser, vérifier que le résultat est plausible. Résistance d'un fil ($R = \rho \ell / S$), à reprendre. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM.
+
 ## 2026-12-26
 
 **Inéquations (2de).** Suite et fin du chapitre, cours de 2de d'Yvan Monka. Tableaux de signes de fonctions affines et constantes ([exercices 6 et 7](maths/2de/05-inequations/exercices.md)). Inéquations produit, dont $(2x + 4)(3x - 3) \geq 0$ ([exercices 8 et 9](maths/2de/05-inequations/exercices.md)). Inéquations quotient avec valeur interdite, dont $\frac{2x - 10}{x - 4} \geq 3$, ramenée à une comparaison à zéro ([exercices 10 et 11](maths/2de/05-inequations/exercices.md)). Deux QCM, 10 sur 10 ([exercices 12 et 13](maths/2de/05-inequations/exercices.md)).
 
-**Erreurs.** Exercice 6, fonction $g$ : signe perdu en posant l'équation, valeur d'annulation fausse dans le tableau, corrigée ensuite ($x = \frac{1}{3}$). Notation : valeur interdite mal notée dans plusieurs tableaux de quotient (exercices 10, 11 et 13), sans effet sur les solutions. Corrigé après indications : zéro du numérateur d'abord pris pour une valeur interdite.
+**Notions de base de l'électricité.** Début du cours de Fabrice Sincère, chapitre 1 : ions positifs et négatifs, sens conventionnel, intensité ($i = dq/dt$), flèche et signe du courant, branchement de l'ampèremètre. Intensité à partir d'un débit d'électrons ([exercice 1](electricite/01-notions-de-base/exercices.md)).
+
+**Erreurs.** Exercice 6, fonction $g$ : signe perdu en posant l'équation, valeur d'annulation fausse dans le tableau, corrigée ensuite ($x = \frac{1}{3}$). Notation : valeur interdite mal notée dans plusieurs tableaux de quotient (exercices 10, 11 et 13), sans effet sur les solutions. Corrigé après indications : zéro du numérateur d'abord pris pour une valeur interdite. Électricité : conversions de $1{,}6 \times 10^{-8}$ A en µA puis en nA fausses au premier essai.
 
 **À travailler.** Placement du zéro et de la double barre dans un tableau de signes de quotient. Relire le signe en recopiant une équation.
 
