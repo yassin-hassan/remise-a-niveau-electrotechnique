@@ -161,3 +161,141 @@ $i_4 = -0{,}3$ A ; $Q = 36$ C ; $22{,}5 \times 10^{19}$ électrons.
 - **Erreur :** question 2, première équation $i_1 + i_4 = i_2 + i_3$, sans suivre les flèches. Question 5, charge multipliée par celle d'un électron au lieu d'être divisée ($57{,}6 \times 10^{-19}$), puis $57{,}6 \times 10^{19}$ : puissances divisées, mais nombres encore multipliés.
 - **Correction :** $i_1 + i_3 = i_2 + i_4$ ; charge totale divisée par la charge d'un électron.
 - **À retenir :** poser l'équation avec les flèches, et vérifier que le résultat est plausible : un nombre d'électrons est énorme.
+
+### Exercice 6 : loi des nœuds, un courant négatif
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-27
+**Brouillon :** aucun, fait à l'oral
+
+#### Énoncé
+
+Trois branches se rejoignent en un nœud. Les flèches de $i_2$ et $i_3$ entrent dans le nœud, celle de $i_1$ en sort. $i_1 = 2$ A et $i_2 = -500$ mA.
+
+1. Écrire la loi des nœuds.
+2. Calculer $i_3$.
+3. Dire quels courants entrent et sortent en réalité.
+
+#### Résolution
+
+**1.**
+
+$$i_2 + i_3 = i_1$$
+
+**2.**
+
+$$i_3 = 2{,}5 \text{ A}$$
+
+**3.** $i_2$ sort, $i_3$ entre, $i_1$ sort.
+
+#### Résultat
+
+$i_3 = 2{,}5$ A.
+
+### Exercice 7 : durée de charge d'une batterie et nombre d'électrons
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-27
+**Brouillon :** aucun, fait à l'oral
+
+#### Énoncé
+
+Une batterie de téléphone se charge avec un courant de 2 A. Pendant la charge, elle reçoit 14 400 C.
+
+1. Combien de temps la charge a-t-elle duré, en secondes ?
+2. Combien d'heures cela fait-il ?
+3. Combien d'électrons cela fait-il ?
+
+#### Résolution
+
+**1.** 2 A, c'est 2 coulombs par seconde. La charge dure 7 200 s.
+
+**2.** 2 h.
+
+**3.** Chaque électron apporte une charge de $1{,}6 \times 10^{-19}$ C. Je divise la charge totale par la charge que chaque électron apporte :
+
+$$\frac{14\,400}{1{,}6 \times 10^{-19}} = 9 \times 10^{22}$$
+
+#### Résultat
+
+7 200 s, soit 2 h ; $9 \times 10^{22}$ électrons.
+
+### Exercice 8 : loi des mailles
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-27
+**Brouillon :** aucun, fait à l'oral
+
+#### Énoncé
+
+Une pile alimente deux résistances en série : $R_1$ entre A et B, $R_2$ entre B et C. $u_{PN} = 12$ V et $u_{BC} = 4{,}5$ V. Les fils PA et CN sont parfaits.
+
+1. Écrire la loi des mailles avec les lettres.
+2. Calculer $u_{AB}$.
+
+#### Résolution
+
+**1.**
+
+$$u_{PN} + u_{NC} + u_{CB} + u_{BA} + u_{AP} = 0$$
+
+**2.** $u_{BC} = 4{,}5$ V, donc $u_{CB} = -4{,}5$ V.
+
+$$12 + 0 - 4{,}5 + u_{BA} + 0 = 0$$
+
+$$u_{BA} = -7{,}5 \text{ V}$$
+
+#### Résultat
+
+$u_{AB} = 7{,}5$ V.
+
+#### Erreur et correction
+
+- **Erreur :** calcul de $u_{BA}$, l'équation étant juste. $-4{,}5$ V au premier essai (la valeur de $u_{CB}$), puis $-8{,}5$ V.
+- **Correction :** équation écrite avec les valeurs, puis $u_{BA} = -7{,}5$ V.
+- **À retenir :** écrire la ligne avec les valeurs avant de calculer, et vérifier que la somme donne 0.
+
+### Exercice 9 : nœud, maille et charge
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-27
+**Brouillon :** aucun, fait à l'oral
+
+#### Énoncé
+
+Une pile alimente $R_1$ (entre P et A), puis $R_2$ et $R_3$, toutes les deux branchées entre A et B. B est relié à N par un fil parfait. $u_{PN} = 9$ V et $u_{PA} = 3$ V. $i_1 = 0{,}5$ A traverse $R_1$ de P vers A, $i_2 = 200$ mA traverse $R_2$ de A vers B, $i_3$ traverse $R_3$ de A vers B.
+
+1. Calculer $i_3$.
+2. Calculer $u_{AB}$.
+3. Quelle charge traverse $R_3$ en 10 minutes ?
+4. Quelle est la tension aux bornes de $R_3$ ?
+
+#### Résolution
+
+**1.**
+
+$$i_1 = i_2 + i_3$$
+
+$$i_3 = 0{,}3 \text{ A}$$
+
+**2.** Parcours N, P, A, B, N :
+
+$$u_{PN} + u_{AP} + u_{BA} + u_{NB} = 0$$
+
+$$u_{AB} = 6 \text{ V}$$
+
+**3.**
+
+$$Q = 180 \text{ C}$$
+
+**4.** $R_3$ est branchée entre A et B, et $u_{AB} = 6$ V est déjà calculée.
+
+#### Résultat
+
+$i_3 = 0{,}3$ A ; $u_{AB} = 6$ V ; $Q = 180$ C ; 6 V aux bornes de $R_3$.
+
+#### Erreur et correction
+
+- **Erreur :** question 2, dernier terme de la maille écrit $u_{BN}$ au lieu de $u_{NB}$.
+- **Correction :** $u_{NB}$.
+- **À retenir :** quand on parcourt la maille, la lettre d'arrivée s'écrit en premier.

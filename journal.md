@@ -4,11 +4,11 @@ Une entrée par jour de travail, la plus récente en haut.
 
 ## 2026-12-27
 
-**Notions de base de l'électricité.** Suite du chapitre 1 de Fabrice Sincère, travaillée à l'oral : court-circuit, ampèremètre et multimètre (branchement, résistance interne), loi des nœuds avec des courants négatifs, potentiel, masse et tension ($u_{AB} = v_A - v_B$), loi des branches et loi des mailles, conventions générateur et récepteur, loi d'Ohm et conducteur ohmique. Exercices : loi des nœuds ([exercices 2 et 5](electricite/01-notions-de-base/exercices.md)), tension aux bornes d'une résistance ([exercice 3](electricite/01-notions-de-base/exercices.md)), tension mortelle ([exercice 4](electricite/01-notions-de-base/exercices.md)).
+**Notions de base de l'électricité.** Suite du chapitre 1 de Fabrice Sincère, travaillée à l'oral : court-circuit, ampèremètre et multimètre (branchement, résistance interne), loi des nœuds avec des courants négatifs, potentiel, masse et tension ($u_{AB} = v_A - v_B$), loi des branches et loi des mailles, conventions générateur et récepteur, loi d'Ohm et conducteur ohmique. Exercices : loi des nœuds ([exercices 2 et 5](electricite/01-notions-de-base/exercices.md)), tension aux bornes d'une résistance ([exercice 3](electricite/01-notions-de-base/exercices.md)), tension mortelle ([exercice 4](electricite/01-notions-de-base/exercices.md)). Série d'entraînement avant de passer à la suite : nœud, charge, maille, puis les trois ensemble ([exercices 6 à 9](electricite/01-notions-de-base/exercices.md)).
 
-**Erreurs.** Loi des nœuds : équation posée d'après le sens réel supposé au lieu des flèches, deux fois ; courant négatif lu dans le mauvais sens. Potentiel : $-9$ V au lieu de $9$ V en isolant $v_P$. Nombre d'électrons : multiplication au lieu d'une division. Toutes corrigées après indications.
+**Erreurs.** Loi des nœuds : équation posée d'après le sens réel supposé au lieu des flèches, deux fois ; courant négatif lu dans le mauvais sens. Potentiel : $-9$ V au lieu de $9$ V en isolant $v_P$. Nombre d'électrons : multiplication au lieu d'une division. Maille de l'exercice 8 : équation juste, calcul faux deux fois ($-4{,}5$ V, puis $-8{,}5$ V au lieu de $-7{,}5$ V). Maille de l'exercice 9 : lettres du dernier terme inversées. Toutes corrigées après indications.
 
-**À travailler.** Poser l'équation avec les flèches seulement. Choisir entre multiplier et diviser, vérifier que le résultat est plausible. Résistance d'un fil ($R = \rho \ell / S$), à reprendre. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM.
+**À travailler.** Poser l'équation avec les flèches seulement. Choisir entre multiplier et diviser, vérifier que le résultat est plausible. Ordre des lettres d'une tension selon le sens de parcours. Refaire une maille seul, sur feuille. Résistance d'un fil ($R = \rho \ell / S$), à reprendre. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM.
 
 ## 2026-12-26
 
