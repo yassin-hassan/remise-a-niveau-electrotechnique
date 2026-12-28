@@ -8,6 +8,8 @@ Mes sources principales sont les cours d'Yvan Monka ([maths-et-tiques.fr](https:
 
 ## Progression
 
+Objectif avant la rentrée : [acquis à avoir avant le BTS](acquis-avant-bts.md).
+
 ### Maths 4e
 
 | Chapitre | Statut | Période |
