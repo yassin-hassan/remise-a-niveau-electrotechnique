@@ -2,6 +2,16 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-28
+
+**Notions de base de l'électricité.** Consolidation des notions du 27/12, sans notion nouvelle. Circuit à deux mailles fait seul, quatre réponses justes sur cinq ([exercice 10](electricite/01-notions-de-base/exercices.md)). Deux branches en dérivation et tension entre deux points non reliés, fait avec des indications ([exercice 11](electricite/01-notions-de-base/exercices.md)). Tension calculée à partir des potentiels, avec N comme référence ([exercice 12](electricite/01-notions-de-base/exercices.md)).
+
+**Erreurs.** Exercice 10 : dernier terme de la maille à l'envers ($u_{BN}$ au lieu de $u_{NB}$), même erreur que dans l'exercice 9, avec cette fois un résultat faux (10 V au lieu de 4 V). Exercice 11 : point au potentiel le plus haut choisi par intuition, contre le signe ; courant de la mauvaise branche pour la durée. Exercice 12 : tension $u_{ND}$ prise pour le potentiel de D. Toutes corrigées après indications.
+
+**Progrès.** Loi des nœuds, loi d'Ohm, charge et conversions justes sans aide dans l'exercice 10. Exercice 12, deuxième calcul juste au premier essai après l'erreur du premier.
+
+**À travailler.** Ordre des lettres d'une tension, surtout quand N est en premier et au dernier terme d'une maille. Repérer le courant qui traverse le composant avant de calculer. Faire le prochain exercice sur feuille. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM.
+
 ## 2026-12-27
 
 **Notions de base de l'électricité.** Suite du chapitre 1 de Fabrice Sincère, travaillée à l'oral : court-circuit, ampèremètre et multimètre (branchement, résistance interne), loi des nœuds avec des courants négatifs, potentiel, masse et tension ($u_{AB} = v_A - v_B$), loi des branches et loi des mailles, conventions générateur et récepteur, loi d'Ohm et conducteur ohmique. Exercices : loi des nœuds ([exercices 2 et 5](electricite/01-notions-de-base/exercices.md)), tension aux bornes d'une résistance ([exercice 3](electricite/01-notions-de-base/exercices.md)), tension mortelle ([exercice 4](electricite/01-notions-de-base/exercices.md)). Série d'entraînement avant de passer à la suite : nœud, charge, maille, puis les trois ensemble ([exercices 6 à 9](electricite/01-notions-de-base/exercices.md)).

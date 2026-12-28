@@ -299,3 +299,108 @@ $i_3 = 0{,}3$ A ; $u_{AB} = 6$ V ; $Q = 180$ C ; 6 V aux bornes de $R_3$.
 - **Erreur :** question 2, dernier terme de la maille écrit $u_{BN}$ au lieu de $u_{NB}$.
 - **Correction :** $u_{NB}$.
 - **À retenir :** quand on parcourt la maille, la lettre d'arrivée s'écrit en premier.
+
+### Exercice 10 : circuit à deux mailles, fait seul
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-28
+**Brouillon :** aucun
+
+#### Énoncé
+
+Une pile alimente $R_1$ (entre P et A). $R_2$ est branchée entre A et N. $R_3$ (entre A et B) et $R_4$ (entre B et N) forment une deuxième branche entre A et N. $u_{PN} = 12$ V, $u_{AP} = -5$ V, $u_{BN} = 3$ V. $i_1 = 400$ mA traverse $R_1$ de P vers A, $i_2 = 0{,}25$ A traverse $R_2$ de A vers N, $i_3$ traverse $R_3$ de A vers B.
+
+1. Calculer $i_3$.
+2. Calculer $u_{AN}$.
+3. Calculer $u_{AB}$.
+4. Calculer $R_2$.
+5. Quelle charge traverse $R_3$ en 5 minutes ?
+
+#### Résolution
+
+**1.** $i_3 = 0{,}15$ A
+
+**2.** $u_{AN} = 7$ V
+
+**3.** $u_{PN} + u_{AP} + u_{BA} + u_{BN} = 0$, d'où $u_{AB} = 10$ V
+
+**4.** $R_2 = 28 \ \Omega$
+
+**5.** $Q = 45$ C
+
+#### Résultat
+
+$i_3 = 0{,}15$ A ; $u_{AN} = 7$ V ; $u_{AB} = 4$ V après correction ; $R_2 = 28 \ \Omega$ ; $Q = 45$ C.
+
+#### Erreur et correction
+
+- **Erreur :** question 3, dernier terme de la maille écrit $u_{BN}$ au lieu de $u_{NB}$, comme dans l'exercice 9. D'où $u_{AB} = 10$ V.
+- **Correction :** $u_{NB}$, puis $u_{AB} = 4$ V.
+- **À retenir :** vérifier le dernier terme de la maille, celui qui ramène au point de départ.
+
+### Exercice 11 : différence de potentiel entre deux branches
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-28
+**Brouillon :** aucun
+
+#### Énoncé
+
+Une pile alimente deux branches en dérivation entre P et N : $R_1$ (entre P et A) puis $R_2$ (entre A et N) ; $R_3$ (entre P et B) puis $R_4$ (entre B et N). A et B ne sont pas reliés. $u_{PN} = 24$ V, $u_{PA} = 14$ V, $u_{NB} = -16$ V. La pile débite 0,5 A. $i_1 = 200$ mA traverse $R_1$ puis $R_2$, $i_2$ traverse $R_3$ puis $R_4$.
+
+1. Calculer $i_2$.
+2. Calculer $u_{AN}$.
+3. Calculer $u_{AB}$. Lequel des points A et B a le potentiel le plus haut ?
+4. Calculer $R_2$.
+5. En combien de minutes 90 C traversent-ils $R_3$ ?
+
+#### Résolution
+
+**1.** $i_2 = 0{,}3$ A
+
+**2.** $u_{AN} = 10$ V
+
+**3.** $u_{AB} = -6$ V. B a un potentiel plus élevé que A.
+
+**4.** $R_2 = 50 \ \Omega$
+
+**5.** 5 min
+
+#### Résultat
+
+$i_2 = 0{,}3$ A ; $u_{AN} = 10$ V ; $u_{AB} = -6$ V ; $R_2 = 50 \ \Omega$ ; 5 min.
+
+#### Erreur et correction
+
+- **Erreur :** question 3, A d'abord donné comme le point au potentiel le plus haut, par intuition. Question 5, 7,5 min au premier essai : courant de l'autre branche ($i_1$ au lieu de $i_2$).
+- **Correction :** $u_{AB}$ est négative, donc B a le potentiel le plus élevé ; 5 min.
+- **À retenir :** se fier au signe, pas à l'intuition. Repérer sur le schéma le courant qui traverse le composant avant de calculer.
+
+### Exercice 12 : tension calculée à partir des potentiels
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-28
+**Brouillon :** aucun
+
+#### Énoncé
+
+La référence est $v_N = 0$ V.
+
+1. $u_{CN} = 5$ V et $u_{ND} = -8$ V. Calculer $u_{CD}$.
+2. $u_{NE} = -4$ V et $u_{FN} = 9$ V. Calculer $u_{EF}$.
+
+#### Résolution
+
+**1.** $-8 - 5 = -13$ V
+
+**2.** $u_{EF} = -5$ V
+
+#### Résultat
+
+$u_{CD} = -3$ V après correction ; $u_{EF} = -5$ V.
+
+#### Erreur et correction
+
+- **Erreur :** question 1, $u_{ND} = -8$ V utilisée comme si c'était le potentiel de D.
+- **Correction :** $u_{CD} = -3$ V.
+- **À retenir :** quand N est la première lettre, retourner la tension avant de s'en servir.
