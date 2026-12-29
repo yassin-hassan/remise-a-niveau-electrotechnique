@@ -404,3 +404,84 @@ $u_{CD} = -3$ V après correction ; $u_{EF} = -5$ V.
 - **Erreur :** question 1, $u_{ND} = -8$ V utilisée comme si c'était le potentiel de D.
 - **Correction :** $u_{CD} = -3$ V.
 - **À retenir :** quand N est la première lettre, retourner la tension avant de s'en servir.
+
+### Exercice 14 : sens des flèches et loi des mailles
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-29
+**Brouillon :** [photo](brouillons/2026-12-29-mailles-pile-a-droite.pdf), questions 4 et 8 en partie à l'oral, avec des indications
+
+#### Énoncé
+
+Une pile de 12 V, placée à droite du schéma (borne + en P, borne − en N), alimente en série $R_1$ (entre P et A), $R_2$ (entre A et B) et $R_3$ (entre B et N). $I = 0{,}5$ A, $R_1 = 4 \ \Omega$, $R_2 = 10 \ \Omega$.
+
+1. Dessiner le sens du courant.
+2. Dessiner les flèches de tension de façon que les quatre tensions soient positives.
+3. Nommer chaque tension.
+4. Pourquoi peut-on écrire N à la sortie de $R_3$ ?
+5. Calculer les tensions aux bornes de $R_1$ et de $R_2$.
+6. Écrire la loi des mailles, puis trouver la tension aux bornes de $R_3$.
+7. Calculer $R_3$.
+8. La flèche de $R_1$ est dessinée dans l'autre sens. Quel nom et quelle valeur faut-il écrire ? Est-ce faux ?
+
+#### Résolution
+
+**1, 2 et 3.** Voir le schéma : $u_{PN}$, $u_{PA}$, $u_{AB}$, $u_{BN}$.
+
+**4.** J'ai le droit car il n'y a pas de composant entre cette partie et N, c'est que du fil, donc la tension est la même.
+
+**5.**
+
+$$u_{PA} = 0{,}5 \times 4 = 2 \text{ V}$$
+
+$$u_{AB} = 0{,}5 \times 10 = 5 \text{ V}$$
+
+**6.**
+
+$$u_{PN} = u_{PA} + u_{AB} + u_{BN}$$
+
+$$12 = 2 + 5 + u_{BN}$$
+
+$$12 = 7 + 5$$
+
+$$u_{BN} = 5 \text{ V}$$
+
+**7.**
+
+$$u_{BN} = R_3 \times I$$
+
+$$5 = R_3 \times 0{,}5$$
+
+$$\frac{5}{0{,}5} = 10 \ \Omega$$
+
+($2{,}5 \ \Omega$ d'abord, barré.)
+
+**8.** $u_{AP} = -2$ V. Non, ce n'est pas faux.
+
+#### Vérification
+
+**8.** Avec $v_N = 0$ :
+
+$$u_{PN} = v_P - v_N \quad \text{d'où} \quad v_P = 12$$
+
+$$u_{PA} = v_P - v_A = 2$$
+
+$$12 - v_A = 2$$
+
+$$-v_A = 2 - 12 = -10$$
+
+$$v_A = 10 \text{ V}$$
+
+$$u_{AP} = v_A - v_P = 10 - 12 = -2$$
+
+P est plus élevé de 2 V.
+
+#### Résultat
+
+$u_{PA} = 2$ V ; $u_{AB} = 5$ V ; $u_{BN} = 5$ V ; $R_3 = 10 \ \Omega$ après correction ; $u_{AP} = -2$ V.
+
+#### Erreur et correction
+
+- **Erreur :** question 7, $2{,}5 \ \Omega$ au premier essai, puis $R = \frac{U}{I} = \frac{5}{0{,}5} = 2{,}5$ : formule juste, division fausse. Question 4, « tension » écrit à la place de « potentiel ».
+- **Correction :** $R_3 = 10 \ \Omega$. Sur un même fil, c'est le potentiel qui est le même.
+- **À retenir :** diviser par un nombre plus petit que 1 donne un résultat plus grand. Vérifier chaque résultat avec $U = R \times I$.

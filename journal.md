@@ -2,6 +2,16 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-29
+
+**Notions de base de l'électricité.** Travail sur le sens des flèches de tension et le nom des tensions, point faible des jours précédents : conventions générateur et récepteur, même fil = même potentiel, différence entre branche et maille, intensité unique dans une branche. Circuit en série avec la pile à droite, fait sur feuille : flèches et noms seul, calculs avec des indications ([exercice 14](electricite/01-notions-de-base/exercices.md)). Exercice 13 (circuit avec un nœud) commencé, mis en pause pour revoir les flèches.
+
+**Erreurs.** Exercice 13 : flèches des deux tensions qui touchent N mal orientées ou mal nommées, corrigées en plusieurs essais. Exercice 14 : $\frac{5}{0{,}5}$ calculé $2{,}5$ au lieu de $10$, deux fois ; « tension » employé pour « potentiel ». Corrigées après indications.
+
+**Progrès.** Exercice 14 : toutes les flèches et tous les noms justes au premier essai, loi des mailles juste au premier essai, dernier terme compris (erreur des exercices 9 et 10). Lien fait entre tension positive, ordre des lettres et baisse du potentiel dans un récepteur.
+
+**À travailler.** Vérifier chaque résultat sans qu'on me le demande : une ligne « Vérif » par résultat, désormais prévue dans le modèle d'exercice. Division par un nombre plus petit que 1. Distinguer potentiel et tension. Finir l'exercice 13 seul, en prenant le courant de la bonne branche.
+
 ## 2026-12-28
 
 **Notions de base de l'électricité.** Consolidation des notions du 27/12, sans notion nouvelle. Circuit à deux mailles fait seul, quatre réponses justes sur cinq ([exercice 10](electricite/01-notions-de-base/exercices.md)). Deux branches en dérivation et tension entre deux points non reliés, fait avec des indications ([exercice 11](electricite/01-notions-de-base/exercices.md)). Tension calculée à partir des potentiels, avec N comme référence ([exercice 12](electricite/01-notions-de-base/exercices.md)).
