@@ -405,6 +405,121 @@ $u_{CD} = -3$ V après correction ; $u_{EF} = -5$ V.
 - **Correction :** $u_{CD} = -3$ V.
 - **À retenir :** quand N est la première lettre, retourner la tension avant de s'en servir.
 
+### Exercice 13 : circuit à deux branches, flèches, mailles et potentiels
+
+**Source :** exercice d'entraînement
+**Date :** 2026-12-29, fini le 2026-12-30
+**Brouillon :** [photo](brouillons/2026-12-30-mailles-noeud.pdf) ; premiers essais du schéma : [1](brouillons/2026-12-29-mailles-noeud-fleches-1.pdf), [2](brouillons/2026-12-29-mailles-noeud-fleches-2.pdf), [3](brouillons/2026-12-29-mailles-noeud-fleches-3.pdf)
+
+#### Énoncé
+
+Une pile ($u_{PN} = 24$ V) alimente $R_1$ (entre P et A). En A, le courant $I_1$ se partage : $I_2$ traverse $R_2$ (entre A et C) puis $R_5$ (entre C et N), $I_3$ traverse $R_3$ (entre A et B) puis $R_4$ (entre B et N). $R_1 = 12 \ \Omega$, $R_2 = 20 \ \Omega$, $R_3 = 40 \ \Omega$, $I_1 = 0{,}5$ A, $I_2 = 0{,}3$ A.
+
+1. Dessiner et nommer les flèches de tension, pour que toutes les tensions soient positives.
+2. Calculer $I_3$.
+3. Calculer $u_{PA}$.
+4. Écrire la loi des mailles pour la boucle P, A, C, N, puis trouver $u_{CN}$.
+5. Calculer $u_{BN}$.
+6. Calculer $u_{BC}$. Lequel des deux points a le potentiel le plus élevé ?
+7. Calculer $R_4$ et $R_5$.
+8. Combien de minutes faut-il pour que 90 C traversent $R_4$ ?
+
+#### Résolution
+
+**1.** Voir le schéma : $u_{PN}$, $u_{PA}$, $u_{AC}$, $u_{CN}$, $u_{AB}$, $u_{BN}$.
+
+**2.**
+
+$$I_1 = I_2 + I_3$$
+
+$$0{,}5 = 0{,}3 + I_3$$
+
+$$I_3 = 0{,}5 - 0{,}3 = 0{,}2 \text{ A}$$
+
+**3.**
+
+$$u_{PA} = R_1 \times I_1 = 12 \times 0{,}5 = 6 \text{ V}$$
+
+**4.**
+
+$$u_{AC} = R_2 \times I_2 = 20 \times 0{,}3 = 6 \text{ V}$$
+
+$$u_{PN} = u_{PA} + u_{AC} + u_{CN}$$
+
+$$24 = 6 + 6 + u_{CN}$$
+
+$$u_{CN} = 24 - 12 = 12 \text{ V}$$
+
+**5.**
+
+$$u_{AB} = R_3 \times I_3 = 40 \times 0{,}2 = 8 \text{ V}$$
+
+$$u_{PN} = u_{PA} + u_{AB} + u_{BN}$$
+
+$$24 = 6 + 8 + u_{BN}$$
+
+$$u_{BN} = 10 \text{ V}$$
+
+**6.** $u_{BC} = v_B - v_C$. On sait que $v_B = 10$ V et que :
+
+$$u_{CN} = v_C - v_N$$
+
+$$12 = v_C - 0$$
+
+$$v_C = 12 \text{ V}$$
+
+Donc :
+
+$$u_{BC} = 10 - 12 = 2 \text{ V}$$
+
+$v_C$ est plus élevé.
+
+**7.** $u = Ri$, donc $R = \frac{u}{i}$.
+
+$$R_4 = \frac{u_{BN}}{I_3} = \frac{10}{0{,}2} = 50 \ \Omega$$
+
+$$R_5 = \frac{u_{CN}}{I_2} = \frac{12}{0{,}3} = 40 \ \Omega$$
+
+**8.** Temps pour qu'une charge de 90 C traverse $R_4$ :
+
+$$I_3 = 0{,}2 \text{ A} = \frac{0{,}2 \text{ C}}{1 \text{ s}}$$
+
+$$0{,}2x = 90$$
+
+$$x = \frac{90}{0{,}2} = 450$$
+
+$$\frac{90 \text{ C}}{450 \text{ s}} = \frac{90 \text{ C}}{7{,}5 \text{ min}}$$
+
+#### Vérification
+
+**4.** $v_C = 12$ V est cohérent : le potentiel baisse par rapport à P, puis A.
+
+$$u_{PA} = v_P - v_A \quad \text{donc} \quad 6 = 24 - 18 \quad \text{et} \quad v_A = 18$$
+
+**5.**
+
+$$u_{AB} = v_A - v_B \quad \text{donc} \quad 8 = 18 - v_B \quad \text{et} \quad v_B = 10 \text{ V}$$
+
+$$u_{BN} = v_B - v_N \quad \text{donc} \quad 10 = 10 - 0$$
+
+**6.** $v_B = 10$ et $v_C = 12$, donc $v_C > v_B$. On voit que $R_3 > R_2$ et que $I_3 < I_2$.
+
+**7.** $R_4 = 50 \ \Omega$ : bien plus grand.
+
+$$u_{BN} = R_4 \times I_3 = 50 \times 0{,}2 = 10$$
+
+$$u_{CN} = R_5 \times I_2 = 40 \times 0{,}3 = 12$$
+
+#### Résultat
+
+$I_3 = 0{,}2$ A ; $u_{PA} = 6$ V ; $u_{CN} = 12$ V ; $u_{BN} = 10$ V ; $u_{BC} = -2$ V après correction, C a le potentiel le plus élevé ; $R_4 = 50 \ \Omega$ ; $R_5 = 40 \ \Omega$ ; 7,5 min.
+
+#### Erreur et correction
+
+- **Erreur :** question 6, signe oublié : $10 - 12$ écrit égal à $2$ V. Sur les premiers schémas (29/12), flèches des tensions $u_{BN}$ et $u_{CN}$ mal orientées ou mal nommées. Vérification de la question 6 : $R_3 > R_2$ et $I_3 < I_2$ ne suffisent pas pour conclure, car les deux effets s'opposent.
+- **Correction :** $u_{BC} = -2$ V. Les deux tensions $u_{BN}$ et $u_{CN}$ sont prises par rapport à N, qui est à 0 V : elles donnent directement les potentiels à comparer. Flèches et noms justes sur le schéma du 30/12.
+- **À retenir :** comparer le signe de la tension avec la conclusion : si C est plus élevé que B, $u_{BC}$ est négative.
+
 ### Exercice 14 : sens des flèches et loi des mailles
 
 **Source :** exercice d'entraînement

@@ -2,6 +2,16 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-30
+
+**Notions de base de l'électricité.** Exercice 13 repris depuis le début et fini seul, sur feuille : un nœud, deux branches, flèches, loi des mailles, potentiels, loi d'Ohm et durée ([exercice 13](electricite/01-notions-de-base/exercices.md)).
+
+**Erreurs.** Signe oublié dans $u_{BC} = 10 - 12$, écrit $2$ V au lieu de $-2$ V, alors que la conclusion (C plus élevé) était juste. Corrigée après signalement.
+
+**Progrès.** Flèches et noms des six tensions justes. Bon courant choisi pour chaque résistance (erreur de l'exercice 11). Divisions par un nombre plus petit que 1 justes, et résistances vérifiées avec $U = R \times I$.
+
+**À travailler.** Comparer le signe d'une tension avec la conclusion sur les potentiels. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM.
+
 ## 2026-12-29
 
 **Notions de base de l'électricité.** Travail sur le sens des flèches de tension et le nom des tensions, point faible des jours précédents : conventions générateur et récepteur, même fil = même potentiel, différence entre branche et maille, intensité unique dans une branche. Circuit en série avec la pile à droite, fait sur feuille : flèches et noms seul, calculs avec des indications ([exercice 14](electricite/01-notions-de-base/exercices.md)). Exercice 13 (circuit avec un nœud) commencé, mis en pause pour revoir les flèches.
