@@ -2,9 +2,19 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2026-12-31
+
+**Notion de fonction (2de).** Images et antécédents par le calcul, appartenance d'un point à une courbe, avec $f(x) = x^2 + 3$ ([exercice 1](maths/2de/06-notion-de-fonction/exercices.md)).
+
+**Erreurs.** Antécédents de 12 : seule la solution $3$ donnée pour $x^2 = 9$, $-3$ oublié. Règle revue avec des indications.
+
+**À travailler.** Penser aux deux solutions de $x^2 = a$ quand $a$ est positif. Suite du chapitre : ensemble de définition.
+
 ## 2026-12-30
 
 **Notions de base de l'électricité.** Exercice 13 repris depuis le début et fini seul, sur feuille : un nœud, deux branches, flèches, loi des mailles, potentiels, loi d'Ohm et durée ([exercice 13](electricite/01-notions-de-base/exercices.md)).
+
+**Notion de fonction (2de).** Ouverture du chapitre, cours de 2de d'Yvan Monka ([exercices](maths/2de/06-notion-de-fonction/exercices.md)).
 
 **Erreurs.** Signe oublié dans $u_{BC} = 10 - 12$, écrit $2$ V au lieu de $-2$ V, alors que la conclusion (C plus élevé) était juste. Corrigée après signalement.
 
