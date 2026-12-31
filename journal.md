@@ -2,11 +2,21 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2027-01-01
+
+**Notion de fonction (2de).** Antécédents de 0 et de $-4$ par $f(x) = x^2 - x - 6$, par lecture graphique puis par le calcul, avec la forme factorisée ([exercice 4](maths/2de/06-notion-de-fonction/exercices.md)). Images avec un quotient, valeur sans image, antécédents avec un carré, sans erreur ([exercice 5](maths/2de/06-notion-de-fonction/exercices.md)).
+
+**Erreurs.** Méthode : images des valeurs lues sur le graphique calculées au lieu de résoudre l'équation $f(x) = k$. Refait après une indication.
+
+**À travailler.** Reconnaître ce que demande « par calcul ». Suite du chapitre : ensemble de définition.
+
 ## 2026-12-31
 
-**Notion de fonction (2de).** Images et antécédents par le calcul, appartenance d'un point à une courbe, avec $f(x) = x^2 + 3$ ([exercice 1](maths/2de/06-notion-de-fonction/exercices.md)).
+**Notion de fonction (2de).** Images et antécédents par le calcul, appartenance d'un point à une courbe, avec $f(x) = x^2 + 3$ ([exercice 1](maths/2de/06-notion-de-fonction/exercices.md)). Équation avec un carré et vrai ou faux avec une racine carrée, sans erreur ([exercices 2 et 3](maths/2de/06-notion-de-fonction/exercices.md)).
 
 **Erreurs.** Antécédents de 12 : seule la solution $3$ donnée pour $x^2 = 9$, $-3$ oublié. Règle revue avec des indications.
+
+**Progrès.** Les deux solutions données pour $x^2 = 9$ dès l'exercice suivant.
 
 **À travailler.** Penser aux deux solutions de $x^2 = a$ quand $a$ est positif. Suite du chapitre : ensemble de définition.
 
