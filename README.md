@@ -42,7 +42,7 @@ Objectif avant la rentrée : [acquis à avoir avant le BTS](acquis-avant-bts.md)
 | [Équations](maths/2de/03-equations/exercices.md) | Terminé | [15/12](journal.md#2026-12-15) |
 | [Systèmes d'équations](maths/2de/04-systemes-equations/exercices.md) | Terminé | [16/12](journal.md#2026-12-16) |
 | [Inéquations](maths/2de/05-inequations/exercices.md) | Terminé | [24/12](journal.md#2026-12-24) → [26/12](journal.md#2026-12-26) |
-| [Notion de fonction](maths/2de/06-notion-de-fonction/exercices.md) | En cours | [30/12](journal.md#2026-12-30) → |
+| [Notion de fonction](maths/2de/06-notion-de-fonction/exercices.md) | Terminé | [30/12](journal.md#2026-12-30) → [02/01](journal.md#2027-01-02) |
 
 ### Électricité
 

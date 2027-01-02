@@ -2,9 +2,13 @@
 
 Une entrée par jour de travail, la plus récente en haut.
 
+## 2027-01-02
+
+**Notion de fonction (2de).** QCM de Monka en vidéo, cinq questions, 5 sur 5 : image et antécédents lus sur une courbe, inéquation résolue graphiquement, tableaux de variations ([exercice 7](maths/2de/06-notion-de-fonction/exercices.md)). Fin du chapitre Notion de fonction (2de).
+
 ## 2027-01-01
 
-**Notion de fonction (2de).** Antécédents de 0 et de $-4$ par $f(x) = x^2 - x - 6$, par lecture graphique puis par le calcul, avec la forme factorisée ([exercice 4](maths/2de/06-notion-de-fonction/exercices.md)). Images avec un quotient, valeur sans image, antécédents avec un carré, sans erreur ([exercice 5](maths/2de/06-notion-de-fonction/exercices.md)).
+**Notion de fonction (2de).** Antécédents de 0 et de $-4$ par $f(x) = x^2 - x - 6$, par lecture graphique puis par le calcul, avec la forme factorisée ([exercice 4](maths/2de/06-notion-de-fonction/exercices.md)). Images avec un quotient, valeur sans image, antécédents avec un carré, sans erreur ([exercice 5](maths/2de/06-notion-de-fonction/exercices.md)). Équations et inéquation résolues graphiquement, sans erreur ([exercice 6](maths/2de/06-notion-de-fonction/exercices.md)).
 
 **Erreurs.** Méthode : images des valeurs lues sur le graphique calculées au lieu de résoudre l'équation $f(x) = k$. Refait après une indication.
 

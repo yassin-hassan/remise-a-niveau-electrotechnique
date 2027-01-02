@@ -265,3 +265,56 @@ $$x = 0$$
 
 1. $f(2) = -\frac{1}{4}$ ; $f(3) = 0$ ; $f(4) = \frac{1}{6}$ ; pas d'image pour $-2$.
 2. Antécédents de 6 : $-3$ et $3$. Antécédent de $-3$ : $0$.
+
+### Exercice 6 : équations et inéquation résolues graphiquement
+
+**Source :** manuel Odyssée 2de (Hatier), repris par Yvan Monka, notion de fonction
+**Date :** 2027-01-01
+**Brouillon :** [photo](brouillons/2027-01-01-fonction-resolution-graphique.pdf)
+
+#### Énoncé
+
+La représentation graphique d'une fonction $f$ définie sur $[-5 \, ; 8]$ est donnée. Résoudre graphiquement sur cet intervalle :
+
+- a) $f(x) = 2$
+- b) $f(x) = -3$
+- c) $f(x) \leq -3$
+
+#### Résolution
+
+**a)** $f(1) = 2$ ; $f(2) = 2$ ; $f(6) = 2$
+
+**b)** $f(-4) = -3$ ; $f(-1) = -3$ ; $f(3) = -3$ ; $f(4) = -3$
+
+**c)** $S = [-4 \, ; -1] \cup [3 \, ; 4]$
+
+#### Résultat
+
+a) $1$, $2$ et $6$ ; b) $-4$, $-1$, $3$ et $4$ ; c) $S = [-4 \, ; -1] \cup [3 \, ; 4]$.
+
+### Exercice 7 : QCM sur les fonctions
+
+**Source :** Yvan Monka, fonctions, QCM en vidéo
+**Date :** 2027-01-02
+
+#### Énoncé
+
+Cinq questions à choix multiples (propositions écartées non recopiées) :
+
+1. Une parabole est tracée. Lire l'image de $2$.
+2. Même courbe. Lire des antécédents de $2$.
+3. La courbe est celle de $f(x) = x^2 - 6x + 7$. Donner l'ensemble des solutions de $x^2 - 6x + 7 < -1$.
+4. Une courbe est tracée sur $[-3 \, ; 1]$. Choisir son tableau de variations.
+5. Un tableau de variations est donné sur $[-5 \, ; 10]$ : $f(-5) = -1$, $f(1) = -3$, $f(3) = 2$, $f(10) = -5$. Choisir l'affirmation vraie.
+
+#### Résolution
+
+Réponses données sans trace écrite, cinq justes sur cinq.
+
+#### Résultat
+
+1. B : $-1$.
+2. C : $1$ et $5$.
+3. B : $]2 \, ; 4[$.
+4. C : $f$ croissante de $-1$ à $3$ sur $[-3 \, ; -2]$, décroissante de $3$ à $-1$ sur $[-2 \, ; 0]$, croissante de $-1$ à $3$ sur $[0 \, ; 1]$.
+5. A : $-4$ possède un antécédent.
