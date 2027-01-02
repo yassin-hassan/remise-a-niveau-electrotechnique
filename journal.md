@@ -6,13 +6,13 @@ Une entrée par jour de travail, la plus récente en haut.
 
 **Notion de fonction (2de).** QCM de Monka en vidéo, cinq questions, 5 sur 5 : image et antécédents lus sur une courbe, inéquation résolue graphiquement, tableaux de variations ([exercice 7](maths/2de/06-notion-de-fonction/exercices.md)). Fin du chapitre Notion de fonction (2de).
 
-**Notions de base de l'électricité.** Exercice de consolidation fait seul, sur feuille : deux branches qui se rejoignent avant de revenir à la pile, flèches, loi des nœuds, deux mailles, loi d'Ohm, potentiels et durée ([exercice 15](electricite/01-notions-de-base/exercices.md)).
+**Notions de base de l'électricité.** Exercice de consolidation fait seul, sur feuille : deux branches qui se rejoignent avant de revenir à la pile, flèches, loi des nœuds, deux mailles, loi d'Ohm, potentiels et durée ([exercice 15](electricite/01-notions-de-base/exercices.md)). Puis tension entre deux branches, calculée par deux chemins, pour appliquer la règle des signes ([exercice 16](electricite/01-notions-de-base/exercices.md)).
 
 **Erreurs.** Exercice 15, vérification de $u_{CA}$ par une autre maille : 11 V au lieu de $-1$ V, $u_{AB}$ prise à la place de $u_{BA}$. Le désaccord entre les deux résultats a révélé l'erreur, corrigée après indications. En cherchant pourquoi, cause plus profonde trouvée : maille lue à l'envers depuis le début, en partant de P pour $u_{PN}$ parce que la flèche du courant va dans ce sens, alors que la flèche de tension va de N à P. Erreur invisible jusqu'ici, car de P à N toutes les flèches de tension sont dans le même sens.
 
-**Progrès.** Exercice 15 : les neuf réponses justes au premier essai, sans indication, dont les flèches, les deux mailles et les divisions par un nombre plus petit que 1. Règle des signes comprise et reformulée : partir de la 2e lettre, aller à la 1re, mettre un $-$ devant la tension dont la flèche est contre ce sens. $u_{AC} = -u_{CB} + u_{AB}$ trouvée avec cette règle. Tension entre deux points non reliés par un fil.
+**Progrès.** Exercice 15 : les neuf réponses justes au premier essai, sans indication, dont les flèches, les deux mailles et les divisions par un nombre plus petit que 1. Règle des signes comprise et reformulée : partir de la 2e lettre, aller à la 1re, mettre un $-$ devant la tension dont la flèche est contre ce sens. $u_{AC} = -u_{CB} + u_{AB}$ trouvée avec cette règle. Tension entre deux points non reliés par un fil. Exercice 16 : règle appliquée seul, sans erreur, avec le même résultat par les deux chemins.
 
-**À travailler.** Appliquer cette règle seul, sur un circuit où les flèches se font face. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM. En maths, Pythagore.
+**À travailler.** Revoir cette règle dans une ou deux semaines. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM. En maths, Pythagore.
 
 ## 2027-01-01
 

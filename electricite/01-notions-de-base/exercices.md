@@ -702,3 +702,65 @@ $I_2 = 0{,}2$ A ; $0{,}6$ A dans $R_5$ ; $u_{BN} = 6$ V ; $u_{PA} = 8$ V ; $u_{A
 - **Cause, trouvée en discutant de cette vérification :** je lisais la maille à l'envers. Pour $u_{PN}$, je partais de P, dans le sens de la flèche du courant, alors que la flèche de tension part de N et pointe vers P. De P à N, toutes les flèches de tension sont dans le même sens : le résultat restait juste et l'erreur ne se voyait pas. Entre C et A, les flèches de $u_{CB}$ et de $u_{AB}$ se font face par rapport à B : il faut un signe $-$.
 - **Avec la bonne lecture :** pour $u_{CA}$, je pars de A et je vais à C. Flèche de $u_{AB}$ contre mon sens, flèche de $u_{CB}$ dans mon sens : $u_{CA} = -u_{AB} + u_{CB} = -6 + 5 = -1$ V. Dans l'autre sens, $u_{AC} = -u_{CB} + u_{AB} = -5 + 6 = 1$ V.
 - **À retenir :** je pars de la 2e lettre de la tension cherchée et je vais à la 1re. Je mets un $-$ devant la tension dont la flèche est contre mon sens, un $+$ devant celle dont la flèche est dans mon sens. Une tension existe entre deux points quelconques, même sans composant entre eux.
+
+### Exercice 16 : tension entre deux branches, par deux chemins
+
+**Source :** exercice d'entraînement
+**Date :** 2027-01-02
+**Brouillon :** [scan](brouillons/2027-01-02-tension-entre-deux-branches.pdf)
+
+#### Énoncé
+
+Une pile alimente deux branches en dérivation entre P et N : $R_1$ (entre P et A) puis $R_2$ (entre A et N) ; $R_3$ (entre P et C) puis $R_4$ (entre C et N). A et C ne sont pas reliés. $u_{PN} = 24$ V, $u_{PA} = 10$ V, $u_{CN} = 9$ V.
+
+1. Dessiner les flèches de tension, pour que toutes les tensions soient positives.
+2. Calculer $u_{AN}$ et $u_{PC}$.
+3. Calculer $u_{AC}$ en passant par N.
+4. Vérifier en recalculant $u_{AC}$ en passant par P.
+5. Lequel des points A et C a le potentiel le plus élevé ?
+
+#### Résolution
+
+**1.** Voir le schéma : $u_{PN}$, $u_{PA}$, $u_{AN}$, $u_{PC}$, $u_{CN}$, et la flèche de $u_{AC}$ entre les deux branches.
+
+**2.**
+
+$$u_{PN} = u_{CN} + u_{PC}$$
+
+$$24 = 9 + u_{PC}$$
+
+$$u_{PC} = 24 - 9 = 15 \text{ V}$$
+
+$$u_{PN} = u_{AN} + u_{PA}$$
+
+$$24 = u_{AN} + 10$$
+
+$$u_{AN} = 14 \text{ V}$$
+
+**3.**
+
+$$u_{AC} = -u_{CN} + u_{AN}$$
+
+$$u_{AC} = -9 + 14$$
+
+$$u_{AC} = 5 \text{ V}$$
+
+**5.**
+
+$$u_{AN} = v_A - v_N \qquad 14 = v_A - 0 \qquad v_A = 14 \text{ V}$$
+
+$$u_{AC} = v_A - v_C \qquad 5 = 14 - v_C \qquad v_C = 9 \text{ V}$$
+
+Donc $v_A > v_C$.
+
+#### Vérification
+
+Question 4, en passant par P :
+
+$$u_{AC} = u_{PC} - u_{PA}$$
+
+$$u_{AC} = 15 - 10 = 5 \text{ V}$$
+
+#### Résultat
+
+$u_{AN} = 14$ V ; $u_{PC} = 15$ V ; $u_{AC} = 5$ V par les deux chemins ; A a le potentiel le plus élevé.
