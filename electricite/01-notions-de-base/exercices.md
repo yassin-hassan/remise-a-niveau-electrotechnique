@@ -600,3 +600,103 @@ $u_{PA} = 2$ V ; $u_{AB} = 5$ V ; $u_{BN} = 5$ V ; $R_3 = 10 \ \Omega$ après co
 - **Erreur :** question 7, $2{,}5 \ \Omega$ au premier essai, puis $R = \frac{U}{I} = \frac{5}{0{,}5} = 2{,}5$ : formule juste, division fausse. Question 4, « tension » écrit à la place de « potentiel ».
 - **Correction :** $R_3 = 10 \ \Omega$. Sur un même fil, c'est le potentiel qui est le même.
 - **À retenir :** diviser par un nombre plus petit que 1 donne un résultat plus grand. Vérifier chaque résultat avec $U = R \times I$.
+
+### Exercice 15 : deux branches qui se rejoignent
+
+**Source :** exercice d'entraînement
+**Date :** 2027-01-02
+**Brouillon :** [scan](brouillons/2027-01-02-branches-qui-se-rejoignent.pdf)
+
+#### Énoncé
+
+Une pile ($u_{PN} = 20$ V) débite $I = 0{,}6$ A. En P, le courant se partage : $I_1$ traverse $R_1$ (entre P et A) puis $R_2$ (entre A et B), $I_2$ traverse $R_3$ (entre P et C) puis $R_4$ (entre C et B). Les deux branches se rejoignent en B, et $R_5$ est placée entre B et N. $I_1 = 0{,}4$ A, $R_1 = 20 \ \Omega$, $R_4 = 25 \ \Omega$, $R_5 = 10 \ \Omega$.
+
+1. Dessiner le sens des courants, puis les flèches de tension, pour que toutes les tensions soient positives. Les nommer.
+2. Calculer $I_2$.
+3. Quel courant traverse $R_5$ ? Justifier.
+4. Calculer $u_{BN}$ et $u_{PA}$.
+5. Écrire la loi des mailles pour la boucle P, A, B, N, puis trouver $u_{AB}$.
+6. Calculer $u_{CB}$, puis trouver $u_{PC}$ avec une autre maille.
+7. Calculer $R_2$ et $R_3$.
+8. Calculer $u_{CA}$. Lequel des points A et C a le potentiel le plus élevé ?
+9. Combien de minutes faut-il pour que 72 C traversent $R_1$ ?
+
+#### Résolution
+
+**1.** Voir le schéma : $u_{PN}$, $u_{PA}$, $u_{AB}$, $u_{PC}$, $u_{CB}$, $u_{BN}$.
+
+**2.**
+
+$$I = I_1 + I_2$$
+
+$$0{,}6 = 0{,}4 + I_2$$
+
+$$I_2 = 0{,}2 \text{ A}$$
+
+**3.** $I = 0{,}6$ A traverse $R_5$, car la loi des nœuds nous dit que la somme des intensités rentrantes = somme des intensités sortantes.
+
+**4.**
+
+$$u_{PA} = R_1 \times I_1 = 20 \times 0{,}4 = 8 \text{ V}$$
+
+$$u_{BN} = R_5 \times I = 10 \times 0{,}6 = 6 \text{ V}$$
+
+**5.**
+
+$$u_{PN} = u_{PA} + u_{AB} + u_{BN}$$
+
+$$20 = 8 + 6 + u_{AB}$$
+
+$$20 - 14 = u_{AB}$$
+
+$$u_{AB} = 6 \text{ V}$$
+
+**6.**
+
+$$u_{CB} = R_4 \times I_2 = 25 \times 0{,}2 = 5 \text{ V}$$
+
+$$u_{PN} = u_{PC} + u_{CB} + u_{BN}$$
+
+$$20 = u_{PC} + 5 + 6$$
+
+$$u_{PC} = 20 - 11 = 9 \text{ V}$$
+
+**7.**
+
+$$R_2 = \frac{u_{AB}}{I_1} = \frac{6}{0{,}4} = 15 \ \Omega$$
+
+$$R_3 = \frac{u_{PC}}{I_2} = \frac{9}{0{,}2} = 45 \ \Omega$$
+
+**8.**
+
+$$u_{PA} = v_P - v_A \qquad 8 = 20 - v_A \qquad v_A = 12 \text{ V}$$
+
+$$u_{PC} = v_P - v_C \qquad 9 = 20 - v_C \qquad v_C = 11 \text{ V}$$
+
+$$u_{CA} = v_C - v_A = 11 - 12 = -1 \text{ V}$$
+
+$v_A$ est le plus élevé.
+
+**9.**
+
+$$I_1 = 0{,}4 \text{ A} = \frac{0{,}4 \text{ C}}{1 \text{ s}}$$
+
+Multiplié par 180 :
+
+$$\frac{72 \text{ C}}{180 \text{ s}} = \frac{72 \text{ C}}{3 \text{ min}}$$
+
+#### Vérification
+
+- Question 5 : $6 + 6 + 8 = 20$.
+- Question 7 : $15 \times 0{,}4 = 6$ et $45 \times 0{,}2 = 9$, comme trouvé.
+- Question 8, par un autre chemin (en passant par B), faite après coup avec des indications : $u_{CA} = u_{CB} + u_{BA} = 5 - 6 = -1$ V.
+
+#### Résultat
+
+$I_2 = 0{,}2$ A ; $0{,}6$ A dans $R_5$ ; $u_{BN} = 6$ V ; $u_{PA} = 8$ V ; $u_{AB} = 6$ V ; $u_{CB} = 5$ V ; $u_{PC} = 9$ V ; $R_2 = 15 \ \Omega$ ; $R_3 = 45 \ \Omega$ ; $u_{CA} = -1$ V, A au potentiel le plus élevé ; 3 minutes.
+
+#### Erreur et correction
+
+- **Erreur :** vérification de la question 8, premier essai $u_{CA} = 6 + 5 = 11$ V : $u_{AB}$ utilisée à la place de $u_{BA}$. Le désaccord avec le premier calcul ($-1$ V) a révélé l'erreur.
+- **Correction :** $u_{CA} = u_{CB} + u_{BA} = 5 - 6 = -1$ V.
+- **À retenir :** écrire les lettres avant les valeurs. $u_{BA} = -u_{AB}$.

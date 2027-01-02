@@ -309,7 +309,7 @@ Cinq questions à choix multiples (propositions écartées non recopiées) :
 
 #### Résolution
 
-Réponses données sans trace écrite, cinq justes sur cinq.
+Cinq réponses justes sur cinq. Seule trace écrite : le tableau de variations de la question 4, en haut du [brouillon de l'exercice 15 d'électricité](../../../electricite/01-notions-de-base/brouillons/2027-01-02-branches-qui-se-rejoignent.pdf).
 
 #### Résultat
 

@@ -6,6 +6,14 @@ Une entrée par jour de travail, la plus récente en haut.
 
 **Notion de fonction (2de).** QCM de Monka en vidéo, cinq questions, 5 sur 5 : image et antécédents lus sur une courbe, inéquation résolue graphiquement, tableaux de variations ([exercice 7](maths/2de/06-notion-de-fonction/exercices.md)). Fin du chapitre Notion de fonction (2de).
 
+**Notions de base de l'électricité.** Exercice de consolidation fait seul, sur feuille : deux branches qui se rejoignent avant de revenir à la pile, flèches, loi des nœuds, deux mailles, loi d'Ohm, potentiels et durée ([exercice 15](electricite/01-notions-de-base/exercices.md)).
+
+**Erreurs.** Exercice 15, vérification de $u_{CA}$ par une autre maille : $u_{AB}$ prise à la place de $u_{BA}$, 11 V au lieu de $-1$ V. Corrigée après indications.
+
+**Progrès.** Exercice 15 : les neuf réponses justes au premier essai, sans indication, dont les flèches, les deux mailles et les divisions par un nombre plus petit que 1. Loi des mailles appliquée entre deux points non reliés par un fil.
+
+**À travailler.** Écrire les lettres avant les valeurs dans une maille. Suite : fin du chapitre 1 (résistivité, puissance, énergie) et ses deux QCM. En maths, Pythagore.
+
 ## 2027-01-01
 
 **Notion de fonction (2de).** Antécédents de 0 et de $-4$ par $f(x) = x^2 - x - 6$, par lecture graphique puis par le calcul, avec la forme factorisée ([exercice 4](maths/2de/06-notion-de-fonction/exercices.md)). Images avec un quotient, valeur sans image, antécédents avec un carré, sans erreur ([exercice 5](maths/2de/06-notion-de-fonction/exercices.md)). Équations et inéquation résolues graphiquement, sans erreur ([exercice 6](maths/2de/06-notion-de-fonction/exercices.md)).
