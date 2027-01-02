@@ -699,4 +699,6 @@ $I_2 = 0{,}2$ A ; $0{,}6$ A dans $R_5$ ; $u_{BN} = 6$ V ; $u_{PA} = 8$ V ; $u_{A
 
 - **Erreur :** vérification de la question 8, premier essai $u_{CA} = 6 + 5 = 11$ V : $u_{AB}$ utilisée à la place de $u_{BA}$. Le désaccord avec le premier calcul ($-1$ V) a révélé l'erreur.
 - **Correction :** $u_{CA} = u_{CB} + u_{BA} = 5 - 6 = -1$ V.
-- **À retenir :** écrire les lettres avant les valeurs. $u_{BA} = -u_{AB}$.
+- **Cause, trouvée en discutant de cette vérification :** je lisais la maille à l'envers. Pour $u_{PN}$, je partais de P, dans le sens de la flèche du courant, alors que la flèche de tension part de N et pointe vers P. De P à N, toutes les flèches de tension sont dans le même sens : le résultat restait juste et l'erreur ne se voyait pas. Entre C et A, les flèches de $u_{CB}$ et de $u_{AB}$ se font face par rapport à B : il faut un signe $-$.
+- **Avec la bonne lecture :** pour $u_{CA}$, je pars de A et je vais à C. Flèche de $u_{AB}$ contre mon sens, flèche de $u_{CB}$ dans mon sens : $u_{CA} = -u_{AB} + u_{CB} = -6 + 5 = -1$ V. Dans l'autre sens, $u_{AC} = -u_{CB} + u_{AB} = -5 + 6 = 1$ V.
+- **À retenir :** je pars de la 2e lettre de la tension cherchée et je vais à la 1re. Je mets un $-$ devant la tension dont la flèche est contre mon sens, un $+$ devant celle dont la flèche est dans mon sens. Une tension existe entre deux points quelconques, même sans composant entre eux.
